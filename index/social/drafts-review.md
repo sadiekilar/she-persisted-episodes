@@ -4088,3 +4088,117 @@ why: a practical plan for a topic people rarely get advice on. "overcorrect and 
 - [youtube] this is period week PREP #selfcare #mentalhealth
 - [instagram] what i do the week before my period to protect my mental health
 - [tiktok] fill your emotional bank BEFORE it's hard
+
+## ep 132 · 132. 10 Coping Skills You NEED to Know - DBT Education
+
+### moment 1 · 6:59
+why: the mammalian diving reflex is a surprising, concrete tip that works as a standalone clip, and the "it will work, not i hope" line gives a clear promise.
+- [youtube] this is why ice water STOPS a panic attack #dbt #anxiety
+- [instagram] this is why dunking your face in ice water calms a panic attack
+- [tiktok] this is why ice water works
+
+### moment 2 · 10:46
+why: the office example reframes distraction as something that wears out, and explains why a body-based skill can be used every day.
+- [youtube] why distraction stops WORKING when you overuse it #dbt #copingskills
+- [instagram] why watching the same comfort show every time you're stressed stops working
+- [tiktok] why distraction stops working
+
+### moment 3 · 17:57
+why: it explains guilt, fear and depression as emotions with a job, then makes the case for doing the opposite of what they push you toward.
+- [youtube] this is what your emotions want you to DO #dbt #emotions
+- [instagram] this is what depression, anxiety and anger are each telling you to do
+- [tiktok] this is what your emotions want
+
+### moment 4 · 22:35
+why: the stop skill is a simple first step for a crisis, and the major-choice example shows how emotion mind makes decisions for you.
+- [youtube] this is why you STOP before you do anything else #dbt #stopskill
+- [instagram] this is what to do first when you're too upset to think straight
+- [tiktok] this is crisis survival 101
+
+### moment 5 · 26:00
+why: it says all emotions are valid but not always proportionate, which is a clear claim, and it walks through a relatable parents-and-friends scenario.
+- [youtube] the truth about FEELINGS that aren't proportionate #dbt #emotions
+- [instagram] your feelings are valid, but they might not be accurate. here's how to check
+- [tiktok] the truth about big feelings
+
+### moment 6 · 31:58
+why: it's a personal line about rewiring the "everything sucks" thought, and it shows what planning small positives did for sadie's baseline.
+- [youtube] this is what helped me when I was DEPRESSED #dbt #recovery
+- [instagram] when i was depressed, my brain said i had nothing going for me. this changed it
+- [tiktok] this is how my baseline changed
+
+## ep 129 · 129. New Years Resolutions For Your Mental Health: SMART Goals, My 2023 Intentions, + More
+
+### moment 1 · 2:08
+why: a surprising reframe that ties anxiety to over-ambitious goals, and the vicious cycle is explained in plain words that make sense with no context.
+- [youtube] why anxious people set goals they can't keep #goals #anxiety
+- [instagram] this is why anxiety makes us set goals that are too big
+- [tiktok] this is why your goals feel IMPOSSIBLE
+
+### moment 2 · 4:23
+why: a clear claim that "i won't be depressed" is an outcome you can't control, and the fix is to set goals around behaviors you can.
+- [youtube] the truth about mental health goals you can't control #mentalhealth #goals
+- [instagram] why "i want to stop being anxious" is a goal you can't actually check off
+- [tiktok] the truth about mental health GOALS
+
+### moment 3 · 8:03
+why: a personal line with a concrete tip. sadie shows how she caught a "they don't actually like me" thought and rewired it into a daily affirmation.
+- [youtube] this is what rewiring a negative belief actually looks like #selfesteem #dbt
+- [instagram] a friend waved and i decided they didn't mean it. here's how i changed that thought
+- [tiktok] this is what REWIRING a thought looks like
+
+### moment 4 · 9:44
+why: a surprising reframe of coping skills as a habit, so that when you struggle you can run on autopilot and let the skills do the work.
+- [youtube] why practicing coping skills when you're calm matters #copingskills #dbt
+- [instagram] practice your coping skills now so they run on autopilot when you're struggling
+- [tiktok] why coping skills need PRACTICE
+
+### moment 5 · 14:04
+why: a concrete, relatable tip for the "realistic" part of a smart goal (check your timeline with someone else, like a 5k plan), with a funny line about running three miles tomorrow.
+- [youtube] why realistic goals are harder than they look #smartgoals #goalsetting
+- [instagram] "i'll just run three miles tomorrow" is not a plan. here's how to check your timeline
+- [tiktok] why REALISTIC goals are so hard
+
+### moment 6 · 24:44
+why: a personal line that makes a clear claim. following your emotions on repeat keeps things the same, and opposite action is what shifted sadie's depression and anxiety.
+- [youtube] this is what got me out of my worst depression #oppositeaction #dbt
+- [instagram] doing what your emotions tell you to do on repeat keeps everything the same
+- [tiktok] this is what actually changed my MOOD
+
+## ep 128 · 128. Ally Petitti on Anxiety, Health and Childhood Struggles, & Advice for Teens
+
+### moment 1 · 5:34
+why: a clear, usable claim about labels that anyone with a diagnosis (or without one) can take away, and it needs no episode context.
+- [youtube] why you don't need ONE label for what you feel #anxiety #teenmentalhealth
+- [instagram] this is why you don't have to fit into one box with your mental health
+- [tiktok] this is why labels aren't the LIMIT
+
+### moment 2 · 6:00
+why: a personal line that reframes busyness as avoidance, and teens will recognize the club-every-day pattern right away.
+- [youtube] this is what AVOIDING your feelings looks like #anxiety #teenmentalhealth
+- [instagram] this is what staying busy to avoid your feelings actually looks like
+- [tiktok] this is what AVOIDANCE looks like
+
+### moment 3 · 8:33
+why: a relatable, surprising line about being the friend everyone came to for anxiety advice while still struggling, with the stigma of therapy in school as context.
+- [youtube] the truth about being the friend who has it ALL figured out #anxiety #relationships
+- [instagram] the truth about being the friend everyone comes to for advice while you're struggling too
+- [tiktok] the truth about the "advice friend"
+
+### moment 4 · 24:58
+why: a concrete tip. baby exposures are broken into tiny steps (one night a week without her grandma), so it feels doable rather than scary.
+- [youtube] this is what a baby EXPOSURE looks like for anxiety #anxiety #exposuretherapy
+- [instagram] this is what a tiny first step in exposure therapy actually looks like
+- [tiktok] this is what a baby EXPOSURE is
+
+### moment 5 · 26:27
+why: a clear claim with a practical reason. the urge to avoid is normal, and the fix is to do the opposite, which covers jobs, friends and studying.
+- [youtube] why avoiding anxiety makes it WORSE #anxiety #exposuretherapy
+- [instagram] why facing anxiety is harder than it looks (and why it's worth it)
+- [tiktok] why avoiding makes anxiety WORSE
+
+### moment 6 · 28:00
+why: a hot take for the college-bound audience. freshman year looks perfect online and feels hard, and hearing that normalizes it.
+- [youtube] the truth about FRESHMAN year nobody posts #college #socialmedia
+- [instagram] the truth about freshman year that social media doesn't show you
+- [tiktok] the truth about freshman YEAR
