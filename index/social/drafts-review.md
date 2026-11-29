@@ -4202,3 +4202,117 @@ why: a hot take for the college-bound audience. freshman year looks perfect onli
 - [youtube] the truth about FRESHMAN year nobody posts #college #socialmedia
 - [instagram] the truth about freshman year that social media doesn't show you
 - [tiktok] the truth about freshman YEAR
+
+## ep 123 · 123. Q+A: Staying Healthy in College, Eating Habits, Starting Therapy, & More!
+
+### moment 1 · 7:51
+why: a clear claim that answers a question lots of people are afraid to ask, and it needs no context from the episode.
+- [youtube] Therapy is for you even if you're not in crisis #therapy #mentalhealth
+- [instagram] you don't need a diagnosis to deserve therapy
+- [tiktok] this is why therapy isn't just for crises
+
+### moment 2 · 10:38
+why: a concrete, usable script for asking parents about therapy, with the DBT skill named so it's easy to search and save.
+- [youtube] DEAR MAN: how to ask your parents for therapy #dbt #therapy
+- [instagram] a DBT script for asking your parents to start therapy
+- [tiktok] this is how to ask for therapy
+
+### moment 3 · 4:32
+why: a personal, practical tip. the meal plan sounds backwards, then sadie explains why it removed the anxiety of deciding what to eat.
+- [youtube] The 3 meal options that helped my recovery #eatingdisorder #recovery
+- [instagram] a meal plan sounds like control, but it helped me stop bingeing
+- [tiktok] this is the meal plan that helped me
+
+### moment 4 · 16:35
+why: a reframe of the college mental health dip. high school builds in structure and college makes you create it yourself.
+- [youtube] Why your mental health dips in COLLEGE #college #mentalhealth
+- [instagram] high school built your routine for you. college doesn't.
+- [tiktok] this is why college feels so hard
+
+### moment 5 · 36:49
+why: a personal line that speaks to anyone trying to help a friend who has given up, with simple advice that doesn't need the rest of the episode.
+- [youtube] How to help a friend who thinks nothing will work #depression #friendship
+- [instagram] i didn't want help. here's what my friends did that worked.
+- [tiktok] this is how to help a hopeless friend
+
+### moment 6 · 22:43
+why: a short, practical tip. sadie treats daylight savings as a known vulnerability and plans around it, which is a calm way to handle the darker months.
+- [youtube] This is how to prep for the darker months #winterblues #sad
+- [instagram] less daylight is a vulnerability, so plan for it
+- [tiktok] this is your winter mental health plan
+
+## ep 122 · 122. Ending Institutionalized Child Abuse feat. Breaking Code Silence - THE TROUBLED TEEN INDUSTRY
+
+### moment 1 · 3:43
+why: sadie's clearest personal line, that treatment works and that's exactly why regulating bad programs matters. it's a warm, standalone claim that frames the whole topic.
+- [youtube] This Is Why We Regulate Therapy Programs #mentalhealth #tti
+- [instagram] mental health treatment works. that's exactly why this has to be REGULATED.
+- [tiktok] this is why we REGULATE treatment
+
+### moment 2 · 7:26
+why: a personal turning point: she went from going through the motions to choosing to get better, because someone asked if she wanted to be there. it reads as a surprising reframe on consent in therapy.
+- [youtube] Therapy Only Works If You CHOOSE It #therapy #tti
+- [instagram] the moment everything shifted for me was when someone asked if i wanted to be there.
+- [tiktok] what changed when they asked me
+
+### moment 3 · 15:24
+why: a concrete, portable test for spotting stigma: compare the care to how a broken leg would be treated. anyone can use it for any program.
+- [youtube] The Broken Leg Test for Mental Health Care #mentalhealth #tti
+- [instagram] a quick check for mental health stigma: swap in a broken leg and see if it still makes sense.
+- [tiktok] the broken leg test for treatment
+
+### moment 4 · 6:21
+why: the stats land fast and stand alone: 6,000 facilities, $23 billion, 200,000 kids a year, zero federal legislation. a clear claim with no context needed.
+- [youtube] This Is the Troubled Teen Industry #tti #mentalhealth
+- [instagram] 6,000 programs. $23 billion. 200,000 kids a year. zero federal LAW.
+- [tiktok] this is the troubled teen industry
+
+### moment 5 · 28:38
+why: a practical tip for parents: you can find real, evidence-based care without a paid consultant. sadie backs it with her own stay at mclean, and bobby adds how programs stage tours with chosen kids and scripts.
+- [youtube] How Programs Stage Tours for Parents #tti #parenting
+- [instagram] programs pick a few kids and give them a script before parents visit. here's what that looks like.
+- [tiktok] what the brochure doesn't show
+
+### moment 6 · 67:45
+why: the most actionable close of the episode: two google searches that reveal a harmful program fast, plus where to report one. it works for any parent or friend.
+- [youtube] Google This Before Any Treatment Program #tti #mentalhealth
+- [instagram] before anyone enrolls in a program, google its name plus "survivor stories." that's it.
+- [tiktok] google this first
+
+## ep 116 · 116. Lindsey Simcik on Being Okay with Being Single, Using Discipline to Find Freedom, Thriving in the Chaos of College
+
+### moment 1 · 38:03
+why: a personal reframe from "being single sucks" to "i'd be okay if i never met someone," which is the clearest single-season payoff in the episode.
+- [youtube] this is what being single taught me #singlelife #selflove
+- [instagram] i got to a point where i thought, if i never meet someone, i'll be okay.
+- [tiktok] this is being OKAY alone
+
+### moment 2 · 39:32
+why: a plain, quotable test for any relationship, and it works with zero context.
+- [youtube] this is how the right relationship feels #relationships #selfworth
+- [instagram] the right relationship should not feel chaotic. it should feel like peace.
+- [tiktok] the right one feels like PEACE
+
+### moment 3 · 27:21
+why: the river-and-riverbed image makes "discipline gives you freedom" click, and it's a surprising reframe for anyone who thinks structure kills creativity.
+- [youtube] this is how discipline gives you freedom #discipline #college
+- [instagram] i thought artists don't thrive in structure. i was wrong.
+- [tiktok] this is how structure gives FREEDOM
+
+### moment 4 · 8:01
+why: a concrete anxiety tip you can try right now, with hands on the body and a short check-in, plus breath and therapy as follow-ups.
+- [youtube] this is a simple way to calm anxiety #anxiety #nervoussystem
+- [instagram] when anxiety hits my body, i put my hands on it and ask what i need.
+- [tiktok] hands on your body when ANXIOUS
+
+### moment 5 · 36:48
+why: an honest personal story of choosing yourself, including the part where she admits she didn't always enjoy being alone, which makes it feel real.
+- [youtube] this is what chasing the wrong people taught me #dating #healing
+- [instagram] i didn't like spending friday nights with myself. then i did.
+- [tiktok] this is learning to like your OWN company
+
+### moment 6 · 21:57
+why: a practical list of college hacks nobody tells you, and it makes the case that you shouldn't have to figure it out alone.
+- [youtube] this is what no one tells you about college #college #freshmanyear
+- [instagram] walk to your classrooms the day before. no one tells you this stuff.
+- [tiktok] this is the college advice NOBODY gives

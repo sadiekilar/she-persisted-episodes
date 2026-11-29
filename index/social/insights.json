@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-11-28T14:50:14.982Z",
+ "generatedAt": "2026-11-29T14:50:03.849Z",
  "note": "lift = views / median views of settled posts (14+ days old) of the same platform and kind. Values are medians of lift across posts with that feature; n is the number of posts. Read patterns only where n is 8 or more.",
  "baselines": {
   "youtube:short": {
-   "median_views": 1030.5,
-   "posts": 202
+   "median_views": 1028,
+   "posts": 203
   },
   "youtube:episode": {
    "median_views": 141,
@@ -17,12 +17,12 @@
  },
  "platforms": {
   "youtube:short": {
-   "posts": 572,
+   "posts": 573,
    "features": {
     "hook_type": {
      "this is": {
       "n": 13,
-      "median_lift": 1.24,
+      "median_lift": 1.25,
       "share_above_1": 85
      },
      "i wish i knew": {
@@ -32,7 +32,7 @@
      },
      "my story": {
       "n": 4,
-      "median_lift": 0.87,
+      "median_lift": 0.88,
       "share_above_1": 25
      },
      "the truth / secret": {
@@ -51,8 +51,8 @@
       "share_above_1": 31
      },
      "statement": {
-      "n": 306,
-      "median_lift": 0.37,
+      "n": 307,
+      "median_lift": 0.36,
       "share_above_1": 26
      },
      "what if": {
@@ -93,20 +93,20 @@
       "share_above_1": 31
      },
      "false": {
-      "n": 505,
+      "n": 506,
       "median_lift": 0.38,
       "share_above_1": 28
      }
     },
     "addresses_you": {
      "false": {
-      "n": 406,
+      "n": 407,
       "median_lift": 0.4,
       "share_above_1": 29
      },
      "true": {
       "n": 166,
-      "median_lift": 0.34,
+      "median_lift": 0.35,
       "share_above_1": 27
      }
     },
@@ -117,7 +117,7 @@
       "share_above_1": 25
      },
      "1": {
-      "n": 198,
+      "n": 199,
       "median_lift": 0.82,
       "share_above_1": 42
      },
@@ -139,9 +139,9 @@
     },
     "length": {
      "short (≤6 words)": {
-      "n": 62,
-      "median_lift": 0.94,
-      "share_above_1": 47
+      "n": 63,
+      "median_lift": 0.93,
+      "share_above_1": 46
      },
      "medium (7–11)": {
       "n": 403,
@@ -156,7 +156,7 @@
     },
     "has_number": {
      "no": {
-      "n": 200,
+      "n": 201,
       "median_lift": 1,
       "share_above_1": 51
      },
@@ -173,8 +173,8 @@
       "share_above_1": 17
      },
      "1–2": {
-      "n": 205,
-      "median_lift": 1,
+      "n": 206,
+      "median_lift": 0.99,
       "share_above_1": 50
      }
     },
@@ -190,7 +190,7 @@
       "share_above_1": 27
      },
      "41–60s": {
-      "n": 159,
+      "n": 160,
       "median_lift": 0.35,
       "share_above_1": 28
      },
@@ -202,9 +202,9 @@
     },
     "format": {
      "solo": {
-      "n": 207,
+      "n": 208,
       "median_lift": 0.39,
-      "share_above_1": 29
+      "share_above_1": 28
      },
      "guest": {
       "n": 365,
@@ -234,23 +234,23 @@
       "share_above_1": 46
      },
      "20s": {
-      "n": 41,
-      "median_lift": 0.91,
-      "share_above_1": 41
+      "n": 42,
+      "median_lift": 0.87,
+      "share_above_1": 40
      },
      "career": {
       "n": 12,
-      "median_lift": 0.83,
+      "median_lift": 0.84,
       "share_above_1": 42
      },
      "depression": {
       "n": 122,
-      "median_lift": 0.79,
+      "median_lift": 0.8,
       "share_above_1": 41
      },
      "relationships": {
       "n": 133,
-      "median_lift": 0.78,
+      "median_lift": 0.79,
       "share_above_1": 41
      },
      "dbt": {
@@ -274,9 +274,9 @@
       "share_above_1": 30
      },
      "college": {
-      "n": 51,
-      "median_lift": 0.33,
-      "share_above_1": 14
+      "n": 52,
+      "median_lift": 0.31,
+      "share_above_1": 13
      },
      "self-improvement": {
       "n": 110,
@@ -311,8 +311,8 @@
       "share_above_1": 32
      },
      "mon": {
-      "n": 75,
-      "median_lift": 0.43,
+      "n": 76,
+      "median_lift": 0.42,
       "share_above_1": 28
      },
      "sun": {
@@ -347,7 +347,7 @@
      "id": "yt:raNod3j2dVA",
      "episode": 121,
      "hook": "just keep going | Ep. 121. feat. Mary's Cup of Tea",
-     "lift": 2.83,
+     "lift": 2.84,
      "views": 2916,
      "published": "2022-11-15",
      "hook_type": "statement"
@@ -356,7 +356,7 @@
      "id": "yt:SYQcPxVRAkA",
      "episode": 125,
      "hook": "Ep. 125: Tips for Teens feat. Talk With Zach",
-     "lift": 2.76,
+     "lift": 2.77,
      "views": 2849,
      "published": "2022-12-10",
      "hook_type": "statement"
@@ -365,7 +365,7 @@
      "id": "yt:TO-8WWLqxm0",
      "episode": 172,
      "hook": "The Problem of People in Therapy | She Persisted Ep. 172 Terri Cole",
-     "lift": 2.71,
+     "lift": 2.72,
      "views": 2796,
      "published": "2024-01-06",
      "hook_type": "statement"
@@ -374,7 +374,7 @@
      "id": "yt:GDMks3SfXrQ",
      "episode": 125,
      "hook": "Ep. 125: Tips for Teens feat. Talk With Zach",
-     "lift": 2.61,
+     "lift": 2.62,
      "views": 2691,
      "published": "2022-12-08",
      "hook_type": "statement"
@@ -383,8 +383,8 @@
      "id": "yt:QHJBd1G_irw",
      "episode": 104,
      "hook": "TEEN SLEEP NEEDS | Ep. 104 Heather Turgeon + Julie Wright",
-     "lift": 2.54,
-     "views": 2617,
+     "lift": 2.55,
+     "views": 2618,
      "published": "2022-07-25",
      "hook_type": "statement"
     },
@@ -402,7 +402,7 @@
      "episode": 154,
      "hook": "RE-FEEDING in ED Treatment | Ep. 154 Erin Treloar",
      "lift": 2.48,
-     "views": 2551,
+     "views": 2552,
      "published": "2023-09-30",
      "hook_type": "statement"
     },
@@ -410,7 +410,7 @@
      "id": "yt:fVViVg3T1MY",
      "episode": 172,
      "hook": "Red Flags That You Don't Have Enough BOUNDARIES | She Persisted Ep. 172 Terri Cole",
-     "lift": 2.45,
+     "lift": 2.46,
      "views": 2529,
      "published": "2024-01-09",
      "hook_type": "you / your"
@@ -419,7 +419,7 @@
      "id": "yt:khnpdxHPNlg",
      "episode": 172,
      "hook": "A Therapist's Advice on BOUNDARIES | She Persisted Ep. 172 Terri Cole",
-     "lift": 2.44,
+     "lift": 2.45,
      "views": 2514,
      "published": "2024-01-24",
      "hook_type": "statement"
@@ -533,7 +533,7 @@
     "hook_type": {
      "i wish i knew": {
       "n": 4,
-      "median_lift": 1.94,
+      "median_lift": 1.95,
       "share_above_1": 75
      },
      "numbered list": {
@@ -676,7 +676,7 @@
     "topic": {
      "sadie recommends": {
       "n": 3,
-      "median_lift": 39.23,
+      "median_lift": 39.24,
       "share_above_1": 100
      },
      "adhd": {
@@ -724,15 +724,15 @@
       "median_lift": 0.74,
       "share_above_1": 38
      },
+     "social media": {
+      "n": 12,
+      "median_lift": 0.72,
+      "share_above_1": 33
+     },
      "relationships": {
       "n": 36,
       "median_lift": 0.71,
       "share_above_1": 36
-     },
-     "social media": {
-      "n": 12,
-      "median_lift": 0.71,
-      "share_above_1": 33
      },
      "anxiety": {
       "n": 29,
@@ -808,8 +808,8 @@
      "id": "yt:CWCjSR8_f20",
      "episode": 228,
      "hook": "228. dr. angela duckworth on how to be gritty + set yourself up for SUCCESS!",
-     "lift": 61.38,
-     "views": 8654,
+     "lift": 61.5,
+     "views": 8672,
      "published": "2025-08-17",
      "hook_type": "statement"
     },
@@ -817,8 +817,8 @@
      "id": "yt:wHYoKBwG_xU",
      "episode": 261,
      "hook": "261. what if part of you doesn’t want to get better? (feat. dr. blaise aguirre)",
-     "lift": 39.23,
-     "views": 5531,
+     "lift": 39.24,
+     "views": 5533,
      "published": "2026-08-22",
      "hook_type": "question"
     },
@@ -826,8 +826,8 @@
      "id": "yt:I1sqLxG8BTQ",
      "episode": 220,
      "hook": "220. how to succeed as a psychology major (& what we wish we knew sooner)",
-     "lift": 29.52,
-     "views": 4162,
+     "lift": 29.73,
+     "views": 4192,
      "published": "2025-05-13",
      "hook_type": "statement"
     },
@@ -835,8 +835,8 @@
      "id": "yt:2QpD5ZiqxpM",
      "episode": 96,
      "hook": "96. Eileen Kelly on DBT at McLean, Her Treatment Takeaways, + the Day-to-Day of Living in a Mental Hosptial",
-     "lift": 25.87,
-     "views": 3648,
+     "lift": 25.91,
+     "views": 3653,
      "published": "2022-04-21",
      "hook_type": "statement"
     },
@@ -844,8 +844,8 @@
      "id": "yt:d9ffkCTrPpE",
      "episode": 198,
      "hook": "198. Chrysalis School Montana: My Troubled Teen Industry Experience",
-     "lift": 24.96,
-     "views": 3519,
+     "lift": 25.01,
+     "views": 3526,
      "published": "2024-08-18",
      "hook_type": "statement"
     },
@@ -853,8 +853,8 @@
      "id": "yt:YnrQOydrUpU",
      "episode": 197,
      "hook": "197. Life After The Program feat. Netflix Director & TTI Survivor Katherine Kubler",
-     "lift": 22.75,
-     "views": 3208,
+     "lift": 22.78,
+     "views": 3212,
      "published": "2024-08-02",
      "hook_type": "statement"
     },
@@ -862,8 +862,8 @@
      "id": "yt:_oLo33Ndc7Q",
      "episode": 254,
      "hook": "254. how to help someone who doesn’t want help (without making it worse)",
-     "lift": 15.11,
-     "views": 2130,
+     "lift": 15.43,
+     "views": 2176,
      "published": "2026-04-04",
      "hook_type": "statement"
     },
@@ -898,8 +898,8 @@
      "id": "yt:cBV3la9fqbE",
      "episode": 60,
      "hook": "60. Vulnerability, Relatability, and Empowerment feat. Zachery Dereniowski",
-     "lift": 6.59,
-     "views": 929,
+     "lift": 6.61,
+     "views": 932,
      "published": "2021-04-10",
      "hook_type": "statement"
     },
