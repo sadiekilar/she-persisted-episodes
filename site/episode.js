@@ -135,6 +135,7 @@
     '#sp-episode .sp-quote{display:flex;justify-content:center;padding:56px var(--g);background:var(--red);color:var(--cream);text-align:center}',
     "#sp-episode .sp-quote blockquote{max-width:980px;font-family:'SP Perfectly Nineties','Perfectly Nineties',Georgia,serif;font-size:44px;font-size:clamp(28px,3.056cqw,44px);line-height:1.05;letter-spacing:-.05em;font-style:italic;text-wrap:balance}",
     '#sp-episode .sp-quote blockquote b{font-style:normal;font-weight:400;text-transform:uppercase}',
+    '#sp-episode .sp-quote .sp-pn{margin-left:.04em;font-size:1.2em;line-height:0}',
     /* transcript */
     '#sp-episode .sp-transcript{display:flex;flex-direction:column;gap:20px;width:100%;max-width:860px;margin:0 auto;padding:56px 0 0}',
     '#sp-episode .sp-transcript-wrap{padding:0 var(--g)}',
@@ -247,11 +248,13 @@
     var out = '', re = /\b[A-Z][A-Z0-9'\u2019-]*(?:\s+[A-Z][A-Z0-9'\u2019-]*)*\b[.,;:!?\u2026]*/g, last = 0, m;
     while ((m = re.exec(q))) {
       if (m[0].replace(/[^A-Z]/g, '').length < 2) continue; // a lone "I" isn't emphasis
-      out += esc(q.slice(last, m.index).toLowerCase()) + '<b>' + esc(m[0]) + '</b>';
+      out += punct(q.slice(last, m.index).toLowerCase()) + '<b>' + punct(m[0]) + '</b>';
       last = m.index + m[0].length;
     }
-    return out + esc(q.slice(last).toLowerCase());
+    return out + punct(q.slice(last).toLowerCase());
   }
+  // the quote's tight tracking tucks a period or comma under the letter before it; give each mark a little room
+  function punct(s) { return s.split(/([.,;:!?\u2026]+)/).map(function (x, i) { return i % 2 ? '<span class="sp-pn">' + esc(x) + '</span>' : esc(x); }).join(''); }
   function titleOf(t) { return String(t || '').replace(/^\s*\d+[.:]\s*/, ''); }
   function stripTags(h) { var d = document.createElement('div'); d.innerHTML = h || ''; return (d.textContent || '').replace(/\s+/g, ' ').trim(); }
   // Trusted markup from the post body (via the index): drop anything executable just in case.
