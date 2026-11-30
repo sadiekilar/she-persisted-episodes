@@ -3632,3 +3632,801 @@ why: a surprising reframe that you don't have to be "better" first; meaning and 
 - [youtube] you don't have to be better to start LIVING\n#recovery #lifeworthliving
 - [instagram] why am I doing this? because I want to get back to the violin
 - [tiktok] recovery needs a reason, a LIFE
+
+## ep 161 · 161. A Parent’s Guide to Teen Mental Health feat. Ann Coleman
+
+### moment 1 · 0:29
+why: the guest reframes a parent's anger as fear in one plain line, and it works as a standalone shift for any teen who has been yelled at.
+- [youtube] this is why your parent is so ANGRY #teenmentalhealth #parents
+- [instagram] when a parent is acting out, it's usually fear, not anger
+- [tiktok] this is what parent anger really is
+
+### moment 2 · 12:03
+why: it gives teens a concrete way to see their parents as human, and it ends on a warm, relatable line about there being no handbook.
+- [youtube] this is what your parent is feeling when they SCREAM #parenting #teens
+- [instagram] this is what your parent is feeling when they scold you
+- [tiktok] this is parents being scared
+
+### moment 3 · 20:57
+why: it's a simple rule of thumb for which fights are worth having, and the messy room payoff makes it easy to share with a parent.
+- [youtube] this is the rule for which fights to PICK with your teen #parenting #teenmentalhealth
+- [instagram] if it's not dangerous, unhealthy, unethical or illegal, let them decide
+- [tiktok] this is why messy rooms don't matter
+
+### moment 4 · 32:44
+why: it names "calm down" as one of the most invalidating things you can say, with the guest's own story behind it, and it is useful for teens and parents alike.
+- [youtube] this is why "calm down" makes anxiety WORSE #anxiety #validation
+- [instagram] "calm down" is one of the most invalidating things you can say
+- [tiktok] this is what not to say to anxiety
+
+### moment 5 · 28:29
+why: it's a practical tip for teens whose parents won't listen: bring in a school counselor or write it down. This one is useful, so it's worth the "how to" phrasing even though that trails on shorts.
+- [youtube] what if your parents won't LISTEN? try this #therapy #teenmentalhealth
+- [instagram] if your parents won't hear you, put it in writing. here's how
+- [tiktok] this is how to ask for therapy
+
+### moment 6 · 46:52
+why: it's an emotional personal line from the guest about how much it hurts a parent to send their child to treatment, and it gives teens a view they rarely get.
+- [youtube] this is what parents feel sending their kid to TREATMENT #parents #teens
+- [instagram] no parent sends their child to treatment without feeling they failed
+- [tiktok] this is what parents never say
+
+## ep 160 · 160. Gigi Robinson on Chronic Illness, Social Media Influencers, & Sharing Your Story
+
+### moment 1 · 25:36
+why: a personal, concrete claim that works cold. it's the strongest line in the episode, and framing it as chronic illness and sports illustrated avoids the body image topic that underperforms on shorts.
+- [youtube] this is what a swimsuit MODEL looks like #chronicillness #eds
+- [instagram] gigi on being in sports illustrated with stretch marks and eczema
+- [tiktok] this is a bikini shoot with ECZEMA
+
+### moment 2 · 6:47
+why: a specific story with a clear payoff (a teacher says "what can you get done?" and accepts a photo essay). anyone who has needed an extension can use it.
+- [youtube] a photo essay instead of a 20 page PAPER #accommodations #college
+- [instagram] gigi asked her professor for a photo essay instead of a paper. it worked
+- [tiktok] bring a SOLUTION, not just a problem
+
+### moment 3 · 14:24
+why: a surprising reframe of "the best years of your life." it's honest and comforting for anyone who isn't loving college, and it ends with what actually helped.
+- [youtube] college wasn't the best years of my LIFE #college #20s
+- [instagram] gigi robinson on why college was one of the hardest times of her life
+- [tiktok] college was HARD, and that's okay
+
+### moment 4 · 13:24
+why: a small, concrete burnout check anyone can try tonight, with an honest example from gigi's own life (typing for school while eating).
+- [youtube] eating a meal without MULTITASKING #burnout #college
+- [instagram] a burnout check: can i eat a meal without doing something else?
+- [tiktok] the burnout test: eat a MEAL
+
+### moment 5 · 29:33
+why: a clear claim about the social media feedback loop (cry on camera, get likes, the brain learns to repeat it). it names something many viewers have felt but couldn't put words to.
+- [youtube] this is oversharing, not VULNERABILITY #socialmedia #creators
+- [instagram] crying on camera gets attention, and the brain learns to want more
+- [tiktok] this is the vulnerability TRAP
+
+### moment 6 · 32:33
+why: a restrained, personal line: she could have written darker, named names and chased pity, and chose not to. it shows what sharing with intention looks like.
+- [youtube] she could have exposed them. she DIDN'T #storytelling #chronicillness
+- [instagram] gigi could have shown darker photos and named names. she chose not to
+- [tiktok] tell it with PURPOSE
+
+## ep 159 · 159. Back to School Advice, Creating School/Life Balance, & My Junior Year Goals - SOLO EP
+
+### moment 1 · 0:40
+why: a clear, low-stakes reframe about grades that anyone in school can use without context, and it opens the episode.
+- [youtube] this is what one B actually means | #college #studytips
+- [instagram] a B on one test won't send your whole life off track.
+- [tiktok] one B won't ruin your LIFE
+
+### moment 2 · 9:05
+why: a concrete reframe for big-goal overwhelm: focus on the day-to-day and trust the systems that lead to the goal.
+- [youtube] this is how I handle BIG goals | #goalsetting #college
+- [instagram] this is how i stop big goals from overwhelming me
+- [tiktok] this is how i handle big GOALS
+
+### moment 3 · 11:29
+why: a practical, relatable tip. writing things down frees up mental space and cuts stress.
+- [youtube] why writing it down lowers STRESS | #productivity #college
+- [instagram] if it's in your calendar, it's no longer taking up space in your head.
+- [tiktok] get it out of your HEAD
+
+### moment 4 · 13:15
+why: an honest admission from a self-described procrastinator, plus a trick to work with it: schedule classes so free time can't swallow your day.
+- [youtube] this is why i schedule my classes like this | #procrastination #college
+- [instagram] i'm a procrastinator, so i built a schedule that forces me to be productive.
+- [tiktok] i'm a PROCRASTINATOR. here's my fix
+
+### moment 5 · 20:55
+why: a specific mistake and fix. four similar classes in one semester led to burnout, and mixing disciplines helped. useful for anyone picking a schedule.
+- [youtube] why i stopped taking similar classes | #college #burnout
+- [instagram] i took four classes on the same topic and burned out. here's what i changed.
+- [tiktok] this is how i avoid BURNOUT
+
+### moment 6 · 24:10
+why: a transparent look at how she balances school, podcast and work: add things slowly, over years, not overnight.
+- [youtube] this is how i balance school and work | #college #sidehustle
+- [instagram] this is how i balance school, a podcast and a job: add things slowly.
+- [tiktok] add things SLOWLY
+
+## ep 157 · 157. Overcoming Loneliness & Isolation as a Teen feat. Dr. Caroline Fenkel
+
+### moment 1 · 0:00
+why: a bold, quotable claim from a clinician, and it names the cause (relationships nobody modeled) without needing any episode context.
+- [youtube] this is the crux of human SUFFERING #loneliness #teenmentalhealth
+- [instagram] isolation is the crux of human suffering, and nobody modeled connection for us
+- [tiktok] isolation is the crux of SUFFERING
+
+### moment 2 · 17:28
+why: it explains the loneliness spiral in plain terms: pulling away from one person turns into pulling away from almost everyone.
+- [youtube] why we withdraw from EVERYONE #loneliness #depression
+- [instagram] when you pull away from one person, you usually pull away from almost everyone
+- [tiktok] why we withdraw from EVERYONE
+
+### moment 3 · 21:47
+why: a concrete list of the exact phrases loneliness sounds like, so it's easy to recognize in yourself or a friend.
+- [youtube] this is what loneliness SOUNDS like #loneliness #mentalhealth
+- [instagram] "i just can't snap out of it" can be a sign of loneliness
+- [tiktok] this is what loneliness sounds LIKE
+
+### moment 4 · 23:44
+why: a surprising reframe of "why can't i just get up". it splits the problem into capacity, motivation and resources instead of blaming willpower.
+- [youtube] why getting out of bed feels IMPOSSIBLE #depression #teenmentalhealth
+- [instagram] capacity, motivation, resources: why getting out of bed is so hard
+- [tiktok] it's not laziness, it's CAPACITY
+
+### moment 5 · 32:09
+why: a warm, funny story with a practical tip. start from what you loved as a kid, and the people follow.
+- [youtube] the kid who loved BUGS #friendship #teenmentalhealth
+- [instagram] a teen who loved bugs found his people. start with what you loved as a kid.
+- [tiktok] start with what you LOVED
+
+### moment 6 · 33:01
+why: a relatable, low-pressure tip. being honest that you wanted to cancel often shows everyone else did too, which eases the anxiety.
+- [youtube] everyone wanted to CANCEL too #socialanxiety #loneliness
+- [instagram] be honest that you wanted to cancel. chances are everyone else did too.
+- [tiktok] everyone wants to CANCEL
+
+## ep 156 · 156. Tracking Your Mental Health: Diary Cards, Bullet Journaling, Apps, & More - SOLO EP
+
+### moment 1 · 7:32
+why: a vivid, personal "i felt better but nothing had changed" story that leads straight into the case for outside markers; it makes sense with no context.
+- [youtube] why feeling better isn't the same as BETTER #dbt #mentalhealth
+- [instagram] i felt like things were improving. my own data said they weren't.
+- [tiktok] feeling better vs. BEING better
+
+### moment 2 · 3:44
+why: a short, clear claim about awareness that anyone can apply to their own emotions, with a gentle admission that she doesn't problem-solve after the moment passes either.
+- [youtube] why you can't change what you don't NOTICE #mentalhealth #selfawareness
+- [instagram] without awareness, we can't change. that's true for emotions too.
+- [tiktok] you can't fix what you don't see
+
+### moment 3 · 8:20
+why: the blood test and blood pressure comparison makes tracking feel normal rather than obsessive, and it works as a stand-alone analogy.
+- [youtube] this is why mental health needs a BASELINE #dbt #therapy
+- [instagram] you'd get a blood test for a physical issue. why not track your mood?
+- [tiktok] mental health needs a BASELINE
+
+### moment 4 · 8:40
+why: a funny, honest take on how unglamorous a real DBT diary card looks. it's relatable, and it ends on the reason she moved away from it.
+- [youtube] this is what a DBT diary card looks like #dbt #diarycard
+- [instagram] guys, let me tell you: diary cards are ugly. looks like an excel sheet.
+- [tiktok] this is a DBT diary CARD
+
+### moment 5 · 12:46
+why: a personal line about living in "i can't change this," and why the belief that things can shift is itself something you can track.
+- [youtube] why belief that you can CHANGE matters in therapy #dbt #hope
+- [instagram] for a really long time, i was a zero on "i can make this better."
+- [tiktok] when i believed nothing could CHANGE
+
+### moment 6 · 18:25
+why: a reframe of why numbers help when you're in distress: seeing a 2 out of 10 on paper stops you from normalizing it. it's validating and specific.
+- [youtube] why writing down a 2 out of 10 is VALIDATING #dbt #mentalhealth
+- [instagram] this isn't the average 7 out of 10 everyone has. my days were a 2.
+- [tiktok] stop NORMALIZING your distress
+
+## ep 155 · 155. Are You a Perfectionist?: The 3 Types of Perfectionism & How You Can Achieve Your Goals WITHOUT It feat. Nicole Baker
+
+### moment 1 · 0:05
+why: a clear reframe that opens the episode: perfectionism is about a level, not a look. it corrects the stereotype and ends on a line people will save.
+- [youtube] this is what perfectionism ACTUALLY is #perfectionism #mentalhealth
+- [instagram] perfectionism isn't about how you look. it's about the 125%.
+- [tiktok] perfectionism isn't a LOOK
+
+### moment 2 · 3:13
+why: it answers the question "why am I so anxious as a perfectionist?" in plain terms. the all-or-nothing and what-if explanation fits anyone who has lain awake over a project.
+- [youtube] why perfectionism feeds ANXIETY #perfectionism #anxiety
+- [instagram] perfectionism lives in the "what if i'm not the best?" question.
+- [tiktok] why perfectionists are so anxious
+
+### moment 3 · 21:41
+why: it flips the belief that procrastinators are lazy. the "busy on comfortable things" line is a surprising reframe that many viewers will recognize in themselves.
+- [youtube] why procrastinators aren't LAZY #procrastination #perfectionism
+- [instagram] procrastinators aren't lazy. they're some of the busiest people around.
+- [tiktok] procrastinators aren't LAZY
+
+### moment 4 · 28:42
+why: a concrete tip with a test you can run on your own to-do list: if you can't name the first step in three seconds, the task is too big. the "one sitting tasks" idea is easy to try the same day.
+- [youtube] this is why your to-do list stalls #procrastination #productivity
+- [instagram] if you can't name step one in 3 seconds, the task is too big.
+- [tiktok] the 3-second to-do list test
+
+### moment 5 · 36:02
+why: it turns the goal-chasing mindset around. asking "what is step one?" instead of "how do I reach 100?" counters burnout, and the claim that focusing on the journey gets you there faster is a surprise.
+- [youtube] why step ONE beats step 100 #burnout #goals
+- [instagram] stop asking how to get to level 100. ask what step one is.
+- [tiktok] stop staring at step 100
+
+### moment 6 · 48:37
+why: a warm, practical close. the daily "what's your percentage?" check-in with a partner (borrowed from Brené Brown) gives viewers permission to show up at 19% and still be enough, and it can be copied with a friend or roommate.
+- [youtube] this is the 19% check-in #selfcompassion #perfectionism
+- [instagram] "what's your percentage today?" a check-in for low-capacity days.
+- [tiktok] you're still enough at 19%
+
+## ep 153 · 153. EMOTIONAL VULNERABILITY: How Teenagers Can Understand & Regulate their Emotions!
+
+### moment 1 · 3:25
+why: a clean reframe that stands alone. the event isn't what triggers the emotion, the interpretation is, and anyone who has replayed a text can feel it right away.
+- [youtube] this is why two people feel SO differently about one event #dbt #emotions
+- [instagram] the event isn't what upset you. the story you told about it might be.
+- [tiktok] this is your INTERPRETATION
+
+### moment 2 · 4:38
+why: a concrete tip with a real example. it shows how to check the facts when you assume someone is mad at you, and it's useful in any argument.
+- [youtube] this is how to stop assuming they're MAD at you #dbt #checkthefacts
+- [instagram] before you go on the defensive, ask: did they actually say they were upset?
+- [tiktok] this is checking the FACTS
+
+### moment 3 · 5:16
+why: it explains in plain terms why teen emotions feel so intense (prefrontal cortex, social rejection, the 14 and 24 stats). validating and not shaming.
+- [youtube] this is why everything feels SO intense as a teen #teenmentalhealth #brain
+- [instagram] your brain isn't broken. it's still developing, and rejection hits harder right now.
+- [tiktok] this is your TEEN brain
+
+### moment 4 · 12:00
+why: the skin sensitivity analogy turns a heavy idea into something visual. it lands the point that being emotionally sensitive is inborn, not a flaw.
+- [youtube] this is why you feel more than your friends #dbt #emotionalsensitivity
+- [instagram] some people burn easily in the sun. some people feel easily too. neither is wrong.
+- [tiktok] sensitive isn't BAD
+
+### moment 5 · 15:28
+why: it reframes blame. the dysregulation comes from the mix of a sensitive person and an invalidating environment, so it's not your fault, and it's not your family's either. sadie's "comfort blanket" line at 16:33 makes it personal.
+- [youtube] this is the no-blame model of emotions #dbt #invalidation
+- [instagram] it's not you. it's not your family. it's the pattern between you.
+- [tiktok] it's not YOUR fault
+
+### moment 6 · 22:34
+why: a practical, relatable tip (sleep, the inside out comparison, two lattes) that works without any DBT background.
+- [youtube] this is what sleep does to your emotions #sleep #mentalhealth
+- [instagram] if your emotions feel too big today, ask how you slept before anything else.
+- [tiktok] this is why you're SNAPPY
+
+## ep 151 · 151. YOUR COLLEGE APPLICATION GUIDE: How to Write Your Essays, Build Your Resume, & More! feat. Kate Stone
+
+### moment 1 · 0:00
+why: a warm reframe that tells viewers they're more interesting than they think, and it makes sense without any college context.
+- [youtube] this is what we get wrong about ourselves #selfesteem #collegeprep
+- [instagram] there is something about you that is extraordinary. you just need to see it.
+- [tiktok] this is the part you downplay
+
+### moment 2 · 5:16
+why: it speaks to the "i'm not good at anything" feeling and gives one prerequisite, curiosity, that anyone can claim.
+- [youtube] what if you're not "good at anything"? #curiosity #highschool
+- [instagram] you don't need a finished resume at 16. you need curiosity.
+- [tiktok] you don't need a resume at 16
+
+### moment 3 · 6:03
+why: a concrete exercise that listeners can do right away, with the method explained in the clip.
+- [youtube] this is the I love, I know exercise #selfdiscovery #journaling
+- [instagram] try this: write "i love" and "i know" and don't overthink it.
+- [tiktok] this is the I LOVE / I KNOW list
+
+### moment 4 · 11:42
+why: it reframes brainstorming as a mental health tool instead of a chore, and it's quotable.
+- [youtube] this is why learning about yourself feels like HOPE #selflove #identity
+- [instagram] when you brainstorm who you are, you call your future self into the present.
+- [tiktok] this is how you build HOPE
+
+### moment 5 · 22:18
+why: it gives permission to write badly and explains why that's faster, and it works for any writing or creative project.
+- [youtube] this is why your first draft should be BAD #writingtips #perfectionism
+- [instagram] expect a bad first draft. it's the fastest way to a good one.
+- [tiktok] write the bad first draft
+
+### moment 6 · 28:53
+why: it lowers the pressure around rejection with a calm, reassuring reframe, and it's a line a stressed teen might need to hear.
+- [youtube] this is why college won't decide your whole LIFE #collegestress #rejection
+- [instagram] college does not determine the rest of your life. here's why it feels like it does.
+- [tiktok] this is NOT your whole life
+
+## ep 150 · 150. Mental Health in College Q+A: Burnout, Getting Rejected, Stress, & Self-Care
+
+### moment 1 · 3:33
+why: a concrete, reusable tip: schedule self-care before you're stressed so it's already a habit when things get hard.
+- [youtube] this is preventative self-care #college #selfcare
+- [instagram] don't wait until you're overwhelmed to do self-care. build it in first.
+- [tiktok] this is SELF-CARE that works
+
+### moment 2 · 9:36
+why: the marketing-score analogy is a surprising reframe for why a so-so "7.5" life never feels great, and it gives the 80/20 rule a clear job.
+- [youtube] this is why a 7.5 life feels flat #college #mentalhealth
+- [instagram] why "it wasn't bad" days never feel like enough, and what to do about it
+- [tiktok] this is why "fine" feels flat
+
+### moment 3 · 15:44
+why: a personal reframe from sadie: time flying means you're okay, because in treatment a single day felt like a year.
+- [youtube] this is what fast time means #college #healing
+- [instagram] in treatment a week felt like a decade. now time flies, and that's a good sign.
+- [tiktok] time flying is a good SIGN
+
+### moment 4 · 18:51
+why: relatable and specific: she put four classes in one day and stacked the same subject, and her fix is clear and gives permission to course correct.
+- [youtube] my freshman year scheduling MISTAKE #college #burnout
+- [instagram] i put four classes in one day. here's what burnout taught me about my schedule.
+- [tiktok] my freshman schedule MISTAKE
+
+### moment 5 · 28:40
+why: names a simple idea for anyone waiting on a decision: don't suffer twice. it works for rejection, results, or any dreaded outcome.
+- [youtube] this is how to stop suffering TWICE #college #rejection
+- [instagram] ruminating before bad news means you feel it twice. here's how to stop.
+- [tiktok] this is suffering TWICE
+
+### moment 6 · 24:07
+why: a warm, direct answer to rejection: reframing "i didn't get in" as "it wasn't meant to be," with sadie's own high school rejections behind it.
+- [youtube] this is how to handle REJECTION #college #rejection
+- [instagram] if you didn't get in, it's because it wasn't meant to be. here's how i got there.
+- [tiktok] this is how to handle REJECTION
+
+## ep 149 · 149. How to THRIVE as a College Student aka YOUR ULTIMATE COLLEGE TOOLKIT feat Dr. Olivo & Dr. Seidler
+
+### moment 1 · 40:00
+why: a clear reframe that assertiveness isn't aggression, and it works as a one-breath dialectic. anyone who struggles to set boundaries can use it.
+- [youtube] being kind and FIRM at once #dbt #boundaries
+- [instagram] you can be gentle and assertive at the same time. here's how.
+- [tiktok] this is what assertive actually is
+
+### moment 2 · 34:06
+why: a concrete tip for big decisions. it gives a simple check (sleep, food, water) before you quit or end a friendship, and it takes the pressure off.
+- [youtube] before you quit, try SLEEP #dbt #college
+- [instagram] before you drop out or cut someone off, check your sleep and food first.
+- [tiktok] this is what to do before a big decision
+
+### moment 3 · 45:16
+why: it speaks straight to the shame of struggling in freshman year. the Penn Face and "loneliest time" lines make it a validating clip for anyone who feels behind.
+- [youtube] this is why freshman year feels LONELY #college #mentalhealth
+- [instagram] freshman year was the loneliest time for almost everyone, even the ones who look fine.
+- [tiktok] this is why everyone looks fine
+
+### moment 4 · 51:00
+why: a surprising reframe of the happiness myth. it gives permission to feel neutral or unsettled in a new place and offers other emotions to look for.
+- [youtube] you don't have to be HAPPY in college #college #happiness
+- [instagram] most people are feeling kind of neutral right now, and that's okay.
+- [tiktok] this is the happiness myth
+
+### moment 5 · 27:00
+why: a concrete skill (cope ahead) explained with a basketball analogy and a worst-case-scenario twist. it works for any hard thing coming up, from a speech to an exam.
+- [youtube] this is how to COPE AHEAD #dbt #anxiety
+- [instagram] you might handle the hard thing better than you think. rehearse it that way.
+- [tiktok] this is coping ahead
+
+### moment 6 · 23:39
+why: a practical emotional "savings account" tip with easy examples (a candle, a walk, coffee). it is a low-effort way to feel better, and the point about variety is useful.
+- [youtube] this is your emotional SAVINGS account #dbt #selfcare
+- [instagram] do one small thing today for the sole purpose of feeling good. a candle counts.
+- [tiktok] this is an emotional savings account
+
+## ep 146 · 146. How to Stop Rejecting Reality & Avoiding Improvement: Skills You NEED if You’re Struggling
+
+### moment 1 · 1:21
+why: the whole episode in one idea. "not making things worse" is a clear, low-pressure claim that works for anyone who feels too overwhelmed to fix everything.
+- [youtube] this is net neutral, and it's enough #dbt #mentalhealth
+- [instagram] you don't have to fix your life today. you just have to not make it worse.
+- [tiktok] you don't have to get better today
+
+### moment 2 · 3:13
+why: a surprising, story-like reframe of why "just accept it" and "just change it" each fail alone, and why the dialectic works.
+- [youtube] why acceptance alone FAILS #dbt #therapy
+- [instagram] told to accept it, they heard "you're stuck." told to change it, they heard "it's your fault."
+- [tiktok] accept it vs change it? both.
+
+### moment 3 · 18:42
+why: a concrete, usable skill with a surprising mechanism (the dive reflex). it's an in-the-moment tip people will save.
+- [youtube] this is the TIP skill for panic #dbt #anxiety
+- [instagram] a bowl of ice water can lower your heart rate in seconds. here's why it works.
+- [tiktok] the ice water trick, explained
+
+### moment 4 · 23:26
+why: a short, quotable line paired with a practical way to sit through an urge, plus a personal migraine example.
+- [youtube] this is how to ride the WAVE #dbt #copingskills
+- [instagram] no emotion, thought, or urge lasts forever. our bodies can't hold it.
+- [tiktok] this feeling comes in waves
+
+### moment 5 · 28:00
+why: a clear reframe of pain versus suffering, tied to the idea that rejecting reality adds to the suffering. it ends on a hopeful note.
+- [youtube] rejecting reality turns PAIN into suffering #dbt #acceptance
+- [instagram] pain can't be avoided. rejecting reality is what turns it into suffering.
+- [tiktok] pain vs suffering: what's the difference
+
+### moment 6 · 31:54
+why: an easy, concrete tip that's different from the usual "just be positive" advice. it explains why planning small joys steadies your mood swings.
+- [youtube] plan your small JOYS on purpose #dbt #depression
+- [instagram] plan your coffee, your show, your friend. small joys steady your baseline.
+- [tiktok] schedule the small good things
+
+## ep 135 · 135. Q+A: Self-Care, School Burnout, Social Media, Seeking Help, & More!
+
+### moment 1 · 2:56
+why: a clear, reusable framework. the "pros and cons of doing it AND not doing it" twist is easy to grasp, and it sits in the social media topic that does well on shorts.
+- [youtube] this is the SMARTER pros and cons #dbt #socialmedia
+- [instagram] most pros and cons lists skip the half that actually matters
+- [tiktok] pros and cons, but make it DBT
+
+### moment 2 · 6:01
+why: a relatable, honest line ("if it was that simple, no one would be on social media") that names the real problem with phone habits without shaming anyone.
+- [youtube] scrolling less is not SIMPLE #socialmedia #phoneaddiction
+- [instagram] if it were that simple, no one would be on social media
+- [tiktok] why willpower alone doesn't fix scrolling
+
+### moment 3 · 9:44
+why: a short, concrete tip anyone can try tonight, with a funny bit about finding it on tiktok.
+- [youtube] this is the grayscale TRICK #socialmedia #screentime
+- [instagram] a tiktok tip for quitting tiktok (yes, it's ironic, yes, it works)
+- [tiktok] make your phone boring on purpose
+
+### moment 4 · 15:17
+why: a counterintuitive sleep reframe from a personal line ("i can't shut my brain off"). it pushes back on the usual screen-time advice.
+- [youtube] mindless TV helped my sleep #sleep #selfcare
+- [instagram] i used to lie awake for four hours. this is what finally helped
+- [tiktok] the bedtime habit "experts" say no to
+
+### moment 5 · 19:52
+why: a clear claim about burnout. the idea that most of your time just needs to be going in a good direction takes the pressure off being perfect.
+- [youtube] burnout and the balance RULE #burnout #collegelife
+- [instagram] you don't have to do everything right to avoid burnout
+- [tiktok] the rule that keeps burnout away
+
+### moment 6 · 40:10
+why: a practical plan for a topic people rarely get advice on. "overcorrect and fill the emotional bank" is a quotable reframe for any hard week.
+- [youtube] this is period week PREP #selfcare #mentalhealth
+- [instagram] what i do the week before my period to protect my mental health
+- [tiktok] fill your emotional bank BEFORE it's hard
+
+## ep 132 · 132. 10 Coping Skills You NEED to Know - DBT Education
+
+### moment 1 · 6:59
+why: the mammalian diving reflex is a surprising, concrete tip that works as a standalone clip, and the "it will work, not i hope" line gives a clear promise.
+- [youtube] this is why ice water STOPS a panic attack #dbt #anxiety
+- [instagram] this is why dunking your face in ice water calms a panic attack
+- [tiktok] this is why ice water works
+
+### moment 2 · 10:46
+why: the office example reframes distraction as something that wears out, and explains why a body-based skill can be used every day.
+- [youtube] why distraction stops WORKING when you overuse it #dbt #copingskills
+- [instagram] why watching the same comfort show every time you're stressed stops working
+- [tiktok] why distraction stops working
+
+### moment 3 · 17:57
+why: it explains guilt, fear and depression as emotions with a job, then makes the case for doing the opposite of what they push you toward.
+- [youtube] this is what your emotions want you to DO #dbt #emotions
+- [instagram] this is what depression, anxiety and anger are each telling you to do
+- [tiktok] this is what your emotions want
+
+### moment 4 · 22:35
+why: the stop skill is a simple first step for a crisis, and the major-choice example shows how emotion mind makes decisions for you.
+- [youtube] this is why you STOP before you do anything else #dbt #stopskill
+- [instagram] this is what to do first when you're too upset to think straight
+- [tiktok] this is crisis survival 101
+
+### moment 5 · 26:00
+why: it says all emotions are valid but not always proportionate, which is a clear claim, and it walks through a relatable parents-and-friends scenario.
+- [youtube] the truth about FEELINGS that aren't proportionate #dbt #emotions
+- [instagram] your feelings are valid, but they might not be accurate. here's how to check
+- [tiktok] the truth about big feelings
+
+### moment 6 · 31:58
+why: it's a personal line about rewiring the "everything sucks" thought, and it shows what planning small positives did for sadie's baseline.
+- [youtube] this is what helped me when I was DEPRESSED #dbt #recovery
+- [instagram] when i was depressed, my brain said i had nothing going for me. this changed it
+- [tiktok] this is how my baseline changed
+
+## ep 129 · 129. New Years Resolutions For Your Mental Health: SMART Goals, My 2023 Intentions, + More
+
+### moment 1 · 2:08
+why: a surprising reframe that ties anxiety to over-ambitious goals, and the vicious cycle is explained in plain words that make sense with no context.
+- [youtube] why anxious people set goals they can't keep #goals #anxiety
+- [instagram] this is why anxiety makes us set goals that are too big
+- [tiktok] this is why your goals feel IMPOSSIBLE
+
+### moment 2 · 4:23
+why: a clear claim that "i won't be depressed" is an outcome you can't control, and the fix is to set goals around behaviors you can.
+- [youtube] the truth about mental health goals you can't control #mentalhealth #goals
+- [instagram] why "i want to stop being anxious" is a goal you can't actually check off
+- [tiktok] the truth about mental health GOALS
+
+### moment 3 · 8:03
+why: a personal line with a concrete tip. sadie shows how she caught a "they don't actually like me" thought and rewired it into a daily affirmation.
+- [youtube] this is what rewiring a negative belief actually looks like #selfesteem #dbt
+- [instagram] a friend waved and i decided they didn't mean it. here's how i changed that thought
+- [tiktok] this is what REWIRING a thought looks like
+
+### moment 4 · 9:44
+why: a surprising reframe of coping skills as a habit, so that when you struggle you can run on autopilot and let the skills do the work.
+- [youtube] why practicing coping skills when you're calm matters #copingskills #dbt
+- [instagram] practice your coping skills now so they run on autopilot when you're struggling
+- [tiktok] why coping skills need PRACTICE
+
+### moment 5 · 14:04
+why: a concrete, relatable tip for the "realistic" part of a smart goal (check your timeline with someone else, like a 5k plan), with a funny line about running three miles tomorrow.
+- [youtube] why realistic goals are harder than they look #smartgoals #goalsetting
+- [instagram] "i'll just run three miles tomorrow" is not a plan. here's how to check your timeline
+- [tiktok] why REALISTIC goals are so hard
+
+### moment 6 · 24:44
+why: a personal line that makes a clear claim. following your emotions on repeat keeps things the same, and opposite action is what shifted sadie's depression and anxiety.
+- [youtube] this is what got me out of my worst depression #oppositeaction #dbt
+- [instagram] doing what your emotions tell you to do on repeat keeps everything the same
+- [tiktok] this is what actually changed my MOOD
+
+## ep 128 · 128. Ally Petitti on Anxiety, Health and Childhood Struggles, & Advice for Teens
+
+### moment 1 · 5:34
+why: a clear, usable claim about labels that anyone with a diagnosis (or without one) can take away, and it needs no episode context.
+- [youtube] why you don't need ONE label for what you feel #anxiety #teenmentalhealth
+- [instagram] this is why you don't have to fit into one box with your mental health
+- [tiktok] this is why labels aren't the LIMIT
+
+### moment 2 · 6:00
+why: a personal line that reframes busyness as avoidance, and teens will recognize the club-every-day pattern right away.
+- [youtube] this is what AVOIDING your feelings looks like #anxiety #teenmentalhealth
+- [instagram] this is what staying busy to avoid your feelings actually looks like
+- [tiktok] this is what AVOIDANCE looks like
+
+### moment 3 · 8:33
+why: a relatable, surprising line about being the friend everyone came to for anxiety advice while still struggling, with the stigma of therapy in school as context.
+- [youtube] the truth about being the friend who has it ALL figured out #anxiety #relationships
+- [instagram] the truth about being the friend everyone comes to for advice while you're struggling too
+- [tiktok] the truth about the "advice friend"
+
+### moment 4 · 24:58
+why: a concrete tip. baby exposures are broken into tiny steps (one night a week without her grandma), so it feels doable rather than scary.
+- [youtube] this is what a baby EXPOSURE looks like for anxiety #anxiety #exposuretherapy
+- [instagram] this is what a tiny first step in exposure therapy actually looks like
+- [tiktok] this is what a baby EXPOSURE is
+
+### moment 5 · 26:27
+why: a clear claim with a practical reason. the urge to avoid is normal, and the fix is to do the opposite, which covers jobs, friends and studying.
+- [youtube] why avoiding anxiety makes it WORSE #anxiety #exposuretherapy
+- [instagram] why facing anxiety is harder than it looks (and why it's worth it)
+- [tiktok] why avoiding makes anxiety WORSE
+
+### moment 6 · 28:00
+why: a hot take for the college-bound audience. freshman year looks perfect online and feels hard, and hearing that normalizes it.
+- [youtube] the truth about FRESHMAN year nobody posts #college #socialmedia
+- [instagram] the truth about freshman year that social media doesn't show you
+- [tiktok] the truth about freshman YEAR
+
+## ep 123 · 123. Q+A: Staying Healthy in College, Eating Habits, Starting Therapy, & More!
+
+### moment 1 · 7:51
+why: a clear claim that answers a question lots of people are afraid to ask, and it needs no context from the episode.
+- [youtube] Therapy is for you even if you're not in crisis #therapy #mentalhealth
+- [instagram] you don't need a diagnosis to deserve therapy
+- [tiktok] this is why therapy isn't just for crises
+
+### moment 2 · 10:38
+why: a concrete, usable script for asking parents about therapy, with the DBT skill named so it's easy to search and save.
+- [youtube] DEAR MAN: how to ask your parents for therapy #dbt #therapy
+- [instagram] a DBT script for asking your parents to start therapy
+- [tiktok] this is how to ask for therapy
+
+### moment 3 · 4:32
+why: a personal, practical tip. the meal plan sounds backwards, then sadie explains why it removed the anxiety of deciding what to eat.
+- [youtube] The 3 meal options that helped my recovery #eatingdisorder #recovery
+- [instagram] a meal plan sounds like control, but it helped me stop bingeing
+- [tiktok] this is the meal plan that helped me
+
+### moment 4 · 16:35
+why: a reframe of the college mental health dip. high school builds in structure and college makes you create it yourself.
+- [youtube] Why your mental health dips in COLLEGE #college #mentalhealth
+- [instagram] high school built your routine for you. college doesn't.
+- [tiktok] this is why college feels so hard
+
+### moment 5 · 36:49
+why: a personal line that speaks to anyone trying to help a friend who has given up, with simple advice that doesn't need the rest of the episode.
+- [youtube] How to help a friend who thinks nothing will work #depression #friendship
+- [instagram] i didn't want help. here's what my friends did that worked.
+- [tiktok] this is how to help a hopeless friend
+
+### moment 6 · 22:43
+why: a short, practical tip. sadie treats daylight savings as a known vulnerability and plans around it, which is a calm way to handle the darker months.
+- [youtube] This is how to prep for the darker months #winterblues #sad
+- [instagram] less daylight is a vulnerability, so plan for it
+- [tiktok] this is your winter mental health plan
+
+## ep 122 · 122. Ending Institutionalized Child Abuse feat. Breaking Code Silence - THE TROUBLED TEEN INDUSTRY
+
+### moment 1 · 3:43
+why: sadie's clearest personal line, that treatment works and that's exactly why regulating bad programs matters. it's a warm, standalone claim that frames the whole topic.
+- [youtube] This Is Why We Regulate Therapy Programs #mentalhealth #tti
+- [instagram] mental health treatment works. that's exactly why this has to be REGULATED.
+- [tiktok] this is why we REGULATE treatment
+
+### moment 2 · 7:26
+why: a personal turning point: she went from going through the motions to choosing to get better, because someone asked if she wanted to be there. it reads as a surprising reframe on consent in therapy.
+- [youtube] Therapy Only Works If You CHOOSE It #therapy #tti
+- [instagram] the moment everything shifted for me was when someone asked if i wanted to be there.
+- [tiktok] what changed when they asked me
+
+### moment 3 · 15:24
+why: a concrete, portable test for spotting stigma: compare the care to how a broken leg would be treated. anyone can use it for any program.
+- [youtube] The Broken Leg Test for Mental Health Care #mentalhealth #tti
+- [instagram] a quick check for mental health stigma: swap in a broken leg and see if it still makes sense.
+- [tiktok] the broken leg test for treatment
+
+### moment 4 · 6:21
+why: the stats land fast and stand alone: 6,000 facilities, $23 billion, 200,000 kids a year, zero federal legislation. a clear claim with no context needed.
+- [youtube] This Is the Troubled Teen Industry #tti #mentalhealth
+- [instagram] 6,000 programs. $23 billion. 200,000 kids a year. zero federal LAW.
+- [tiktok] this is the troubled teen industry
+
+### moment 5 · 28:38
+why: a practical tip for parents: you can find real, evidence-based care without a paid consultant. sadie backs it with her own stay at mclean, and bobby adds how programs stage tours with chosen kids and scripts.
+- [youtube] How Programs Stage Tours for Parents #tti #parenting
+- [instagram] programs pick a few kids and give them a script before parents visit. here's what that looks like.
+- [tiktok] what the brochure doesn't show
+
+### moment 6 · 67:45
+why: the most actionable close of the episode: two google searches that reveal a harmful program fast, plus where to report one. it works for any parent or friend.
+- [youtube] Google This Before Any Treatment Program #tti #mentalhealth
+- [instagram] before anyone enrolls in a program, google its name plus "survivor stories." that's it.
+- [tiktok] google this first
+
+## ep 116 · 116. Lindsey Simcik on Being Okay with Being Single, Using Discipline to Find Freedom, Thriving in the Chaos of College
+
+### moment 1 · 38:03
+why: a personal reframe from "being single sucks" to "i'd be okay if i never met someone," which is the clearest single-season payoff in the episode.
+- [youtube] this is what being single taught me #singlelife #selflove
+- [instagram] i got to a point where i thought, if i never meet someone, i'll be okay.
+- [tiktok] this is being OKAY alone
+
+### moment 2 · 39:32
+why: a plain, quotable test for any relationship, and it works with zero context.
+- [youtube] this is how the right relationship feels #relationships #selfworth
+- [instagram] the right relationship should not feel chaotic. it should feel like peace.
+- [tiktok] the right one feels like PEACE
+
+### moment 3 · 27:21
+why: the river-and-riverbed image makes "discipline gives you freedom" click, and it's a surprising reframe for anyone who thinks structure kills creativity.
+- [youtube] this is how discipline gives you freedom #discipline #college
+- [instagram] i thought artists don't thrive in structure. i was wrong.
+- [tiktok] this is how structure gives FREEDOM
+
+### moment 4 · 8:01
+why: a concrete anxiety tip you can try right now, with hands on the body and a short check-in, plus breath and therapy as follow-ups.
+- [youtube] this is a simple way to calm anxiety #anxiety #nervoussystem
+- [instagram] when anxiety hits my body, i put my hands on it and ask what i need.
+- [tiktok] hands on your body when ANXIOUS
+
+### moment 5 · 36:48
+why: an honest personal story of choosing yourself, including the part where she admits she didn't always enjoy being alone, which makes it feel real.
+- [youtube] this is what chasing the wrong people taught me #dating #healing
+- [instagram] i didn't like spending friday nights with myself. then i did.
+- [tiktok] this is learning to like your OWN company
+
+### moment 6 · 21:57
+why: a practical list of college hacks nobody tells you, and it makes the case that you shouldn't have to figure it out alone.
+- [youtube] this is what no one tells you about college #college #freshmanyear
+- [instagram] walk to your classrooms the day before. no one tells you this stuff.
+- [tiktok] this is the college advice NOBODY gives
+
+## ep 114 · 114. SUICIDE PREVENTION: My Experience, Crisis Survival Skills, + Long-Term Recovery
+
+### moment 1 · 5:36
+why: a clear reframe from her own story. keeping suicide as a "back burner" option kept the ideation going, and the clip needs no graphic detail or backstory (runs to about 6:12).
+- [youtube] this is why the thoughts kept COMING back #suicideprevention #mentalhealth
+- [instagram] i realized i was keeping suicide as a plan B. that was the problem.
+- [tiktok] the PLAN B that kept me stuck
+
+### moment 2 · 14:22
+why: a surprising, science-backed reframe that anyone can use on a spiraling thought. we're bad at predicting what will matter in 10 years (runs to about 15:12).
+- [youtube] this is why your brain is WRONG about the future #mentalhealth #psychology
+- [instagram] we're really bad at predicting what will matter in 10 years. the science backs it up.
+- [tiktok] we're BAD at predicting what matters
+
+### moment 3 · 17:10
+why: it explains why these thoughts are so hard to quit. they can work as a self-soothing habit, so the coping mechanism has to be replaced (runs to about 18:07).
+- [youtube] this is why suicidal thoughts are so HARD to quit #suicideprevention #depression
+- [instagram] suicidal thoughts can become a way to self-soothe, which is why they're so hard to quit.
+- [tiktok] this is why it's so HARD to quit
+
+### moment 4 · 34:13
+why: a concrete tip for the middle of a crisis. shrink the goal from "get through tonight" to the next 30 seconds (runs to about 35:00).
+- [youtube] when it feels too big, think 30 SECONDS #crisis #mentalhealth
+- [instagram] in crisis, don't plan the night. just plan the next 30 seconds.
+- [tiktok] the next 30 SECONDS is enough
+
+### moment 5 · 35:20
+why: her number one skill, said plainly, ending with an open invitation to DM her. it's warm and works on its own (runs to about 36:06).
+- [youtube] this is the number one skill: ask for HELP #suicideprevention #mentalhealth
+- [instagram] if i could keep one skill from this episode, it's asking for help. no one should do this alone.
+- [tiktok] ask for HELP. no one does this alone
+
+### moment 6 · 53:32
+why: useful for the friend or family member watching. don't problem-solve, just validate and say you'd miss them (runs to about 54:06).
+- [youtube] when someone is struggling, don't try to FIX it #suicideprevention #support
+- [instagram] you can't solve it for them. be there, listen, and tell them you'd miss them.
+- [tiktok] don't FIX it. just stay.
+
+## ep 112 · 112. Struggling with Depression as a Perfectionist: Dr. Margaret Rutherford on Perfectly Hidden Depression
+
+### moment 1 · 7:23
+why: dr. rutherford explains how the term "perfectly hidden depression" came about and why people who deny being depressed still can't reach their painful emotions. it's a clear, self-contained definition.
+- [youtube] this is perfectly hidden DEPRESSION (and why it's missed) #depression #perfectionism
+- [instagram] they swore they weren't depressed. they just couldn't feel the pain.
+- [tiktok] this is hidden DEPRESSION
+
+### moment 2 · 8:29
+why: a surprising reframe: perfectionism isn't only a habit to fix, it can be camouflage for pain. the "why" matters more than the "how to fix it."
+- [youtube] this is perfectionism as CAMOUFLAGE | Dr. Margaret Rutherford #perfectionism #depression
+- [instagram] perfectionism isn't always a strength. sometimes it's hiding pain.
+- [tiktok] perfectionism can be CAMOUFLAGE
+
+### moment 3 · 14:31
+why: a clean answer to a question lots of people google: how high functioning depression differs from perfectly hidden depression (knowing you're depressed vs. not being able to access it).
+- [youtube] high functioning vs. HIDDEN depression, explained #depression #mentalhealth
+- [instagram] high functioning depression and perfectly hidden depression aren't the same.
+- [tiktok] this is NOT high functioning depression
+
+### moment 4 · 19:47
+why: a concrete checklist of signs, with relatable examples like always taking responsibility, counting your blessings, and being a friend nobody really knows. it makes people recognize themselves.
+- [youtube] this is what hidden depression looks like #depression #perfectionism
+- [instagram] you're a great friend, but nobody really knows you. that can be a sign.
+- [tiktok] signs of hidden DEPRESSION
+
+### moment 5 · 31:56
+why: a practical script for supporting a friend who hides their struggles, starting with talking about yourself and inviting, not accusing.
+- [youtube] a therapist's advice on helping a friend who HIDES it #depression #friendship
+- [instagram] how to help a friend who never admits they're struggling (without pushing)
+- [tiktok] help a friend who HIDES it
+
+### moment 6 · 41:06
+why: the Jenga analogy is a memorable, hopeful image for people afraid that opening up will make everything collapse. it's a gentle takeaway for someone just starting.
+- [youtube] this is why healing feels like JENGA | Dr. Margaret Rutherford #depression #healing
+- [instagram] you don't have to drop the armor all at once. pull out one piece.
+- [tiktok] healing is like JENGA
+
+## ep 106 · 106. Dr. Judy Ho on Why We Self-Sabotage + How to Stop
+
+### moment 1 · 3:17
+why: a plain definition of self-sabotage plus the two-drives idea (rewards vs. threat) gives a first-time viewer the whole concept in under a minute.
+- [youtube] This is SELF-SABOTAGE, explained | Dr. Judy Ho #selfsabotage #psychology
+- [instagram] this is what self-sabotage actually is: getting in your own way on purpose-ish
+- [tiktok] this is SELF-SABOTAGE
+
+### moment 2 · 8:09
+why: concrete, recognizable examples (same new year goal, picking a fight in a good relationship, quitting five pounds from the finish) let viewers see themselves fast.
+- [youtube] Red flags you're SELF-SABOTAGING | Dr. Judy Ho #selfsabotage #redflags
+- [instagram] same goal every january, quit by march? that's a pattern, not a character flaw
+- [tiktok] the SELF-SABOTAGE red flags
+
+### moment 3 · 15:03
+why: a surprising reframe: procrastination isn't laziness, it's often perfectionism and the need for control, and it ties to the studying example gen z knows well.
+- [youtube] This is why you PROCRASTINATE (it's not laziness) #procrastination #perfectionism
+- [instagram] you're not lazy. if you can't do it perfectly, you don't want to start at all
+- [tiktok] procrastination isn't LAZINESS
+
+### moment 4 · 18:21
+why: a concrete tip. positive visualization isn't enough, so plan for the barriers with "if/then" statements, with an example anyone can copy tonight.
+- [youtube] This is the IF-THEN trick for studying | Dr. Judy Ho #studytips #selfsabotage
+- [instagram] visualize the A, then visualize what will get in your way. here's the if-then plan
+- [tiktok] the IF-THEN plan for studying
+
+### moment 5 · 22:30
+why: a single, doable action step that needs no tools: one question to ask after a bad feeling or a regretted choice.
+- [youtube] This is the ONE question to ask yourself | Dr. Judy Ho #selfawareness #mentalhealth
+- [instagram] next time you regret something, ask: what was i thinking just before this?
+- [tiktok] ask this after you spiral
+
+### moment 6 · 28:21
+why: a myth-busting claim that lowers shame: self-sabotage isn't just something that happens to you, and it isn't only for people with low self-esteem or lazy people.
+- [youtube] This is the SELF-SABOTAGE myth to drop | Dr. Judy Ho #selfsabotage #shame
+- [instagram] self-sabotage isn't just bad luck, and it isn't laziness. there's a reason and a fix
+- [tiktok] self-sabotage is not RANDOM
