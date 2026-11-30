@@ -4316,3 +4316,117 @@ why: a practical list of college hacks nobody tells you, and it makes the case t
 - [youtube] this is what no one tells you about college #college #freshmanyear
 - [instagram] walk to your classrooms the day before. no one tells you this stuff.
 - [tiktok] this is the college advice NOBODY gives
+
+## ep 114 · 114. SUICIDE PREVENTION: My Experience, Crisis Survival Skills, + Long-Term Recovery
+
+### moment 1 · 5:36
+why: a clear reframe from her own story. keeping suicide as a "back burner" option kept the ideation going, and the clip needs no graphic detail or backstory (runs to about 6:12).
+- [youtube] this is why the thoughts kept COMING back #suicideprevention #mentalhealth
+- [instagram] i realized i was keeping suicide as a plan B. that was the problem.
+- [tiktok] the PLAN B that kept me stuck
+
+### moment 2 · 14:22
+why: a surprising, science-backed reframe that anyone can use on a spiraling thought. we're bad at predicting what will matter in 10 years (runs to about 15:12).
+- [youtube] this is why your brain is WRONG about the future #mentalhealth #psychology
+- [instagram] we're really bad at predicting what will matter in 10 years. the science backs it up.
+- [tiktok] we're BAD at predicting what matters
+
+### moment 3 · 17:10
+why: it explains why these thoughts are so hard to quit. they can work as a self-soothing habit, so the coping mechanism has to be replaced (runs to about 18:07).
+- [youtube] this is why suicidal thoughts are so HARD to quit #suicideprevention #depression
+- [instagram] suicidal thoughts can become a way to self-soothe, which is why they're so hard to quit.
+- [tiktok] this is why it's so HARD to quit
+
+### moment 4 · 34:13
+why: a concrete tip for the middle of a crisis. shrink the goal from "get through tonight" to the next 30 seconds (runs to about 35:00).
+- [youtube] when it feels too big, think 30 SECONDS #crisis #mentalhealth
+- [instagram] in crisis, don't plan the night. just plan the next 30 seconds.
+- [tiktok] the next 30 SECONDS is enough
+
+### moment 5 · 35:20
+why: her number one skill, said plainly, ending with an open invitation to DM her. it's warm and works on its own (runs to about 36:06).
+- [youtube] this is the number one skill: ask for HELP #suicideprevention #mentalhealth
+- [instagram] if i could keep one skill from this episode, it's asking for help. no one should do this alone.
+- [tiktok] ask for HELP. no one does this alone
+
+### moment 6 · 53:32
+why: useful for the friend or family member watching. don't problem-solve, just validate and say you'd miss them (runs to about 54:06).
+- [youtube] when someone is struggling, don't try to FIX it #suicideprevention #support
+- [instagram] you can't solve it for them. be there, listen, and tell them you'd miss them.
+- [tiktok] don't FIX it. just stay.
+
+## ep 112 · 112. Struggling with Depression as a Perfectionist: Dr. Margaret Rutherford on Perfectly Hidden Depression
+
+### moment 1 · 7:23
+why: dr. rutherford explains how the term "perfectly hidden depression" came about and why people who deny being depressed still can't reach their painful emotions. it's a clear, self-contained definition.
+- [youtube] this is perfectly hidden DEPRESSION (and why it's missed) #depression #perfectionism
+- [instagram] they swore they weren't depressed. they just couldn't feel the pain.
+- [tiktok] this is hidden DEPRESSION
+
+### moment 2 · 8:29
+why: a surprising reframe: perfectionism isn't only a habit to fix, it can be camouflage for pain. the "why" matters more than the "how to fix it."
+- [youtube] this is perfectionism as CAMOUFLAGE | Dr. Margaret Rutherford #perfectionism #depression
+- [instagram] perfectionism isn't always a strength. sometimes it's hiding pain.
+- [tiktok] perfectionism can be CAMOUFLAGE
+
+### moment 3 · 14:31
+why: a clean answer to a question lots of people google: how high functioning depression differs from perfectly hidden depression (knowing you're depressed vs. not being able to access it).
+- [youtube] high functioning vs. HIDDEN depression, explained #depression #mentalhealth
+- [instagram] high functioning depression and perfectly hidden depression aren't the same.
+- [tiktok] this is NOT high functioning depression
+
+### moment 4 · 19:47
+why: a concrete checklist of signs, with relatable examples like always taking responsibility, counting your blessings, and being a friend nobody really knows. it makes people recognize themselves.
+- [youtube] this is what hidden depression looks like #depression #perfectionism
+- [instagram] you're a great friend, but nobody really knows you. that can be a sign.
+- [tiktok] signs of hidden DEPRESSION
+
+### moment 5 · 31:56
+why: a practical script for supporting a friend who hides their struggles, starting with talking about yourself and inviting, not accusing.
+- [youtube] a therapist's advice on helping a friend who HIDES it #depression #friendship
+- [instagram] how to help a friend who never admits they're struggling (without pushing)
+- [tiktok] help a friend who HIDES it
+
+### moment 6 · 41:06
+why: the Jenga analogy is a memorable, hopeful image for people afraid that opening up will make everything collapse. it's a gentle takeaway for someone just starting.
+- [youtube] this is why healing feels like JENGA | Dr. Margaret Rutherford #depression #healing
+- [instagram] you don't have to drop the armor all at once. pull out one piece.
+- [tiktok] healing is like JENGA
+
+## ep 106 · 106. Dr. Judy Ho on Why We Self-Sabotage + How to Stop
+
+### moment 1 · 3:17
+why: a plain definition of self-sabotage plus the two-drives idea (rewards vs. threat) gives a first-time viewer the whole concept in under a minute.
+- [youtube] This is SELF-SABOTAGE, explained | Dr. Judy Ho #selfsabotage #psychology
+- [instagram] this is what self-sabotage actually is: getting in your own way on purpose-ish
+- [tiktok] this is SELF-SABOTAGE
+
+### moment 2 · 8:09
+why: concrete, recognizable examples (same new year goal, picking a fight in a good relationship, quitting five pounds from the finish) let viewers see themselves fast.
+- [youtube] Red flags you're SELF-SABOTAGING | Dr. Judy Ho #selfsabotage #redflags
+- [instagram] same goal every january, quit by march? that's a pattern, not a character flaw
+- [tiktok] the SELF-SABOTAGE red flags
+
+### moment 3 · 15:03
+why: a surprising reframe: procrastination isn't laziness, it's often perfectionism and the need for control, and it ties to the studying example gen z knows well.
+- [youtube] This is why you PROCRASTINATE (it's not laziness) #procrastination #perfectionism
+- [instagram] you're not lazy. if you can't do it perfectly, you don't want to start at all
+- [tiktok] procrastination isn't LAZINESS
+
+### moment 4 · 18:21
+why: a concrete tip. positive visualization isn't enough, so plan for the barriers with "if/then" statements, with an example anyone can copy tonight.
+- [youtube] This is the IF-THEN trick for studying | Dr. Judy Ho #studytips #selfsabotage
+- [instagram] visualize the A, then visualize what will get in your way. here's the if-then plan
+- [tiktok] the IF-THEN plan for studying
+
+### moment 5 · 22:30
+why: a single, doable action step that needs no tools: one question to ask after a bad feeling or a regretted choice.
+- [youtube] This is the ONE question to ask yourself | Dr. Judy Ho #selfawareness #mentalhealth
+- [instagram] next time you regret something, ask: what was i thinking just before this?
+- [tiktok] ask this after you spiral
+
+### moment 6 · 28:21
+why: a myth-busting claim that lowers shame: self-sabotage isn't just something that happens to you, and it isn't only for people with low self-esteem or lazy people.
+- [youtube] This is the SELF-SABOTAGE myth to drop | Dr. Judy Ho #selfsabotage #shame
+- [instagram] self-sabotage isn't just bad luck, and it isn't laziness. there's a reason and a fix
+- [tiktok] self-sabotage is not RANDOM
