@@ -4430,3 +4430,117 @@ why: a myth-busting claim that lowers shame: self-sabotage isn't just something 
 - [youtube] This is the SELF-SABOTAGE myth to drop | Dr. Judy Ho #selfsabotage #shame
 - [instagram] self-sabotage isn't just bad luck, and it isn't laziness. there's a reason and a fix
 - [tiktok] self-sabotage is not RANDOM
+
+## ep 105 · 105. Mental Health Advice for College Students: Tips to Master Your Routine, Relationships, Rest, Recreation, and Resources
+
+### moment 1 · 5:01
+why: a concrete, easy-to-picture scheduling rule that most incoming freshmen never hear, and it makes sense with no context.
+- [youtube] the class schedule rule that prevents BURNOUT #college #collegetips
+- [instagram] are you stacking all your classes on one day?! this is what i'd do instead
+- [tiktok] don't stack your classes
+
+### moment 2 · 13:29
+why: a small, relatable habit (the weekly reset) with a clear payoff: feeling in control when everything else feels like too much.
+- [youtube] why a weekly RESET helps your mental health #college #dormlife
+- [instagram] the tiny weekly reset that makes college feel less overwhelming
+- [tiktok] the RESET that calms my week
+
+### moment 3 · 19:22
+why: it gives shy listeners a low-pressure script for making friends, and the "first day is the least awkward" reframe is easy to remember.
+- [youtube] why you should ask for numbers on day ONE #college #makingfriends
+- [instagram] are you waiting too long to ask a classmate for their number?!
+- [tiktok] ask for their number on DAY one
+
+### moment 4 · 32:35
+why: a personal, unusual tip: sadie uses her step count as a mood check, and the details make it concrete.
+- [youtube] what your daily STEPS say about your mental health #college #selfcare
+- [instagram] what my step count tells me about my mental health in college
+- [tiktok] my steps = my mood CHECK
+
+### moment 5 · 39:30
+why: a real reframe: the independence everyone is most excited for is also the most stressful part, and it names a feeling many first-years can't explain.
+- [youtube] why college INDEPENDENCE is so stressful #college #mentalhealth
+- [instagram] the stress of college nobody warns you about (it's the thing you were excited for)
+- [tiktok] why independence is so HARD
+
+### moment 6 · 40:26
+why: it frames a new environment as a blank slate for good or bad habits, which works for anyone starting something new. trim after "susceptible to building bad habits as well" to stay near 40 seconds.
+- [youtube] college is a blank slate for HABITS, good and bad #college #habits
+- [instagram] your new environment will build habits for you, so are you choosing them?!
+- [tiktok] college is a blank SLATE
+
+## ep 102 · 102. High School, College Apps, Dating, Podcast Growth, + More feat. The Girly Girl Podcast's Carmen Applegate
+
+### moment 1 · 4:44
+why: carmen's tennis story turns "i was afraid of embarrassing myself" into a simple reframe, "no one really cares," that anyone in high school can use right away.
+- [youtube] why you're SO afraid of embarrassing yourself #highschool #teenmentalhealth
+- [instagram] you skipped the thing you wanted to try because of what people might say
+- [tiktok] no one is thinking about you
+
+### moment 2 · 9:56
+why: carmen is honest about getting deferred and then rejected by the same school, and says you end up where you need to be. it speaks to anyone stuck waiting on decisions.
+- [youtube] what college rejection TEACHES you #collegeapps #rejection
+- [instagram] rejected from the same school twice, and why she's glad it happened
+- [tiktok] rejected twice, now i'm glad
+
+### moment 3 · 11:44
+why: sadie names why college apps feel so bad: you're reduced to a sheet of paper and judged on your best parts. it's validating and puts words to a feeling many applicants can't explain.
+- [youtube] why college apps feel SO awful #collegeapps #collegestress
+- [instagram] you're boiled down to a sheet of paper and judged, and that's why it hurts
+- [tiktok] why college apps feel so awful
+
+### moment 4 · 36:32
+why: a concrete, funny breakup tip with a clear warning: you romanticize the person after being dumped, so make the "ick list" on purpose. it works as a standalone clip.
+- [youtube] the ICK list for getting over your ex #breakups #relationships
+- [instagram] why you romanticize your ex after a breakup, and the ick list that fixes it
+- [tiktok] make an ick list for your ex
+
+### moment 5 · 44:15
+why: a blunt, quotable rule for dating drama that's easy to share: pick the friend over the random guy because friends last longer.
+- [youtube] why you should pick your FRIEND over the guy #friendship #dating
+- [instagram] if it's a choice between a friend and a crush, pick your friend
+- [tiktok] pick your friend, not the guy
+
+### moment 6 · 46:01
+why: an honest reframe on happiness: if you're trying to be happy all the time, you never will be. it fits the show's tone and applies to anyone.
+- [youtube] why trying to be HAPPY all the time backfires #happiness #mentalhealth
+- [instagram] if you're trying to be happy all the time, you're never going to feel okay
+- [tiktok] you don't have to be happy always
+
+## ep 101 · 101. Auschwitz Survivor Dr. Edith Eger on Living in the Present, Uncertainty, Suppressed Emotions, and Inner Dialogues
+
+### moment 1 · 16:43
+why: a clear reframe of the mind as a prison with the key already in your pocket, and it needs no context about auschwitz.
+- [youtube] the biggest PRISON is in your mind #innerwork #healing
+- [instagram] The biggest prison is in our own mind, and the key is in our pocket
+- [tiktok] the key is already in your pocket
+
+### moment 2 · 20:38
+why: a blunt, quotable reframe of rejection that gives a viewer something to say to herself tonight.
+- [youtube] Nobody REJECTS you but you #rejection #selfworth
+- [instagram] What is rejection, really? Dr. Edith Eger's answer: it's just an English word
+- [tiktok] "nobody rejects me but me"
+
+### moment 3 · 19:41
+why: a concrete claim about self-talk, plus a tip any listener can use (pay attention to what you're paying attention to).
+- [youtube] The way you talk to yourself MAKES your life #innerdialogue #mindset
+- [instagram] Are you aware of how you talk to yourself? It will make or break your life
+- [tiktok] how you talk to yourself matters
+
+### moment 4 · 7:37
+why: she names the two things to let go of (guilt about the past, worry about the future) in plain words, and it works as a stand-alone lesson.
+- [youtube] Two things to let go of: GUILT and worry #presentmoment #anxiety
+- [instagram] The two things Dr. Edith Eger says to let go of to live in the present
+- [tiktok] the 2 things to let go of
+
+### moment 5 · 17:33
+why: a clear, usable breakdown of assertive vs. non-assertive vs. aggressive, ending on a strong line about responsibility.
+- [youtube] Are you ASSERTIVE or just letting others choose? #boundaries #assertiveness
+- [instagram] Non-assertive people let others choose for them, then blame them. Sound familiar?
+- [tiktok] are you letting others choose for you?
+
+### moment 6 · 9:31
+why: a simple, concrete tip, to swap "how are you?" for something that makes people feel seen, and it is easy to try the same day.
+- [youtube] Why "how are you?" is a BAD question #communication #relationships
+- [instagram] Dr. Edith Eger says "how are you?" is a stupid question. Try this instead
+- [tiktok] stop asking "how are you?"
