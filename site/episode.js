@@ -260,6 +260,11 @@
   // Trusted markup from the post body (via the index): drop anything executable just in case.
   function safeHtml(h) { var d = document.createElement('div'); d.innerHTML = h || ''; [].forEach.call(d.querySelectorAll('script,style,iframe,object,embed'), function (n) { n.remove(); }); [].forEach.call(d.querySelectorAll('*'), function (n) { [].slice.call(n.attributes).forEach(function (a) { if (/^on/i.test(a.name) || (a.name === 'href' && /^\s*javascript:/i.test(a.value))) n.removeAttribute(a.name); }); }); return d.innerHTML; }
   // First sentence (through the first question mark and any ?/! after it: ?!, ??, ??!) of the description in bold red.
+  // A description that ends on a lead-in ("topics such as:") had its list read as the episode's topics; show it here too.
+  function withTopics(h, topics) {
+    if (!(topics || []).length || !/:\s*$/.test(stripTags(h))) return h;
+    return h + '<ul>' + topics.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>';
+  }
   function leadBold(h) {
     var d = document.createElement('div'); d.innerHTML = h;
     var p = d.querySelector('p'); if (!p) return d.innerHTML;
@@ -446,7 +451,7 @@
             : audioCard(spotifyUrl)) +
         '</div>' +
         '<div class="sp-notes">' +
-          (ep.description_html ? '<div class="sp-desc">' + leadBold(safeHtml(ep.description_html)) + '</div>' : '') +
+          (ep.description_html ? '<div class="sp-desc">' + leadBold(safeHtml(withTopics(ep.description_html, ep.talk_about))) + '</div>' : '') +
           (ep.note_html ? '<div class="sp-note">' + safeHtml(ep.note_html) + '</div>' : '') +
           (ep.description_html || ep.note_html ? '<div class="sp-hr"></div>' : '') +
           '<div class="sp-badges sp-n' + badges.length + '">' + badges.join('') + '</div>' +

@@ -268,7 +268,7 @@ async function drafts(episodes, posts, playbookText, edits) {
   const sys = `You are the show's social editor. ${VOICE}\n\nFrom the transcript, pick 6 clip moments (20–60 seconds each) that work without the episode: a clear claim, a surprising reframe, a concrete tip, or a personal line. For each moment give the start time as m:ss from the paragraph timestamps, one line on why it travels, and a hook per platform:\n- youtube: a Shorts title, under 70 characters, then 2 hashtags.\n- instagram: a Reels caption first line, under 90 characters, no hashtags.\n- tiktok: an on-screen hook, under 50 characters.\nFollow the playbook below, and copy how sadie edited past drafts. Return markdown only, exactly:\n\n### moment N · m:ss\nwhy: …\n- [youtube] …\n- [instagram] …\n- [tiktok] …`;
   let added = 0, blocks = '';
   for (const ep of targets) {
-    const rec = JSON.parse(fs.readFileSync(path.join(INDEX_DIR, 'episodes', `ep-${ep.meta.number}.json`), 'utf8'));
+    const rec = JSON.parse(fs.readFileSync(path.join(INDEX_DIR, 'episodes', `ep-${String(ep.meta.number).padStart(3, '0')}.json`), 'utf8'));
     const paras = ((rec.transcript || {}).paragraphs || []).map((p) => `[${Math.floor(p.t / 60)}:${String(p.t % 60).padStart(2, '0')}] ${p.text}`).join('\n');
     if (!paras) continue;
     const user = `episode ${ep.meta.number}: ${ep.meta.title}\nformat: ${ep.meta.format || ''}; tags: ${(ep.meta.tags || []).join(', ')}\n\nplaybook:\n${playbookText || '(none yet: use clear, specific, second-person hooks)'}\n\nhow sadie edited past drafts (draft → posted):\n${(edits || []).filter((e) => e.edited).slice(-15).map((e) => `- ${e.draft} → ${e.posted}`).join('\n') || '(no edits yet)'}\n\ntranscript:\n${paras.slice(0, 120000)}`;
