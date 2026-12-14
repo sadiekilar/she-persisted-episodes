@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-11-30T17:56:38.777Z",
+ "generatedAt": "2026-12-02T00:49:36.185Z",
  "note": "lift = views / median views of settled posts (14+ days old) of the same platform and kind. Values are medians of lift across posts with that feature; n is the number of posts. Read patterns only where n is 8 or more.",
  "baselines": {
   "youtube:short": {
-   "median_views": 1027.5,
-   "posts": 204
+   "median_views": 1027,
+   "posts": 205
   },
   "youtube:episode": {
    "median_views": 146,
@@ -17,7 +17,7 @@
  },
  "platforms": {
   "youtube:short": {
-   "posts": 574,
+   "posts": 575,
    "features": {
     "hook_type": {
      "this is": {
@@ -51,7 +51,7 @@
       "share_above_1": 31
      },
      "statement": {
-      "n": 307,
+      "n": 308,
       "median_lift": 0.36,
       "share_above_1": 26
      },
@@ -93,14 +93,14 @@
       "share_above_1": 31
      },
      "false": {
-      "n": 507,
+      "n": 508,
       "median_lift": 0.38,
       "share_above_1": 28
      }
     },
     "addresses_you": {
      "false": {
-      "n": 408,
+      "n": 409,
       "median_lift": 0.4,
       "share_above_1": 29
      },
@@ -113,12 +113,12 @@
     "caps_words": {
      "0": {
       "n": 190,
-      "median_lift": 0.28,
+      "median_lift": 0.29,
       "share_above_1": 25
      },
      "1": {
-      "n": 200,
-      "median_lift": 0.81,
+      "n": 201,
+      "median_lift": 0.8,
       "share_above_1": 42
      },
      "2": {
@@ -144,7 +144,7 @@
       "share_above_1": 46
      },
      "medium (7–11)": {
-      "n": 404,
+      "n": 405,
       "median_lift": 0.43,
       "share_above_1": 31
      },
@@ -156,7 +156,7 @@
     },
     "has_number": {
      "no": {
-      "n": 202,
+      "n": 203,
       "median_lift": 1,
       "share_above_1": 50
      },
@@ -173,7 +173,7 @@
       "share_above_1": 17
      },
      "1–2": {
-      "n": 207,
+      "n": 208,
       "median_lift": 0.98,
       "share_above_1": 50
      }
@@ -181,7 +181,7 @@
     "duration": {
      "≤20s": {
       "n": 125,
-      "median_lift": 0.4,
+      "median_lift": 0.41,
       "share_above_1": 34
      },
      "21–40s": {
@@ -190,9 +190,9 @@
       "share_above_1": 27
      },
      "41–60s": {
-      "n": 160,
-      "median_lift": 0.35,
-      "share_above_1": 28
+      "n": 161,
+      "median_lift": 0.34,
+      "share_above_1": 27
      },
      ">60s": {
       "n": 1,
@@ -207,7 +207,7 @@
       "share_above_1": 29
      },
      "solo": {
-      "n": 209,
+      "n": 210,
       "median_lift": 0.38,
       "share_above_1": 28
      }
@@ -238,11 +238,6 @@
       "median_lift": 0.84,
       "share_above_1": 42
      },
-     "20s": {
-      "n": 43,
-      "median_lift": 0.82,
-      "share_above_1": 40
-     },
      "depression": {
       "n": 122,
       "median_lift": 0.8,
@@ -252,6 +247,11 @@
       "n": 133,
       "median_lift": 0.79,
       "share_above_1": 41
+     },
+     "20s": {
+      "n": 44,
+      "median_lift": 0.76,
+      "share_above_1": 39
      },
      "dbt": {
       "n": 127,
@@ -274,8 +274,8 @@
       "share_above_1": 30
      },
      "college": {
-      "n": 53,
-      "median_lift": 0.29,
+      "n": 54,
+      "median_lift": 0.28,
       "share_above_1": 13
      },
      "self-improvement": {
@@ -336,7 +336,7 @@
       "share_above_1": 25
      },
      "wed": {
-      "n": 93,
+      "n": 94,
       "median_lift": 0.3,
       "share_above_1": 29
      }
@@ -401,7 +401,7 @@
      "id": "yt:w_bajwGeg3Y",
      "episode": 154,
      "hook": "RE-FEEDING in ED Treatment | Ep. 154 Erin Treloar",
-     "lift": 2.48,
+     "lift": 2.49,
      "views": 2553,
      "published": "2023-09-30",
      "hook_type": "statement"
@@ -428,7 +428,7 @@
      "id": "yt:mzEefjw6j9Q",
      "episode": 120,
      "hook": "ANXIETY 101 | Ep. 120 SOLO EP",
-     "lift": 2.38,
+     "lift": 2.39,
      "views": 2450,
      "published": "2022-12-11",
      "hook_type": "statement"
@@ -446,7 +446,7 @@
      "id": "yt:J9afb2zks4U",
      "episode": 134,
      "hook": "Ellie Zeiler’s Advice for Teens | Ep. 134",
-     "lift": 2.33,
+     "lift": 2.34,
      "views": 2399,
      "published": "2023-02-09",
      "hook_type": "statement"
@@ -533,7 +533,7 @@
     "hook_type": {
      "i wish i knew": {
       "n": 4,
-      "median_lift": 1.9,
+      "median_lift": 1.92,
       "share_above_1": 75
      },
      "numbered list": {
@@ -676,7 +676,7 @@
     "topic": {
      "sadie recommends": {
       "n": 3,
-      "median_lift": 37.9,
+      "median_lift": 37.95,
       "share_above_1": 100
      },
      "adhd": {
@@ -686,7 +686,7 @@
      },
      "troubled teen industry": {
       "n": 11,
-      "median_lift": 1.31,
+      "median_lift": 1.32,
       "share_above_1": 64
      },
      "trauma": {
@@ -726,7 +726,7 @@
      },
      "social media": {
       "n": 12,
-      "median_lift": 0.7,
+      "median_lift": 0.71,
       "share_above_1": 33
      },
      "relationships": {
@@ -808,8 +808,8 @@
      "id": "yt:CWCjSR8_f20",
      "episode": 228,
      "hook": "228. dr. angela duckworth on how to be gritty + set yourself up for SUCCESS!",
-     "lift": 59.43,
-     "views": 8677,
+     "lift": 59.51,
+     "views": 8689,
      "published": "2025-08-17",
      "hook_type": "statement"
     },
@@ -817,8 +817,8 @@
      "id": "yt:wHYoKBwG_xU",
      "episode": 261,
      "hook": "261. what if part of you doesn’t want to get better? (feat. dr. blaise aguirre)",
-     "lift": 37.9,
-     "views": 5534,
+     "lift": 37.95,
+     "views": 5541,
      "published": "2026-08-22",
      "hook_type": "question"
     },
@@ -826,8 +826,8 @@
      "id": "yt:I1sqLxG8BTQ",
      "episode": 220,
      "hook": "220. how to succeed as a psychology major (& what we wish we knew sooner)",
-     "lift": 28.95,
-     "views": 4226,
+     "lift": 29.28,
+     "views": 4275,
      "published": "2025-05-13",
      "hook_type": "statement"
     },
@@ -835,8 +835,8 @@
      "id": "yt:2QpD5ZiqxpM",
      "episode": 96,
      "hook": "96. Eileen Kelly on DBT at McLean, Her Treatment Takeaways, + the Day-to-Day of Living in a Mental Hosptial",
-     "lift": 25.08,
-     "views": 3661,
+     "lift": 25.12,
+     "views": 3667,
      "published": "2022-04-21",
      "hook_type": "statement"
     },
@@ -844,8 +844,8 @@
      "id": "yt:d9ffkCTrPpE",
      "episode": 198,
      "hook": "198. Chrysalis School Montana: My Troubled Teen Industry Experience",
-     "lift": 24.2,
-     "views": 3533,
+     "lift": 24.26,
+     "views": 3542,
      "published": "2024-08-18",
      "hook_type": "statement"
     },
@@ -853,8 +853,8 @@
      "id": "yt:YnrQOydrUpU",
      "episode": 197,
      "hook": "197. Life After The Program feat. Netflix Director & TTI Survivor Katherine Kubler",
-     "lift": 22.05,
-     "views": 3220,
+     "lift": 22.16,
+     "views": 3235,
      "published": "2024-08-02",
      "hook_type": "statement"
     },
@@ -862,8 +862,8 @@
      "id": "yt:_oLo33Ndc7Q",
      "episode": 254,
      "hook": "254. how to help someone who doesn’t want help (without making it worse)",
-     "lift": 15.27,
-     "views": 2229,
+     "lift": 15.83,
+     "views": 2311,
      "published": "2026-04-04",
      "hook_type": "statement"
     },
@@ -871,8 +871,8 @@
      "id": "yt:1dhkRLhA7-o",
      "episode": 77,
      "hook": "77. Dr. Kojo Sarfo on ADHD in Women: Presentations, Diagnosis, and Treatment",
-     "lift": 8.64,
-     "views": 1262,
+     "lift": 8.66,
+     "views": 1264,
      "published": "2021-11-08",
      "hook_type": "statement"
     },
@@ -889,8 +889,8 @@
      "id": "yt:mYC7M1NxUl8",
      "episode": 86,
      "hook": "86. The Teenage Girl's Guide to Increasing Confidence, Self-Esteem, and Self-Love feat. The Teen Life Coach, Sami Halvorsen",
-     "lift": 7.61,
-     "views": 1111,
+     "lift": 7.62,
+     "views": 1112,
      "published": "2022-02-08",
      "hook_type": "statement"
     },
@@ -898,8 +898,8 @@
      "id": "yt:cBV3la9fqbE",
      "episode": 60,
      "hook": "60. Vulnerability, Relatability, and Empowerment feat. Zachery Dereniowski",
-     "lift": 6.4,
-     "views": 934,
+     "lift": 6.41,
+     "views": 936,
      "published": "2021-04-10",
      "hook_type": "statement"
     },
