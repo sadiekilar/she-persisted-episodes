@@ -562,7 +562,7 @@ sadie sits down with dr. angela duckworth—psychologist, macarthur genius, and 
 > self-control is about doing the things that you have to do because it's better for your long-term self.
 > steer like a paramecium. just like don't overthink it. you know, a paramecium doesn't even have a brain. it just is sort of like, oh, it's warm over here.
 
-## 227. I asked 9 experts how to heal from depression (what you NEED to know)
+## 227. i asked 9 experts how to heal from depression (what you NEED to know)
 
 - date: 2025-08-07
 - tags: depression
@@ -2392,7 +2392,7 @@ sadie sits down with truth initiative's megan jacobs and college student jake wa
 > one juul pod contains as much nicotine as an entire pack of cigarettes.
 > i remember myself giving myself the okay to use, especially when i was struggling to come off when i'd have a tougher day. it really scared me when i came to that realization that my mind was trying to find a way to give me the okay to use something that i knew was really bad for me.
 
-## 96. Eileen Kelly on DBT at McLean, Her Treatment Takeaways, + the Day-to-Day of Living in a Mental Hosptial
+## 96. Eileen Kelly on DBT at McLean, Her Treatment Takeaways, + the Day-to-Day of Living in a Mental Hospital
 
 - date: 2022-04-21
 - tags: dbt, depression
@@ -3066,7 +3066,7 @@ sadie breaks down dbt's tipp skill—a crisis survival tool that uses temperatur
 > emotions and urges and humans themselves were impermanent. this impermanence, as blaise said when i had him on the podcast, it's on our side.
 > you are not experiencing the same urge and the same emotion at a consistent pace. whether you like it or not, it's coming in waves.
 
-## 46. Bootstrapping a Buisiness feat. Evonna Kuehner of ANOVÉ Beauty
+## 46. Bootstrapping a Business feat. Evonna Kuehner of ANOVÉ Beauty
 
 - date: 2020-10-09
 - tags: career, self-improvement

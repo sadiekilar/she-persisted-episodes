@@ -1,6 +1,6 @@
 # squarespace publishing steps
 
-What has to happen by hand after the repo changes from 2026-10-06 and 2026-10-19 are pushed. The index, the episode pages and the note on 249 go live on their own through GitHub Pages once `main` is pushed.
+What has to happen by hand after the repo changes from 2026-10-06, 2026-10-19, 2026-11-10 and 2026-11-16 are pushed. The index, the episode pages and the note on 249 go live on their own through GitHub Pages once `main` is pushed.
 
 ## 1. push the repo, then re-paste the Code Block
 
@@ -68,6 +68,37 @@ Also already corrected on the episode pages (`description_override_html`, `excer
 
 The quote periods (230, 232, 233, 237, 240) needed no post change: `site/episode.js` now keeps punctuation after a CAPS word upright, so it no longer hides under the last capital.
 
+## 4c. copy fixes from the 2026-11-16 review
+
+Handled in code, nothing to change in Squarespace:
+
+- **216–221** are shown all lowercase (description, mentioned, excerpt) like the rest of the lowercase era, with the space after the dash (`uchima— a`). This is a rule in `scripts/build-index.js` (`SENTENCE_CASE_POSTS`), not an override, so the posts can stay as they are.
+- **227** title: a lone `I` in a lowercase-era title (213 on) is shown as `i`.
+- **224** transcript: chapter headings from 216 on are all lowercase, so `DBT skills…` no longer shows as `dBT skills…`; the same goes for `fomo`, `gen z`, `ai`, `dei`, `cv`, `ed`.
+- **224** quote: periods and commas in pull quotes are a little larger with a little room before them (`.sp-pn` in `site/episode.js`), for every quote.
+
+Corrected on the episode pages with an override; make the same change in each post:
+
+- **229**, description: `oday’s guest` → `today’s guest`
+- **46**, title: `Bootstrapping a Buisiness` → `Bootstrapping a Business` (the "we talk about" bullet has it too)
+- **96**, title: `Living in a Mental Hosptial` → `Living in a Mental Hospital`
+- **81**, description and excerpt: `Devision of Behavioral Health` → `Division of Behavioral Health`
+- **103**, description and excerpt: `Emalee + Jennifer` → `Emmalee + Jennifer`
+- **116**, description, excerpt and bullet: `journies` → `journeys`
+- **154**, description and excerpt: `Erin Treolar` → `Erin Treloar`
+- **65**, excerpt: `Lindsay Flemming` → `Lindsay Fleming`
+- **48**, excerpt: `reating relationships` → `creating relationships`
+- **49**, excerpt: `coping mechanims` → `coping mechanisms`
+- **57**, excerpt: `personal statment` → `personal statement`
+- **42**, mentioned: `Jefferee M. Schwartz` → `Jeffrey M. Schwartz`
+- **67**, mentioned: `Foolpororf Guide` → `Foolproof Guide`
+- **76**, mentioned: `Dr. Soloon’s books` → `Dr. Solomon’s books`
+- **78**, mentioned: `Nuerocycle App` → `Neurocycle App`
+- **226**, mentioned: `depressed on vacation tikok` → `depressed on vacation tiktok`
+- **256**, mentioned: `dr. blaise aguirre episode` is four links, alternating between *atomic habits* and episode 28; make it one link to episode 28
+- **250**, "i talk about": two bullets ran together (`…audit of your lifefiguring out if you’re about to…`); split them after `life`. The chapters are already split.
+- **72**, bullet: `gentle lense` → `gentle lens`
+
 ## 5. afterwards: re-sync and drop the repo-side overrides
 
 The nightly job only looks at the newest page of posts, so after editing the posts run:
@@ -76,4 +107,4 @@ The nightly job only looks at the newest page of posts, so after editing the pos
 npm run import:all && npm run build
 ```
 
-Then remove `excerpt_override` from `episodes/ep-244.md` and `excerpt_override` + `description_override_html` from `episodes/ep-249.md` (keep `note_html`), and the overrides from step 4 (`description_override_html` in 261, 243, 188 and 88; `excerpt_override` in 88 and 199) once those posts are fixed, and the 4b overrides the same way. Run `npm run build` again and push.
+Then remove `excerpt_override` from `episodes/ep-244.md` and `excerpt_override` + `description_override_html` from `episodes/ep-249.md` (keep `note_html`), and the overrides from step 4 (`description_override_html` in 261, 243, 188 and 88; `excerpt_override` in 88 and 199) once those posts are fixed, and the 4b and 4c overrides the same way (4c adds `title_override` in 46 and 96). Run `npm run build` again and push.

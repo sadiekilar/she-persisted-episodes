@@ -1,7 +1,8 @@
 # section markers not found
 
-144 of 259 posts are missing at least one of the "listen to this episode", "we/i talk about" or "mentioned" markers. Their headings are listed so the patterns in scripts/sections.js can be extended.
+145 of 260 posts are missing at least one of the "listen to this episode", "we/i talk about" or "mentioned" markers. Their headings are listed so the patterns in scripts/sections.js can be extended.
 
+- [267](https://shepersistedpodcast.com/episodes/267) missing: listen; headings: none
 - [266](https://shepersistedpodcast.com/episodes/266) missing: listen; headings: "mentioned:"
 - [265](https://shepersistedpodcast.com/episodes/265) missing: listen; headings: "we talk about:", "mentioned:"
 - [264](https://shepersistedpodcast.com/episodes/264) missing: listen; headings: "Recent Episodes"
