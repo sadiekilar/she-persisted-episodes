@@ -4544,3 +4544,117 @@ why: a simple, concrete tip, to swap "how are you?" for something that makes peo
 - [youtube] Why "how are you?" is a BAD question #communication #relationships
 - [instagram] Dr. Edith Eger says "how are you?" is a stupid question. Try this instead
 - [tiktok] stop asking "how are you?"
+
+## ep 99 · 99. ACNE 101 feat. CLEARSTEM Founders Danielle Gronich + Kayleigh Christina
+
+### moment 1 · 8:49
+why: a warm, concrete tip for anyone who can't stand looking in the mirror. it works on its own and ties acne to mental health.
+- [youtube] progress PICTURES when you can't look in the mirror #acne #skincare
+- [instagram] the mirror makes progress hard to see. a hidden album makes it easier.
+- [tiktok] when the mirror feels too HARD
+
+### moment 2 · 12:25
+why: a clear claim with a free tool. it names the number one cause of breakouts and says what to do about it.
+- [youtube] the real cause of ACNE, explained #acne #skincare
+- [instagram] this is the first thing to check before buying anything new for acne.
+- [tiktok] check this BEFORE new products
+
+### moment 3 · 13:38
+why: a surprising reframe. a "dermatologist recommended" staple may be adding to breakouts, and there's a cheap swap.
+- [youtube] this is the CETAPHIL problem #acne #skincare
+- [instagram] "dermatologist recommended" doesn't always mean pore-safe. here's what to reach for instead.
+- [tiktok] is CETAPHIL clogging pores?
+
+### moment 4 · 15:54
+why: a concrete, surprising tip. a hair, skin and nail supplement can cause the breakouts it's meant to prevent.
+- [youtube] the sneaky BIOTIN acne trap #acne #supplements
+- [instagram] a supplement meant for glowing skin can trigger breakouts. check the label.
+- [tiktok] this vitamin can cause BREAKOUTS
+
+### moment 5 · 25:16
+why: it debunks a tiktok trend, and the explanation of why the charts fall short is easy to follow.
+- [youtube] are face mapping charts even REAL? #acne #tiktok
+- [instagram] the truth about face mapping: why those acne charts miss most of the picture.
+- [tiktok] are face maps REAL?
+
+### moment 6 · 29:37
+why: the cast analogy makes a complicated trend easy to understand. it's a clear take on baby botox for viewers in their early twenties.
+- [youtube] the truth about baby BOTOX #botox #skincare
+- [instagram] what happens to a muscle in a cast? an expert explains the baby botox trend.
+- [tiktok] baby BOTOX, explained
+
+## ep 97 · 97. truth x She Persisted: A Roundtable Discussion on Vaping, Teen Nicotine Use, and Quitting Substances as a Young Adult
+
+### moment 1 · 6:51
+why: megan explains the dopamine flood and the withdrawal loop in plain language, and the "stress relief" myth makes sense to anyone who has vaped or watched a friend do it.
+- [youtube] why vaping makes you more STRESSED #vaping #nicotine
+- [instagram] the stress relief from vaping is real, but it's the withdrawal wearing off
+- [tiktok] vaping doesn't relieve stress
+
+### moment 2 · 9:03
+why: it reframes "i vape because i'm stressed" as a loop that adds stress and leaves the actual problem (finals, a fight with a friend) untouched.
+- [youtube] the truth about vaping and STRESS #vaping #mentalhealth
+- [instagram] nicotine doesn't fix the stress. it adds a new one on top of it.
+- [tiktok] the stress is still there after
+
+### moment 3 · 11:10
+why: it answers the "it's not cigarettes" argument with one concrete fact, that one juul pod holds as much nicotine as a whole pack, and explains why vaping gets so addictive so fast.
+- [youtube] is vaping really safer than SMOKING? #vaping #teenhealth
+- [instagram] "it's just vaping" is the most common line. here's what's actually in the device.
+- [tiktok] "it's just a vape" and the truth
+
+### moment 4 · 18:55
+why: jake's personal line about his mind looking for permission to use is specific, honest, and describes a rationalizing habit that goes well beyond nicotine.
+- [youtube] when your brain gives you PERMISSION to relapse #addiction #quitting
+- [instagram] "my mind was trying to find a way to give me the okay to use."
+- [tiktok] the okay your brain gives you
+
+### moment 5 · 23:34
+why: megan names why quitting feels so lonely (no one to tell, and fear of being judged by friends who still vape), which makes people feel less alone.
+- [youtube] why quitting vaping feels so LONELY #quitvaping #teenmentalhealth
+- [instagram] quitting is lonely when you can't tell your friends or your family
+- [tiktok] why quitting feels so lonely
+
+### moment 6 · 37:44
+why: it's a practical script for the hardest part of quitting, friends who still use. jake told them "don't offer me anything," and they ended up holding him accountable.
+- [youtube] what to say to friends when you QUIT vaping #quitvaping #friendship
+- [instagram] jake told his friends one thing, and they ended up backing him up
+- [tiktok] tell your friends this
+
+## ep 96 · 96. Eileen Kelly on DBT at McLean, Her Treatment Takeaways, + the Day-to-Day of Living in a Mental Hosptial
+
+### moment 1 · 11:39
+why: sadie's personal line about walking into intake sure she was "meant to be depressed," then the staff pushing back on that attitude. it's a clear turning point and works with no context.
+- [youtube] when you're sure you're MEANT to be depressed #dbt #depression
+- [instagram] i told them i was meant to be depressed. here's what they said back.
+- [tiktok] "i'm meant to be depressed"
+
+### moment 2 · 9:36
+why: eileen's reframe that choosing treatment yourself changes how fast you use it, with an honest look at people who were pushed into it. it names something most people never hear about.
+- [youtube] why choosing treatment yourself CHANGES it #dbt #depression
+- [instagram] does it matter if you chose treatment, or if someone pushed you into it?
+- [tiktok] does choosing treatment change it?
+
+### moment 3 · 5:41
+why: eileen explains how she decided on a higher level of care and why she picked the real program over the shorter one. it's relatable for anyone weighing treatment options.
+- [youtube] how to know you need a higher level of CARE #dbt #depression
+- [instagram] eileen knew therapy twice a week wasn't enough. this is how she decided.
+- [tiktok] when therapy isn't enough
+
+### moment 4 · 15:46
+why: a concrete answer to what people always ask, which is what a day in a mental hospital looks like. the schedule makes treatment feel less scary.
+- [youtube] what a day in a mental HOSPITAL looks like #dbt #depression
+- [instagram] do you just sit in a room all day? a day in a mental hospital, from someone who lived it.
+- [tiktok] a day inside a mental hospital
+
+### moment 5 · 23:50
+why: practical advice on researching programs, with a warning about fake ones and what to look for (reputable hospital, evidence-based practices, real studies). it's useful on its own.
+- [youtube] red flags in a treatment PROGRAM #dbt #depression
+- [instagram] how to tell a real treatment program from a phony one, in under a minute.
+- [tiktok] the truth about treatment programs
+
+### moment 6 · 26:36
+why: eileen says she was "emotionally uneducated" and couldn't tell shame from guilt. it's a surprising and personal admission that makes the case for learning to name emotions.
+- [youtube] why I was EMOTIONALLY uneducated #dbt #depression
+- [instagram] nobody taught me the difference between shame and guilt. no one taught me any of it.
+- [tiktok] nobody taught us our emotions
