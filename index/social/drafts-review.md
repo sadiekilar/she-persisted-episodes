@@ -4658,3 +4658,117 @@ why: eileen says she was "emotionally uneducated" and couldn't tell shame from g
 - [youtube] why I was EMOTIONALLY uneducated #dbt #depression
 - [instagram] nobody taught me the difference between shame and guilt. no one taught me any of it.
 - [tiktok] nobody taught us our emotions
+
+## ep 95 · 95. 5 Skills to Regulate Your Emotions, Decrease Emotional Vulnerability, + Build Your Life Worth Living
+
+### moment 1 · 4:42
+why: sadie explains the "life worth living" goal in a plain, personal way, and it works for anyone who has felt hopeless about getting better.
+- [youtube] Why Recovery Needs a Goal You Can SEE #dbt #mentalhealth
+- [instagram] Before the skills, you need something worth getting better for
+- [tiktok] Start with a life worth LIVING
+
+### moment 2 · 6:48
+why: a first-person line about why motivation was impossible until she could picture the life she was working toward. it's honest and needs no context.
+- [youtube] Why I Couldn't Change Until This #dbt #recovery
+- [instagram] I couldn't be motivated until I knew what I was working toward
+- [tiktok] Why I had no MOTIVATION
+
+### moment 3 · 11:46
+why: a surprising reframe. when your emotions feel "off," the cause may be a value you're out of line with, not a flaw in you.
+- [youtube] Why You Feel Off: Your VALUES #dbt #emotions
+- [instagram] When your emotions feel off, check whether you're living by your values
+- [tiktok] Feeling off? Check your VALUES
+
+### moment 4 · 22:30
+why: a concrete, low-pressure tip, plus the surprising line about being "unmindful" of the worries that crowd out good moments. it's easy to try the same day.
+- [youtube] Pleasant Things Count: Plan Them #dbt #selfcare
+- [instagram] Joy doesn't just happen, so plan one small pleasant thing a day
+- [tiktok] Plan one small JOY today
+
+### moment 5 · 29:00
+why: a vivid walkthrough of coping ahead, where she rehearses the worst case (falling down the stairs on the first day at a new school) until it stops being scary. it's a memorable, usable tip.
+- [youtube] Coping Ahead Is Anxiety 101 #dbt #anxietytips
+- [instagram] Rehearse your worst-case scenario so it loses its power
+- [tiktok] Rehearse the WORST case
+
+### moment 6 · 31:15
+why: the "emotions are a wave" reframe, with the line that you are not your emotion. it's gentle and comforting, and it works alone.
+- [youtube] You Are Not Your Emotion #dbt #mentalhealth
+- [instagram] You feel depressed or anxious, but you are not those things forever
+- [tiktok] Emotions are a WAVE
+
+## ep 94 · 94. Staying Healthy in College: Managing Sleep, Stress, Exercise, Nutrition, Substances, and More feat. Jill + Dave Henry
+
+### moment 1 · 28:33
+why: "your health is not pass fail" is a clean, quotable reframe that needs no context, and it speaks to the perfectionism many 15–25 listeners feel about self-care.
+- [youtube] your health is not PASS FAIL #selfcare #college
+- [instagram] your health is not pass fail. it's your ability to get back on track.
+- [tiktok] health is not PASS/FAIL
+
+### moment 2 · 31:47
+why: a concrete, low-effort tip (limit access instead of relying on willpower) that works for food, spending, and more, and it comes with a funny Cheetos story.
+- [youtube] willpower is a myth, try ACCESS instead #habits #college
+- [instagram] it's not willpower, it's access. here's the cheetos story.
+- [tiktok] stop relying on WILLPOWER
+
+### moment 3 · 33:21
+why: a practical, non-judgmental harm-reduction tip on alcohol (know your limit, set your nights ahead of time) that helps whether you drink or not.
+- [youtube] a safer way to think about going out #college #alcohol
+- [instagram] pick your nights ahead of time and know your limit before you get there.
+- [tiktok] know your LIMIT before you go out
+
+### moment 4 · 7:42
+why: it names the three real reasons the college transition is hard, and the point that freedom itself becomes the challenge is surprising and validating.
+- [youtube] why the college transition hits so HARD #college #mentalhealth
+- [instagram] the thing you're most excited about is often what ends up being the hardest.
+- [tiktok] why FREEDOM feels overwhelming
+
+### moment 5 · 47:01
+why: a concrete tip that anyone can do today: build a reset list on your phone for when your stress is at a 5 or 6, before it becomes a 9.
+- [youtube] make a RESET list for hard days #stress #college
+- [instagram] make a reset list now, while you're calm enough to know what helps.
+- [tiktok] write your RESET list now
+
+### moment 6 · 49:26
+why: a practical, easy-to-try focus method (micro goals with a timer across the room) that helps with procrastination and social anxiety alike.
+- [youtube] when a big task feels impossible, go SMALLER #focus #studytips
+- [instagram] don't "do homework." read one chapter for 25 minutes and see what happens.
+- [tiktok] shrink the task, use a TIMER
+
+## ep 93 · 93. Manifesting Your Mental Health feat. Efia Sulter
+
+### moment 1 · 24:31
+why: a gentle permission slip for anyone who feels like they have to jump from rock bottom to thriving. it's a clear claim that stands alone.
+- [youtube] You don't have to go from zero to a hundred #depression #healing
+- [instagram] you can move through the levels. you don't have to leap from trash to perfect.
+- [tiktok] you don't need a RADICAL change
+
+### moment 2 · 26:53
+why: a short, personal reframe that works as a line to hold onto on a hard day.
+- [youtube] This is a moment, not forever #mentalhealth #healing
+- [instagram] whether it's amazing or really sad, this is a moment. it's not a lifetime.
+- [tiktok] this is a MOMENT, not forever
+
+### moment 3 · 27:18
+why: a concrete tip with a low bar, which is useful for anyone stuck in all-or-nothing goals.
+- [youtube] The minimum viable thing for a hard season #selfcare #depression
+- [instagram] if you're in a hard season, what's the smallest thing you could do today?
+- [tiktok] start with the MINIMUM
+
+### moment 4 · 20:21
+why: sadie's personal story about believing treatment wouldn't work, and how that belief shaped her recovery. it's vulnerable and relatable.
+- [youtube] The belief that almost blocked my healing #depression #recovery
+- [instagram] i told my doctor treatment wouldn't work. he said nothing would shift until i did.
+- [tiktok] "i'm just a depressed person"
+
+### moment 5 · 28:18
+why: a reframe that explains why overwhelming goals backfire, and why tiny habits beat big ones.
+- [youtube] Why huge goals backfire on us #anxiety #habits
+- [instagram] a therapist told me setting overwhelming goals can be a symptom of anxiety.
+- [tiktok] big goals can be ANXIETY
+
+### moment 6 · 18:43
+why: a surprising take on "thoughts become things" that takes the fear out of intrusive thoughts, with an honest personal example.
+- [youtube] Do intrusive thoughts become things? #anxiety #intrusivethoughts
+- [instagram] one negative thought will not ruin your life. here's what to watch for instead.
+- [tiktok] thoughts become things: TRUE?

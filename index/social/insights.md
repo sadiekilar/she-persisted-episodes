@@ -1,45 +1,51 @@
 # social insights
 
-Generated 2026-12-14 from index/social/posts.json. lift = views / median views of settled posts (14+ days old) of the same platform and kind. Values are medians of lift across posts with that feature; n is the number of posts. Read patterns only where n is 8 or more.
+Generated 2026-12-15 from index/social/posts.json. lift = views / median views of settled posts (14+ days old) of the same platform and kind. Values are medians of lift across posts with that feature; n is the number of posts. Read patterns only where n is 8 or more.
 
 ## playbook (Claude's read of the numbers)
 
-**what travels** (youtube shorts, baseline median 990 views; episodes 158; minis 38)
+## what travels
 
-- one CAPS word beats none or many. shorts with exactly 1 caps word: n=209, 0.79x lift vs 0.29x for none (n=193). two or more drops to 0.19–0.26x. e.g. "how our CHILDHOOD affects our current emotions" (2.62x).
-- short hooks win. ≤6 words: n=67, 0.94x vs 0.14x for 12+ words (n=107).
-- no digits in the hook. no number: n=216, 1.0x; with a number: n=372, 0.18x.
-- 1–2 hashtags: n=221, 1.0x vs 0.17x with none (n=367).
-- "this is ___" hooks: n=14, 1.29x, and 79% beat baseline. the sample is small, but the lift is consistent.
-- topics: social media (n=34, 1.1x), troubled teen industry (n=28, 1.0x), depression (n=122, 0.83x), relationships (n=133, 0.82x), dbt (n=127, 0.79x). example: "A Therapist's Advice on BOUNDARIES".
-- episodes: guest episodes beat solo, 0.76x (n=139) vs 0.54x (n=65). "what if part of you doesn't want to get better?" hit 35x.
+- **one CAPS word, not more.** n=209, lift 0.79 vs 0.29 with none (n=193). two or more falls back to about 0.2. "how our CHILDHOOD affects our current emotions" (2.62).
+- **short hooks, 6 words or fewer.** n=67, lift 0.94 vs 0.14 for 12+ words (n=107). "ANXIETY 101 | Ep. 120 SOLO EP" (2.47).
+- **no numbers in shorts.** n=216, lift 1.0 vs 0.18 with a number (n=372). the exception is minis, where numbers look good (n=7, 4.45), but that's thin.
+- **1–2 hashtags.** n=221, lift 1.0 vs 0.17 with none (n=367). this may be partly a posting-era effect, so treat it as a lean, not a rule.
+- **topics:** social media (n=34, 1.10), relationships (n=133, 0.82), depression (n=122, 0.83), dbt (n=127, 0.79), troubled teen industry (n=28, 1.0). "Red Flags That You Don't Have Enough BOUNDARIES" (2.55).
+- **"this is" openers** lead the hook types (n=14, 1.29, 79% above baseline). it's a small n, so it's promising rather than proven.
+- **episodes:** guest episodes beat solo (n=139, 0.76 vs n=65, 0.54). "228. dr. angela duckworth on how to be gritty + set yourself up for SUCCESS!" (56.16).
 
-**what sinks**
+## what sinks
 
-- 12+ word hooks (n=107, 0.14x, only 8% above baseline).
-- trauma (n=29, 0.08x), anxiety (n=47, 0.22x), body image (n=34, 0.19x), college (n=67, 0.25x) as short topics.
-- 3+ caps words (n=94, about 0.25x). "THIS 1 THING PREDICTS YOUR THERAPY SUCCESS?!" got 10 views.
-- "you / your" shorts (n=88, 0.33x) and "how to" (n=33, 0.28x).
+- **long hooks, 12+ words.** n=107, lift 0.14, only 8% above baseline. "THIS 1 THING PREDICTS YOUR THERAPY SUCCESS?! | Ep. 103 Emmalee Bierly + Jennifer Chaiken" (0.01).
+- **3+ CAPS words.** n=94 combined, about 0.25. it reads as shouting.
+- **trauma, body image, anxiety and college topics.** n=29, 34, 47 and 67, lifts 0.08, 0.19, 0.22 and 0.25.
+- **"how to" and "you / your" hooks.** n=33 and n=88, lifts 0.28 and 0.33.
 
-data is thin on "my story," "i wish i knew," "stop / never," and mini and episode hook types (n<8 each), so i'm not reading those. the number finding conflicts with the best mini ("5 DBT Skills in 5 Mins"), but minis are only n=7 with numbers.
+## phrasings to reuse
 
-**phrasings to reuse**
-
-- this is ___
+- how our ___ affects our current emotions
 - ___ 101
-- advice on ___
-- how our ___ affects our emotions
-- the truth about ___
-- why ___ is more common than you think
-- what a therapist wants you to know about ___
-- red flags in ___
+- red flags that you don't have enough ___
+- a therapist's advice on ___
+- ___ advice for teens
+- the problem of ___ in therapy
+- this is what ___ looks like
+- why we ___ on things we CARE about
+- ___: are they ACTUALLY true?
+- just keep going (for a ___ moment)
 
-**how sadie edits**
+keep each to one CAPS word, add 1–2 hashtags, and stay under 7 words where you can.
 
-- she drops the quote-style, long, tagline-like drafts for plainer, topic-first titles ("signs a teenager is STRUGGLING with their mental health").
-- she adds the guest name, episode number and "| She Persisted" to longer-form posts, e.g. "Why Teens Are So EMOTIONAL | Ep. 153".
-- she keeps one or two caps words, usually on the topic noun (PROCRASTINATE, SELF-INVALIDATION), and often turns statements into questions ("Are You Consistently in BAD Relationships?!").
-- she removes hashtags from the posted hook (all 38 edits, similarity 0.45–0.72). worth noting: hashtags correlate with lift, so check whether they live in the description instead.
+## how sadie edits
+
+there are 40 logged edits, all heavily rewritten (similarity about 0.45–0.72).
+
+- she swaps "this is..." lines for plain topic titles. "this is what self-invalidation sounds like" became "What Does Self-Invalidation Sound Like?!". that drops the hook type that tested best, though n is only 14.
+- she drops the hashtags from drafts, which cuts against the hashtag lift above.
+- she moves toward "?!" and "are you...?" framings, and adds the episode number and guest name ("| Ep. 112 Dr. Margaret Rutherford"). this makes hooks longer, which is a risk given the length data.
+- she keeps one or two CAPS words, in line with the data, and adds "MINI:" with "5 in 5 mins" on minis.
+
+there's no performance data on the edits yet, so we can't say whether they helped.
 
 ## youtube:short (588 posts with a lift; baseline 990.5 views)
 
@@ -165,7 +171,7 @@ data is thin on "my story," "i wish i knew," "stop / never," and mini and episod
 - 2.72× · 2692 views · ep 125 · Ep. 125: Tips for Teens feat. Talk With Zach
 - 2.64× · 2618 views · ep 104 · TEEN SLEEP NEEDS | Ep. 104 Heather Turgeon + Julie Wright
 - 2.62× · 2593 views · ep 258 · how our CHILDHOOD affects our current emotions
-- 2.59× · 2565 views · ep 154 · RE-FEEDING in ED Treatment | Ep. 154 Erin Treloar
+- 2.59× · 2568 views · ep 154 · RE-FEEDING in ED Treatment | Ep. 154 Erin Treloar
 - 2.55× · 2529 views · ep 172 · Red Flags That You Don't Have Enough BOUNDARIES | She Persisted Ep. 172 Terri Cole
 - 2.54× · 2514 views · ep 172 · A Therapist's Advice on BOUNDARIES | She Persisted Ep. 172 Terri Cole
 - 2.47× · 2451 views · ep 120 · ANXIETY 101 | Ep. 120 SOLO EP
@@ -289,13 +295,13 @@ data is thin on "my story," "i wish i knew," "stop / never," and mini and episod
 
 **top posts**
 
-- 56.16× · 8873 views · ep 228 · 228. dr. angela duckworth on how to be gritty + set yourself up for SUCCESS!
-- 35.28× · 5574 views · ep 261 · 261. what if part of you doesn’t want to get better? (feat. dr. blaise aguirre)
-- 30.45× · 4811 views · ep 220 · 220. how to succeed as a psychology major (& what we wish we knew sooner)
-- 23.65× · 3736 views · ep 96 · 96. Eileen Kelly on DBT at McLean, Her Treatment Takeaways, + the Day-to-Day of Living in a Mental Hosptial
-- 22.97× · 3629 views · ep 198 · 198. Chrysalis School Montana: My Troubled Teen Industry Experience
+- 56.16× · 8874 views · ep 228 · 228. dr. angela duckworth on how to be gritty + set yourself up for SUCCESS!
+- 35.28× · 5575 views · ep 261 · 261. what if part of you doesn’t want to get better? (feat. dr. blaise aguirre)
+- 30.51× · 4820 views · ep 220 · 220. how to succeed as a psychology major (& what we wish we knew sooner)
+- 23.65× · 3737 views · ep 96 · 96. Eileen Kelly on DBT at McLean, Her Treatment Takeaways, + the Day-to-Day of Living in a Mental Hosptial
+- 22.97× · 3630 views · ep 198 · 198. Chrysalis School Montana: My Troubled Teen Industry Experience
 - 20.97× · 3314 views · ep 197 · 197. Life After The Program feat. Netflix Director & TTI Survivor Katherine Kubler
-- 18.72× · 2958 views · ep 254 · 254. how to help someone who doesn’t want help (without making it worse)
+- 18.75× · 2963 views · ep 254 · 254. how to help someone who doesn’t want help (without making it worse)
 - 8.01× · 1265 views · ep 77 · 77. Dr. Kojo Sarfo on ADHD in Women: Presentations, Diagnosis, and Treatment
 - 7.82× · 1235 views · ep 211 · 211. grit (I took angela duckworth's class at upenn)
 - 7.06× · 1116 views · ep 86 · 86. The Teenage Girl's Guide to Increasing Confidence, Self-Esteem, and Self-Love feat. The Teen Life Coach, Sami Halvorsen

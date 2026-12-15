@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-14T20:34:19.247Z",
+ "generatedAt": "2026-12-15T00:02:19.625Z",
  "rule": "youtube.views counts only videos in the podcast playlist; clips (shorts) are reported separately and are never plays or downloads",
  "playlist": "PLGLC3-iJIHRQBUXr2D4FfHv7tCyn6wqyu",
- "snapshots": 39,
+ "snapshots": 40,
  "first": "2026-10-25",
- "latest": "2026-12-14",
+ "latest": "2026-12-15",
  "episodes": [
   {
    "number": 267,
@@ -20,7 +20,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 10,
-    "views": 6423
+    "views": 6428
    },
    "minis": {
     "count": 0,
@@ -902,7 +902,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 19,
-    "views": 21113
+    "views": 21132
    },
    "minis": {
     "count": 0,
@@ -4246,7 +4246,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 4,
-    "views": 2864
+    "views": 2867
    },
    "minis": {
     "count": 0,
@@ -5044,7 +5044,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 7,
-    "views": 1707
+    "views": 1708
    },
    "minis": {
     "count": 0,
@@ -6259,7 +6259,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 2,
-    "views": 1134
+    "views": 1135
    },
    "minis": {
     "count": 0,
@@ -7627,7 +7627,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 7,
-    "views": 4177
+    "views": 4181
    },
    "minis": {
     "count": 0,
