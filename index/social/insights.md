@@ -4,40 +4,43 @@ Generated 2026-12-16 from index/social/posts.json. lift = views / median views o
 
 ## playbook (Claude's read of the numbers)
 
-## what travels
+**what travels**
 
-- **short hooks (≤6 words):** n=67, lift 0.94 vs 0.44 for medium. example: "TEEN SLEEP NEEDS | Ep. 104" (2.64).
-- **exactly one CAPS word:** n=210, lift 0.80. zero caps is 0.29 (n=193), and 2+ caps all sit at 0.19–0.26. example: "how our CHILDHOOD affects our current emotions" (2.62).
-- **"this is" openers:** n=14, lift 1.29, 79% above baseline. this is a small sample, so treat it as a lean. the top and bottom lists have no example to quote.
-- **topics on shorts:** social media (n=34, 1.10), troubled teen industry (n=28, 1.00), depression (n=122, 0.83), relationships (n=133, 0.82). example: "A Therapist's Advice on BOUNDARIES" (2.54).
-- **no number and 1–2 hashtags:** no number n=217, lift 1.0 vs 0.18 with one. 1–2 hashtags n=222, lift 1.0 vs 0.17 with none. both are probably tangled up with title format and era, so don't treat them as clean causes.
-- **full episodes:** guest beats solo (n=139, 0.75 vs n=65, 0.53). troubled teen industry (n=11, 1.26) and trauma (n=17, 1.12) also lead. example: "198. Chrysalis School Montana: My Troubled Teen Industry Experience" (22.76).
+- **short hooks (≤6 words).** n=67, lift 0.94 vs 0.44 for medium and 0.14 for long (n=107). this is the clearest length signal on shorts.
+- **exactly one CAPS word.** n=210, lift 0.80. zero caps is 0.29 (n=193), and two or more all land at 0.26 or below (n=92, 58, 36). example: "how our CHILDHOOD affects our current emotions" (2.62).
+- **no number in the hook.** n=217, lift 1.00 vs 0.18 for hooks with a number (n=372). note that episode-number tags may be counted as numbers here, so treat this one with some care.
+- **1–2 hashtags.** n=222, lift 1.00 vs 0.17 with none (n=367).
+- **"this is" hooks.** n=14, lift 1.29, 79% above baseline. the best hook type, though the sample is small.
+- **topics.** social media (n=34, 1.10), sadie recommends (n=27, 1.07), troubled teen industry (n=28, 1.00), depression (n=122, 0.83), relationships (n=133, 0.82), dbt (n=127, 0.79).
+- **minis.** the data is thin (n=28 total). "MINI: 5 Ways to Form a SECURE ATTACHMENT in 5 Mins!" hit 16.4x, but the only n≥8 pattern is you/your hooks (n=12, lift 1.07), which is barely above baseline.
 
-## what sinks
+**what sinks**
 
-- **long hooks (12+ words):** n=107, lift 0.14, only 8% above baseline. example: "WHY you should've advocating at SCHOOL | Ep. 87 feat. Sarah Hernholm" (0.01).
-- **stacked caps (3+ words):** n=94 across the two buckets, lift about 0.25. example: "THIS 1 THING PREDICTS YOUR THERAPY SUCCESS?!" (0.01).
-- **short topics that lag:** trauma (n=29, 0.08), body image (n=34, 0.19), anxiety (n=47, 0.22), college (n=68, 0.27).
-- **you/your on full episodes:** n=66, lift 0.56 vs 0.74 for plain statements. example: "129. New Years Resolutions For Your Mental Health..." (0.17).
+- **long hooks (12+ words).** n=107, lift 0.14, only 8% beat baseline.
+- **three or more caps words.** n=94 combined, lift about 0.25. one is the sweet spot.
+- **anxiety, trauma, body image, self-improvement, college shorts.** n=29–110, lifts 0.08–0.27. example: "10 Coping Skills You NEED to Know" (0.01).
+- **"how to" and "you / your" hooks.** n=33 at 0.28 and n=89 at 0.34, both below the 0.38 statement baseline.
 
-## phrasings to reuse
+thin data: "watch this if" (n=7), "stop / never" (n=6) and all episode-level topic claims are too small to call.
+
+**phrasings to reuse**
 
 - this is ___
-- ___ 101
-- why ___ (n=50, lift 0.65, a mild lean)
+- ___ is universal
 - how our ___ affects our current emotions
 - a therapist's advice on ___
+- what ___ really means about you
+- the problem with ___
 - red flags that you don't have enough ___
-- the truth about ___
-- what if part of you doesn't want ___?
-- ___ in 5 mins (mini, thin data)
+- ___ 101
+- sadie recommends: ___
 
-## how sadie edits
+**how sadie edits**
 
-- she nearly always drops the draft's hashtags and the "this is…" lead. in 37 logged edits, almost none keep them.
-- she swaps abstract lines for a clear topic title, often with the guest and episode number. example: "this is why college won't decide your whole LIFE" became "BE CREATIVE in Your College Essays! | Ep. 151 Kate Stone".
-- she tends to put one CAPS word on the topic and add "?!" or "!!" to questions.
-- one conflict: her edits remove "this is" openers, which are the best-performing hook type on shorts (n=14). worth testing.
+- she drops the lowercase "this is what..." drafts and trades them for the topic, often with the guest or episode tag. that's roughly 30+ edits.
+- she puts one or two CAPS words on the key noun: SELF-INVALIDATION, PROCRASTINATE, LONELINESS.
+- she turns statements into questions or direct curiosity hooks: "Are You Experiencing SELF-INVALIDATION?" and "REJECTION during COLLEGE APPS?!"
+- she strips most hashtags and pulls the posted line closer to the plain topic. note that her posted titles are often longer than the 6-word sweet spot, so this is worth rethinking.
 
 ## youtube:short (589 posts with a lift; baseline 991 views)
 
@@ -255,9 +258,9 @@ Generated 2026-12-16 from index/social/posts.json. lift = views / median views o
 
 | value | n | median lift | above baseline |
 | --- | ---: | ---: | ---: |
-| sadie recommends | 3 | 34.86 | 100% |
+| sadie recommends | 3 | 34.88 | 100% |
 | adhd | 5 | 2.77 | 80% |
-| troubled teen industry | 11 | 1.26 | 64% |
+| troubled teen industry | 11 | 1.27 | 64% |
 | trauma | 17 | 1.12 | 53% |
 | career | 12 | 1.03 | 50% |
 | body image | 12 | 0.87 | 42% |
@@ -287,17 +290,17 @@ Generated 2026-12-16 from index/social/posts.json. lift = views / median views o
 
 **top posts**
 
-- 55.56× · 8890 views · ep 228 · 228. dr. angela duckworth on how to be gritty + set yourself up for SUCCESS!
-- 34.86× · 5578 views · ep 261 · 261. what if part of you doesn’t want to get better? (feat. dr. blaise aguirre)
-- 30.39× · 4862 views · ep 220 · 220. how to succeed as a psychology major (& what we wish we knew sooner)
-- 23.44× · 3751 views · ep 96 · 96. Eileen Kelly on DBT at McLean, Her Treatment Takeaways, + the Day-to-Day of Living in a Mental Hosptial
-- 22.76× · 3642 views · ep 198 · 198. Chrysalis School Montana: My Troubled Teen Industry Experience
-- 20.75× · 3320 views · ep 197 · 197. Life After The Program feat. Netflix Director & TTI Survivor Katherine Kubler
-- 18.94× · 3031 views · ep 254 · 254. how to help someone who doesn’t want help (without making it worse)
+- 55.6× · 8896 views · ep 228 · 228. dr. angela duckworth on how to be gritty + set yourself up for SUCCESS!
+- 34.88× · 5580 views · ep 261 · 261. what if part of you doesn’t want to get better? (feat. dr. blaise aguirre)
+- 30.49× · 4878 views · ep 220 · 220. how to succeed as a psychology major (& what we wish we knew sooner)
+- 23.49× · 3758 views · ep 96 · 96. Eileen Kelly on DBT at McLean, Her Treatment Takeaways, + the Day-to-Day of Living in a Mental Hosptial
+- 22.78× · 3645 views · ep 198 · 198. Chrysalis School Montana: My Troubled Teen Industry Experience
+- 20.76× · 3322 views · ep 197 · 197. Life After The Program feat. Netflix Director & TTI Survivor Katherine Kubler
+- 19.07× · 3051 views · ep 254 · 254. how to help someone who doesn’t want help (without making it worse)
 - 7.91× · 1265 views · ep 77 · 77. Dr. Kojo Sarfo on ADHD in Women: Presentations, Diagnosis, and Treatment
 - 7.72× · 1235 views · ep 211 · 211. grit (I took angela duckworth's class at upenn)
 - 6.98× · 1116 views · ep 86 · 86. The Teenage Girl's Guide to Increasing Confidence, Self-Esteem, and Self-Love feat. The Teen Life Coach, Sami Halvorsen
-- 5.99× · 958 views · ep 60 · 60. Vulnerability, Relatability, and Empowerment feat. Zachery Dereniowski
+- 6× · 960 views · ep 60 · 60. Vulnerability, Relatability, and Empowerment feat. Zachery Dereniowski
 - 5.49× · 879 views · ep 106 · 106. Dr. Judy Ho on Why We Self-Sabotage + How to Stop
 
 **bottom posts**
@@ -407,8 +410,8 @@ Generated 2026-12-16 from index/social/posts.json. lift = views / median views o
 - 4.45× · 169 views · ep 187 · MINI: why your 20s can be so lonely
 - 2.63× · 100 views · ep 96 · MINI: a day in the life in mental health residential treatment?!!
 - 2.5× · 95 views · ep 86 · MINI: Fix Your Self-Confidence in Five Minutes!
+- 2.42× · 92 views · ep 113 · MINI: Friendship Guide for SOCIAL ANXIETY!
 - 2.39× · 91 views · ep 80 · MINI: depression hacks you need to know!
-- 2.39× · 91 views · ep 113 · MINI: Friendship Guide for SOCIAL ANXIETY!
 - 2.26× · 86 views · ep 228 · MINI: reverse engineer your life for SUCCESS in just 5 mins!
 - 1.45× · 55 views · ep 91 · MINI: 5 Ways to Fix Your ANXIETY
 - 1.45× · 55 views · ep 109 · MINI: Is STRESS Causing Your Depression?!

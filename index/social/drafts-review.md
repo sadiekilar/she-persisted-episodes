@@ -4886,3 +4886,117 @@ why: a surprising reframe that sadness wants you to isolate, followed by the opp
 - [youtube] when you're sad, do the OPPOSITE #depression #dbt
 - [instagram] sadness wants you to isolate. here's what to do instead
 - [tiktok] sadness lies, do the OPPOSITE
+
+## ep 89 · 89. Bailey Stanworth on Social Media + Mental Health: Societal Influence, Creating Boundaries, & Virtual Vulnerability
+
+### moment 1 · 13:33
+why: bailey names the exact move: if your feed makes you feel bad, change the feed. it's a concrete tip anyone can try tonight, and it needs no context.
+- [youtube] curate your feed so it stops making you feel BAD #socialmedia #bodyimage
+- [instagram] if your feed makes you feel bad, you're allowed to change it.
+- [tiktok] your feed is not NEUTRAL
+
+### moment 2 · 14:42
+why: sadie's nail-videos explore page is a small, funny proof that the algorithm can be trained toward joy. bailey follows with the "crying at airport hugs" bit, which is warm and relatable.
+- [youtube] this is how to train your ALGORITHM #socialmedia #mentalhealth
+- [instagram] my entire explore page is nail videos, and it's the best thing i've done.
+- [tiktok] this is a happy ALGORITHM
+
+### moment 3 · 8:59
+why: a reframe of what healing from body image actually looks like. the goal was never zero bad days, it's supporting yourself through them.
+- [youtube] healing was never about zero bad DAYS #bodyimage #healing
+- [instagram] i thought the goal was to never have a bad body image day. it's not.
+- [tiktok] the goal isn't no bad DAYS
+
+### moment 4 · 21:13
+why: a surprising, honest admission that being vulnerable online can feel easier than in person, with a clear reason why (distance and a like-minded audience). it's a line a lot of listeners will recognize in themselves.
+- [youtube] why vulnerability feels easier ONLINE #vulnerability #socialmedia
+- [instagram] it's so much easier for me to be vulnerable online, and i think i know why.
+- [tiktok] why online feels SAFER
+
+### moment 5 · 25:54
+why: a concrete tip on how to respond when someone posts something vulnerable. "i don't need the fire emojis, i just need to be seen" is quotable and useful for any friend group.
+- [youtube] what to comment on a vulnerable POST #socialmedia #relationships
+- [instagram] before you comment on a vulnerable post, read the whole thing first.
+- [tiktok] read the ROOM before you comment
+
+### moment 6 · 40:54
+why: bailey explains why "everything will be okay" often doesn't land, and what helps instead: sharing your own experience back. it's a practical guide to supporting a friend.
+- [youtube] what to say instead of "it'll be OKAY" #relationships #mentalhealth
+- [instagram] "it's going to be okay" can feel hollow. here's what felt real instead.
+- [tiktok] this is what helps more than ADVICE
+
+## ep 87 · 87. Being the CEO of Your Life: Developing Leadership Skills, Taking Ownership, + Support Systems feat. Sarah Hernholm
+
+### moment 1 · 20:49
+why: a concrete first step anyone can try today. it asks you to audit your own language for victim mindset, then gives the "tired as a flex" example, which is instantly relatable.
+- [youtube] a CEO wouldn't say "i'm so tired" #selfgrowth #ownership
+- [instagram] why "i'm so tired" isn't the flex you think it is
+- [tiktok] stop bragging about being TIRED
+
+### moment 2 · 23:46
+why: a simple, doable tip. pick the one thing you're sick of promising yourself, do it for a month, then pick another.
+- [youtube] pick ONE thing you keep promising yourself #habits #ownership
+- [instagram] the one thing you keep telling yourself you'll do
+- [tiktok] this is your sign to do the THING
+
+### moment 3 · 24:56
+why: a clear claim that reframes broken promises as a relationship with yourself, with the "just drink the water" line as the practical tie-in.
+- [youtube] breaking promises to yourself is a RELATIONSHIP problem #selfrespect #habits
+- [instagram] every promise you break to yourself says something about how you see you
+- [tiktok] you keep breaking PROMISES to you
+
+### moment 4 · 26:31
+why: a personal confession with a clear reframe. she tried to bully herself into improving, and it sometimes works, which is why it's so hard to quit.
+- [youtube] i tried to bully myself into getting better #selflove #growth
+- [instagram] bullying yourself can get results. that's exactly why it's so hard to stop
+- [tiktok] bullying yourself WORKS. until it doesn't
+
+### moment 5 · 29:08
+why: a surprising observation that links self-talk to dating. we ask partners for the kindness we don't give ourselves.
+- [youtube] you want a partner to talk to you the way you don't #relationships #selflove
+- [instagram] we want a partner to speak to us in ways we never speak to ourselves
+- [tiktok] this is why you accept LESS
+
+### moment 6 · 53:47
+why: a pointed friendship test with a memorable closer, the "top five people" question. it works without any context.
+- [youtube] remove the drinking and the gossip. is there a friendship? #friendship #boundaries
+- [instagram] if you remove the drinking, the complaining, is there anything left?
+- [tiktok] your top five people: are you OK with that?
+
+## ep 86 · 86. The Teenage Girl's Guide to Increasing Confidence, Self-Esteem, and Self-Love feat. The Teen Life Coach, Sami Halvorsen
+
+### moment 1 · 37:33
+why: a clean reframe that confidence is not a trait you're born with. sami's awkward-hello example makes it concrete and easy to try.
+- [youtube] this is what CONFIDENCE really means #confidence #teenmentalhealth
+- [instagram] confident girls feel EMBARRASSED too. they just stay in the room anyway
+- [tiktok] this is what CONFIDENCE really is
+
+### moment 2 · 21:13
+why: it explains why we nitpick ourselves (a survival wiring, not a flaw). the puppy-training image gives a simple way to picture "leading" your brain.
+- [youtube] this is why your brain BULLIES you #selfesteem #brainhealth
+- [instagram] your brain is built to hunt for what's wrong. you can lead it somewhere else
+- [tiktok] your brain is a naughty PUPPY
+
+### moment 3 · 16:23
+why: sami's question is relatable and a little funny, and it leads straight into the point that self-love isn't arrogance.
+- [youtube] is loving yourself actually ARROGANT? #selflove #selfesteem
+- [instagram] girls hear "what do you love about yourself?" and ask "is that even ALLOWED?"
+- [tiktok] is loving yourself ALLOWED?
+
+### moment 4 · 19:26
+why: it names a pattern many girls feel without having words for it. being wanted feels good, but it's a cup that never stays full.
+- [youtube] the problem with being WANTED #selflove #validation
+- [instagram] being wanted isn't the same as being happy, and a post can't fill that gap
+- [tiktok] the problem with VALIDATION
+
+### moment 5 · 26:02
+why: a specific, visual example (the morning photo vs. the after-dinner photo) that makes the highlight-reel idea land in seconds.
+- [youtube] this is what social media LEAVES out #socialmedia #bodyimage
+- [instagram] nobody posts the photo taken after dinner. social media is never the whole STORY
+- [tiktok] social media is not the WHOLE truth
+
+### moment 6 · 41:04
+why: it's a relief to hear that the people around you expect less perfection than you think. they're too busy worrying about themselves.
+- [youtube] this is why nobody is JUDGING you #selfconfidence #anxiety
+- [instagram] your friends are in their own heads, worrying about how THEY look
+- [tiktok] nobody expects you to be PERFECT
