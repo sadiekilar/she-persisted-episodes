@@ -4772,3 +4772,117 @@ why: a surprising take on "thoughts become things" that takes the fear out of in
 - [youtube] Do intrusive thoughts become things? #anxiety #intrusivethoughts
 - [instagram] one negative thought will not ruin your life. here's what to watch for instead.
 - [tiktok] thoughts become things: TRUE?
+
+## ep 92 · 92. Reclaiming Your Life and Identity After Trauma + PTSD feat. Michele Rosenthal
+
+### moment 1 · 11:16
+why: a widened definition of trauma that lets listeners who think "it wasn't bad enough" count their own experience, and it stands alone in under 40 seconds.
+- [youtube] What counts as TRAUMA? | Ep. 92 Michele Rosenthal #trauma #ptsd
+- [instagram] trauma is any experience that feels less than good, and that changes everything
+- [tiktok] what counts as TRAUMA?
+
+### moment 2 · 12:12
+why: the surprise that neglect is the leading cause of childhood PTSD, explained through safety, so it's a clear reframe for anyone who thinks "nothing happened to me."
+- [youtube] Why NEGLECT leads to PTSD | Ep. 92 Michele Rosenthal #ptsd #trauma
+- [instagram] the leading cause of PTSD in kids isn't abuse, it's a lack of safety
+- [tiktok] the top cause of childhood PTSD
+
+### moment 3 · 16:52
+why: a counterintuitive claim that talk therapy alone doesn't heal PTSD, with the neuroscience reason, which will spark saves and debate.
+- [youtube] Why TALK THERAPY isn't enough for PTSD | Ep. 92 #ptsd #therapy
+- [instagram] telling your story over and over can strengthen the trauma pathways in your brain
+- [tiktok] talk therapy alone won't heal PTSD
+
+### moment 4 · 20:39
+why: names the identity crisis after trauma ("you don't like who you've become and can't imagine who else to be"), which is a very personal line for this audience.
+- [youtube] Trauma and your IDENTITY | Ep. 92 Michele Rosenthal #trauma #identity
+- [instagram] you can't go back to who you were before, and you don't like who you've become
+- [tiktok] who are you after trauma?
+
+### moment 5 · 38:07
+why: a vivid personal story of crying in a bathroom stall at a party, then discovering joy on the dance floor, with a concrete tip (do something that feels good daily) that anyone can borrow.
+- [youtube] How DANCING helped me heal PTSD | Ep. 92 Michele Rosenthal #ptsd #joy
+- [instagram] i was crying in a bathroom stall on new year's eve. then i danced for an hour.
+- [tiktok] the night joy surprised me
+
+### moment 6 · 49:02
+why: a closing metaphor (the white canvas with a black dot) that reframes how survivors see themselves, and it's short, visual, and quotable.
+- [youtube] You are the CANVAS, not the dot | Ep. 92 Michele Rosenthal #trauma #healing
+- [instagram] you are the white canvas, and the trauma is the black dot
+- [tiktok] you are not the black dot
+
+## ep 91 · 91. Why You're Experiencing Anxiety + A Therapist's Advice on How to Cope feat. Tara Bixby
+
+### moment 1 · 13:49
+why: a clear, simple claim that anxiety has three pathways (environment, thoughts, gut/body), and it explains why one coping skill doesn't work for everyone.
+- [youtube] anxiety has three different TRIGGERS #anxiety #mentalhealth
+- [instagram] a therapist's advice on why your anxiety isn't just in your head
+- [tiktok] anxiety has 3 pathways, not one
+
+### moment 2 · 14:54
+why: a surprising reframe. the body often feels it first and the brain adds the story afterward, so it relieves the pressure to "fix your thoughts."
+- [youtube] what if your anxiety isn't a THOUGHT? #anxiety #nervoussystem
+- [instagram] what if your anxiety didn't start with a thought at all?
+- [tiktok] your thoughts may not be the cause
+
+### moment 3 · 17:45
+why: it replaces "something bad is about to happen" with "my nervous system is activated," which makes anxiety less scary in the moment.
+- [youtube] a therapist's advice on reframing ANXIETY #anxiety #copingskills
+- [instagram] anxiety isn't a warning that something bad is coming. here's what it is.
+- [tiktok] anxiety is just stress activation
+
+### moment 4 · 19:05
+why: a concrete tip for panic attacks that goes against instinct (don't fight it, don't lie down), and it's easy to save and share.
+- [youtube] what to do during a PANIC attack #panicattacks #anxiety
+- [instagram] during a panic attack, don't lie down. do this instead.
+- [tiktok] panic attack? don't lie down
+
+### moment 5 · 24:41
+why: the cup analogy is a visual way to understand stored stress, and it explains why symptoms seem to appear "out of nowhere."
+- [youtube] why anxiety seems to overflow out of NOWHERE #anxiety #somatic
+- [instagram] think of stress like a cup. when it overflows, symptoms show up.
+- [tiktok] why your stress cup overflows
+
+### moment 6 · 29:39
+why: it removes the "mine isn't bad enough" barrier to getting help and treats a diagnosis as a label, not an identity.
+- [youtube] a therapist's advice on anxiety DIAGNOSES #anxiety #therapy
+- [instagram] your anxiety doesn't need a diagnosis to be worth getting help for
+- [tiktok] you don't need a diagnosis to heal
+
+## ep 90 · 90. Crisis Survival 101: Coping Skills, SUDs Scores, + My Recommendations
+
+### moment 1 · 0:52
+why: a clean definition plus the "don't overuse them" caveat, so it stands alone as a DBT 101 clip.
+- [youtube] what counts as a CRISIS in dbt? #dbt #anxiety
+- [instagram] crisis skills are for the WORST moments, not every hard day
+- [tiktok] when to use CRISIS skills
+
+### moment 2 · 2:44
+why: sadie shares her own labeled distress scale, which is personal and easy to copy.
+- [youtube] build your own distress THERMOMETER #dbt #anxiety
+- [instagram] i labeled every number on my distress scale. here's what mine looked like
+- [tiktok] my distress SCALE, labeled
+
+### moment 3 · 4:17
+why: it explains why you can't think clearly in fight or flight and gives the fix of planning beforehand.
+- [youtube] why you can't think during a PANIC attack #anxiety #dbt
+- [instagram] you can't pros-and-cons mid panic attack, so plan before it hits
+- [tiktok] plan BEFORE the panic
+
+### moment 4 · 11:15
+why: a warm, important reframe that adds resources, and it reads as care rather than rejection of friends. (the hotline numbers run just after, so check they're current before posting.)
+- [youtube] why friends can't be your only crisis PLAN #depression #dbt
+- [instagram] friends can support you, but they aren't equipped for a crisis, and that's okay
+- [tiktok] friends aren't a crisis PLAN
+
+### moment 5 · 23:48
+why: a concrete tip with a surprising science hook (the diving reflex), and it ends with her residential story.
+- [youtube] the ice dive that calms a PANIC attack #anxiety #dbt
+- [instagram] your body has a built-in panic reset, and it involves cold water
+- [tiktok] the ice bowl trick for PANIC
+
+### moment 6 · 42:57
+why: a surprising reframe that sadness wants you to isolate, followed by the opposite-action fix.
+- [youtube] when you're sad, do the OPPOSITE #depression #dbt
+- [instagram] sadness wants you to isolate. here's what to do instead
+- [tiktok] sadness lies, do the OPPOSITE
