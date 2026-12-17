@@ -5000,3 +5000,118 @@ why: it's a relief to hear that the people around you expect less perfection tha
 - [youtube] this is why nobody is JUDGING you #selfconfidence #anxiety
 - [instagram] your friends are in their own heads, worrying about how THEY look
 - [tiktok] nobody expects you to be PERFECT
+
+## ep 84 · 84. Andrea Arlington on Reparenting, Healing Generational Trauma, and Family Recovery
+
+### moment 1 · 2:49
+why: a clear claim that substance use and mental health trace back to childhood, and it names generational trauma plainly for anyone who has never heard the term.
+- [youtube] how our CHILDHOOD shapes addiction #trauma #generationaltrauma
+- [instagram] substance use and mental health often start in childhood, and here's how
+- [tiktok] it started in CHILDHOOD
+
+### moment 2 · 5:44
+why: a personal reframe. a kid decides "there must be something wrong with me" when the real story is a parent's unmet needs, and it's a feeling many listeners will recognize.
+- [youtube] why you thought something was WRONG with you #innerchild #healing
+- [instagram] "why doesn't my dad swoop me up like Joni's dad does?" andrea on the story she told herself
+- [tiktok] a kid's FLAWED story
+
+### moment 3 · 21:37
+why: a surprising reframe that anxiety can be a withdrawal from familiar feelings, and the body can push the brain to find something to feel insecure about.
+- [youtube] anxiety can be a WITHDRAWAL #anxiety #nervoussystem
+- [instagram] your body can crave a feeling you grew up with, even a painful one
+- [tiktok] your body misses the STRESS
+
+### moment 4 · 27:40
+why: a concrete, free tip. finger holding is simple, takes a minute, and can be tried right away, and it comes with the reason being calm matters for reparenting.
+- [youtube] finger holding: a calming trick #mindfulness #anxiety
+- [instagram] hold one finger, take three breaths, then move to the next. andrea explains finger holding
+- [tiktok] a CALM-down trick, no app
+
+### moment 5 · 33:15
+why: it gives parents and families actual words to say to a loved one who is struggling with addiction, with empathy in place of shame. the script makes it easy to borrow.
+- [youtube] what to say to someone who is NUMBING #addiction #family
+- [instagram] "you must be in so much pain." andrea on what to say instead of "stop doing this to me"
+- [tiktok] stop saying "do it for ME"
+
+### moment 6 · 41:13
+why: a freeing line for anyone who didn't get what they needed at home. love and validation can come from therapists, friends, or chosen family, and that helps your family relationships too.
+- [youtube] your family isn't your ONLY source of love #chosenfamily #healing
+- [instagram] you don't have to get every emotional need met by the family you were born into
+- [tiktok] family isn't your ONLY source
+
+## ep 83 · 83. Freeing Yourself from Stress + Struggle by Understanding the Human Experience feat. Beth Segaloff
+
+### moment 1 · 13:15
+why: "the issues are in your tissues" is a quotable line, and the stomachache example makes it easy to picture.
+- [youtube] the issues are in your TISSUES | Ep. 83 #anxiety #emotions
+- [instagram] your body sends you signals all the time, if you learn how to listen
+- [tiktok] the issues are in your TISSUES
+
+### moment 2 · 9:12
+why: reframes healing as more than talking, and the line "we can't only talk our way through our struggles" stands alone.
+- [youtube] why TALKING isn't enough to heal | Ep. 83 #emotions #anxiety
+- [instagram] talking is amazing, but there are so many other parts of us that need tending to
+- [tiktok] you can't only TALK your way through it
+
+### moment 3 · 25:30
+why: a plain, concrete explanation of what EMDR does, using the closet example, and it needs no prior knowledge.
+- [youtube] what EMDR actually does | Ep. 83 Beth Segaloff #emotions #anxiety
+- [instagram] EMDR can't erase a memory, but it can turn the volume down
+- [tiktok] what EMDR does to a memory
+
+### moment 4 · 43:09
+why: a clear claim that anger is a secondary emotion, plus the point that teens are never taught emotions the way toddlers are.
+- [youtube] anger is a SECONDARY emotion | Ep. 83 #emotions #anxiety
+- [instagram] what if we taught teens about emotions the way we teach toddlers?
+- [tiktok] what's under your ANGER?
+
+### moment 5 · 21:33
+why: sadie's personal story about catching herself saying "i'm fine" and realizing it was finally true. it's relatable and ends on a good note.
+- [youtube] when "i'm fine" is finally TRUE | Ep. 83 #emotions #anxiety
+- [instagram] for years i said i was fine. then one day i caught myself and it was true
+- [tiktok] the day "i'm fine" was actually true
+
+### moment 6 · 19:20
+why: a concrete tip for supporting someone who is hurting, since sitting with them can matter more than trying to fix it. beth's example of her parents makes it land.
+- [youtube] the most powerful thing you can say: "i SEE you" | Ep. 83 #emotions #anxiety
+- [instagram] the most potent medicine isn't advice, it's someone saying "i'm with you"
+- [tiktok] stop trying to FIX their pain
+
+## ep 82 · 82. How to Let Go of Expectations + Improve Your Self-Talk feat. Paige Tonz
+
+### moment 1 · 8:45
+why: paige's senior-year shift, "whatever happens, happens," is a personal story with a clear before and after (doubled batting average), and it works for any girl who puts pressure on herself.
+- [youtube] Letting Go of EXPECTATIONS #expectations #mindset
+- [instagram] paige stopped trying to meet expectations, and that's when she started playing her best
+- [tiktok] what if you dropped EXPECTATIONS?
+
+### moment 2 · 12:31
+why: the reframe from result goals to process goals (be the loudest teammate, not "3 for 5") gives a scary idea a safe, concrete version.
+- [youtube] Goals You Can CONTROL #mindset #goals
+- [instagram] you don't have to give up expectations, just change which ones you hold
+- [tiktok] expect PROCESS, not results
+
+### moment 3 · 14:26
+why: "expectation hangover" names a feeling most overachievers know, and it explains how missing a goal turns into self-talk like "i'm the worst person ever."
+
+- [youtube] The Expectation HANGOVER #selftalk #perfectionism
+- [instagram] the expectation hangover: why missing a goal makes us beat ourselves up
+- [tiktok] the expectation HANGOVER
+
+### moment 4 · 17:53
+why: the idea that school language ("you failed the test") teaches us to treat grades as worth. the 40% reframe, "at least i knew 40%," is quick and easy to use.
+- [youtube] You Didn't FAIL the Test #failure #school
+- [instagram] a 40% on a test isn't failing. it's a map of what to learn next
+- [tiktok] a 40% isn't FAILING
+
+### moment 5 · 31:13
+why: it flips the habit of envying successful girls into a tip: ask them how, because asking questions is "the shortcut in life." it also covers the fear of looking dumb.
+- [youtube] Ask Questions, It's the SHORTCUT #confidence #mentors
+- [instagram] you're not dumb for asking how she does it. it's the shortcut
+- [tiktok] asking questions = the SHORTCUT
+
+### moment 6 · 43:06
+why: it's the most concrete tip in the episode: write down the thought, ask whether it's a thought or a fact, then rewrite it, with a real algebra-test example.
+- [youtube] Thought or FACT? #selftalk #journaling
+- [instagram] write the thought down, then ask: is this a thought or a fact?
+- [tiktok] is it a thought or a FACT?
