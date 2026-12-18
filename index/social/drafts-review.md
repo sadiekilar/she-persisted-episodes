@@ -5115,3 +5115,117 @@ why: it's the most concrete tip in the episode: write down the thought, ask whet
 - [youtube] Thought or FACT? #selftalk #journaling
 - [instagram] write the thought down, then ask: is this a thought or a fact?
 - [tiktok] is it a thought or a FACT?
+
+## ep 81 · 81. Dr. Aliza Pressman on Parenting Styles, Improving Parent-Child Relationships, and Navigating Conflict
+
+### moment 1 · 7:04
+why: a surprising reframe that "close" parenting can still leave a teen anxious. it explains the feeling of "i'm so close with my parents, so why am i acting out?" in under a minute.
+- [youtube] Why Close Parents Can Still Leave You ANXIOUS | Ep. 81 #parenting #teenmentalhealth
+- [instagram] are you close with your parents but still feeling ANXIOUS? | Ep. 81 Dr. Aliza Pressman
+- [tiktok] close with your parents but ANXIOUS?
+
+### moment 2 · 8:02
+why: a concrete, high-stakes claim. fear-based parenting means teens hide the truth and may not call home when they need to. it is clear enough to stand alone.
+- [youtube] The Danger of FEAR-Based Parenting | Ep. 81 Dr. Aliza Pressman #parenting #teens
+- [instagram] why you can't call your parents when you need them most
+- [tiktok] why teens HIDE things from parents
+
+### moment 3 · 14:27
+why: a personal, relatable reframe. being drawn to people who keep you on eggshells can feel like "home" to your nervous system. it is an actual explanation for a pattern many listeners know.
+- [youtube] This Is Why Unsafe People Feel Like HOME | Ep. 81 #relationships #attachment
+- [instagram] why do you keep falling for people who make you walk on EGGSHELLS?
+- [tiktok] this is why red flags feel like HOME
+
+### moment 4 · 21:29
+why: a concrete script a teen can use tomorrow. it shows how to ask for something, like going to a party, by naming the parent's worries first.
+- [youtube] How to Ask Your Parents to Say YES | Ep. 81 Dr. Aliza Pressman #parents #teenlife
+- [instagram] a therapist's advice on asking to go to a party without a fight | Ep. 81
+- [tiktok] how to ask your parents for a YES
+
+### moment 5 · 28:03
+why: a surprising, relieving claim. the job of repairing after a fight belongs to the parent, not the teen, and consequences are meant to keep you on the same team.
+- [youtube] After a Fight, Who Should REPAIR It? | Ep. 81 Dr. Aliza Pressman #parenting #conflict
+- [instagram] after a fight with your parents, whose job is it to REPAIR things?
+- [tiktok] after a fight, who REPAIRS it?
+
+### moment 6 · 46:57
+why: a clean, quotable line that works for any relationship, not just parents. it separates what you feel from what you do.
+- [youtube] All FEELINGS Are Welcome, Not All Behaviors | Ep. 81 #mentalhealth #parenting
+- [instagram] all feelings are welcome, but not all behaviors | Ep. 81 Dr. Aliza Pressman
+- [tiktok] this is what "valid" FEELINGS means
+
+## ep 80 · 80. Surviving Teenage Depression + Anxiety: FAQs, Intensive Treatment, DBT, Coping Skills, + More
+
+### moment 1 · 21:44
+why: dr. aguirre's three conditions for staying in treatment (see the wisdom in it, want to get better, trust the team) is a clear, surprising reframe that reaches anyone who has "gone through the motions" in therapy.
+- [youtube] why therapy only works if you WANT it #therapy #dbt
+- [instagram] why treatment didn't work until i wanted to get better
+- [tiktok] therapy fails when you just COMPLY
+
+### moment 2 · 38:56
+why: a calm, evidence-backed message of hope for someone at their lowest, built on impermanence and how badly we predict the future.
+- [youtube] we are bad at predicting our FUTURE #depression #hope
+- [instagram] if you think this pain will last forever, we're bad at predicting that
+- [tiktok] your rock bottom is not permanent
+
+### moment 3 · 54:14
+why: a personal, honest account of taking suicide off the table as an option, told with care and without graphic detail. add a resource line in the caption and review it for safe messaging before posting.
+- [youtube] the moment i took the BACK BURNER away #mentalhealth #recovery
+- [instagram] my therapist told me the back burner couldn't exist anymore
+- [tiktok] the day i closed the back burner
+
+### moment 4 · 43:00
+why: a concrete, low-effort DBT tip that anyone can try tomorrow, with simple examples like coffee, a show, or a friend.
+- [youtube] a DBT skill for low mood days #dbt #copingskills
+- [instagram] plan something small to look forward to, it's a real DBT skill
+- [tiktok] plan your joy ahead of time
+
+### moment 5 · 5:53
+why: names the belief many teens hide, "i have no reason to be this depressed," and answers the shame that keeps people from asking for help.
+- [youtube] you don't need a big reason to be DEPRESSED #depression #teens
+- [instagram] i thought i had no good reason to be depressed. maybe you feel that too?
+- [tiktok] depressed with no "reason"?
+
+### moment 6 · 50:57
+why: a clear reframe on why stories connect even when the details don't: the emotions are what we share. it's a strong line for sharing and saving.
+- [youtube] the details isolate us, the EMOTIONS connect us #mentalhealth #community
+- [instagram] our stories may differ, but feeling unloved and hopeless is something everyone gets
+- [tiktok] the details divide, feelings connect
+
+## ep 79 · 79. Doug Bopst on Hitting Rock Bottom, Going From Felon to Fitness Coach, and Using Adversity to Your Advantage
+
+### moment 1 · 17:29
+why: the cop-car moment is vivid and personal, and the "kid who just wanted to be loved" line lands for anyone who has wondered how they ended up somewhere. it works with no setup.
+- [youtube] how did this kid end up HERE? #addiction #recovery
+- [instagram] the kid who just wanted to be loved, in the back of a cop car
+- [tiktok] my rock bottom, in the back of a cop car
+
+### moment 2 · 23:33
+why: a stranger tells doug the hard truth and it flips his victim mindset. it's a clear reframe about accountability that can stand alone.
+- [youtube] why tough love from a stranger WORKED #accountability #recovery
+- [instagram] a cellmate told doug to quit blaming everyone. it changed his life
+- [tiktok] the truth that ended my victim mindset
+
+### moment 3 · 26:00
+why: a concrete claim about where self-confidence comes from, tied to a small example (one pushup, not fifty). it reads as a tip and a reframe at once.
+- [youtube] where real CONFIDENCE comes from #selfesteem #habits
+- [instagram] true self-confidence comes from doing what you know you should
+- [tiktok] confidence is built, not found
+
+### moment 4 · 31:20
+why: a clean reframe: the adversity didn't break him, his response did. it's a claim that works for any hard situation and gives the listener some control back.
+- [youtube] the adversity didn't break me. my RESPONSE did #mindset #healing
+- [instagram] the pain didn't break doug. what he did with it did
+- [tiktok] it wasn't what happened. it's what I did
+
+### moment 5 · 32:31
+why: a short, blunt line that is easy to quote. it speaks to anyone waiting to be rescued and pairs with the "own your choices" idea that follows.
+- [youtube] no one is coming to SAVE you #healing #mindset
+- [instagram] no one's coming to save you, and that can be freeing
+- [tiktok] no one is coming to save you
+
+### moment 6 · 42:50
+why: a concrete tip for anyone who wants to move more but feels overwhelmed: a five-minute walk, then build. it counters the "90 day transformation" pressure and has a quotable line at the end.
+- [youtube] how to start moving when you feel STUCK #fitness #mentalhealth
+- [instagram] start with a five minute walk. the best plan is the one you keep
+- [tiktok] start smaller than you think
