@@ -5229,3 +5229,117 @@ why: a concrete tip for anyone who wants to move more but feels overwhelmed: a f
 - [youtube] how to start moving when you feel STUCK #fitness #mentalhealth
 - [instagram] start with a five minute walk. the best plan is the one you keep
 - [tiktok] start smaller than you think
+
+## ep 78 · 78. Dr. Caroline Leaf on Neuroplasticity, the Brain vs. the Mind, and Cognitive Detoxing
+
+### moment 1 · 0:25
+why: a blunt, quotable claim that depression and anxiety aren't illnesses and that the chemical imbalance idea has been disproved. it works with no context and it's the thesis of the episode.
+- [youtube] Is Depression Really a CHEMICAL Imbalance? #depression #mentalhealth
+- [instagram] what if the "chemical imbalance" story isn't the whole truth about depression?
+- [tiktok] the CHEMICAL imbalance myth
+
+### moment 2 · 6:13
+why: she defines neuroplasticity in one sentence and adds the surprise that the mind and the brain are separate. it's an easy explainer for anyone new to the idea.
+- [youtube] NEUROPLASTICITY 101: Your Mind Changes Your Brain #neuroplasticity #mentalhealth
+- [instagram] neuroplasticity 101: your mind can actually change your brain
+- [tiktok] NEUROPLASTICITY 101
+
+### moment 3 · 12:44
+why: the origin story of a student challenging a professor who said the brain can't change. it's a personal, hopeful line, and it ends with "it's okay to be messy."
+- [youtube] They Said the Brain Can't CHANGE. She Proved Them Wrong #neuroplasticity #hope
+- [instagram] in the 80s, they said the brain couldn't change. she disagreed.
+- [tiktok] this is why it's okay to be MESSY
+
+### moment 4 · 33:41
+why: the reframe is "you aren't depression, you're depressed because of." the emotion becomes an alarm bell with a message in it instead of an identity. it speaks directly to anyone who feels broken.
+- [youtube] What if Your Depression Is an ALARM Bell? #depression #healing
+- [instagram] you aren't depression. you're depressed because of something.
+- [tiktok] you are not your DEPRESSION
+
+### moment 5 · 41:38
+why: a concrete, tryable tip: sit in two chairs, one for your messy mind and one for your wise mind, and talk to yourself with kindness. it needs no explanation and is easy to picture.
+- [youtube] The Two Chairs Trick for a Messy MIND #selfcompassion #mentalhealth
+- [instagram] try this: two chairs, one messy mind, one wise mind
+- [tiktok] the two CHAIRS trick
+
+### moment 6 · 58:18
+why: she explains why therapy can feel stuck: techniques like DBT and CBT only work after you've found the root. it validates anyone who has done therapy and still feels the same, and it echoes sadie's own line about doing DBT multiple times.
+- [youtube] Why Therapy Feels STUCK (and What Helps) #therapy #dbt
+- [instagram] why is therapy so hard to feel working? the order might matter.
+- [tiktok] why THERAPY feels stuck
+
+## ep 77 · 77. Dr. Kojo Sarfo on ADHD in Women: Presentations, Diagnosis, and Treatment
+
+### moment 1 · 8:26
+why: busts the "everybody's a little adhd" myth with a clear definition, so it works cold.
+- [youtube] no, everybody is not a little ADHD #adhd #mentalhealth
+- [instagram] why "everyone's a little adhd" isn't actually TRUE
+- [tiktok] "we're all a little ADHD" is a MYTH
+
+### moment 2 · 13:18
+why: a surprising reframe of self-deprecating humor as a survival tactic that women get rewarded for.
+- [youtube] why women with ADHD learn to MASK #adhd #women
+- [instagram] what if your self-deprecating jokes are really a way of MASKING?
+- [tiktok] the joke you make about yourself
+
+### moment 3 · 13:47
+why: a concrete, low-effort tip: ask friends and family what they notice, since collateral info helps point toward a diagnosis.
+- [youtube] a therapist's advice on spotting ADHD #adhd #diagnosis
+- [instagram] a simple first step if you think you have ADHD: ask your FRIENDS
+- [tiktok] ask your friends THIS first
+
+### moment 4 · 19:01
+why: names how undiagnosed adhd shows up as low self-esteem and feeling "dumb," a feeling that many listeners will recognize.
+- [youtube] why undiagnosed ADHD feels like being DUMB #adhd #selfesteem
+- [instagram] what if feeling "behind" was never about being lazy or DUMB?
+- [tiktok] it's not DUMB, it's undiagnosed
+
+### moment 5 · 33:34
+why: a personal line from dr. sarfo, who was diagnosed at 25, on how much one supportive person can matter.
+- [youtube] why ONE person who believes in you matters #adhd #support
+- [instagram] dr. sarfo on what got him through school and business before his diagnosis
+- [tiktok] one person can change EVERYTHING
+
+### moment 6 · 35:34
+why: the glasses analogy gives a clear, shareable way to explain adhd treatment, especially to skeptical parents.
+- [youtube] this is why ADHD treatment is like glasses #adhd #parents
+- [instagram] this is the GLASSES analogy that helps parents understand adhd treatment
+- [tiktok] ADHD meds are like glasses
+
+## ep 76 · 76. Dr. Alexandra Solomon on Building Healthy Relationships as a Teen, Exploring Sexuality, Soulmates, and Sex Education
+
+### moment 1 · 34:42
+why: a question every teen asks, plus a surprising reframe: the more you believe in one soulmate, the worse you handle conflict. the study stat makes it stand on its own.
+- [youtube] The Problem With Believing in SOULMATES #relationships #soulmates
+- [instagram] Why believing in a soulmate can make relationships harder
+- [tiktok] the SOULMATE myth
+
+### moment 2 · 37:54
+why: the research finding (belief in soulmates predicts more breakups) and the "add to amazon cart" joke work as a tight, shareable 40 seconds.
+- [youtube] What if the SOULMATE Idea Is Hurting You? #relationships #datingtips
+- [instagram] The more you believe in soulmates, the more likely you are to break up
+- [tiktok] why soulmates break up MORE
+
+### moment 3 · 27:33
+why: a personal-feeling, relatable line that reframes falling in love as a mirror for old wounds, with no context needed.
+- [youtube] Why Falling in Love Shows You Your OLD Wounds #relationships #healing
+- [instagram] Sometimes it's in falling in love that we meet our own stuff
+- [tiktok] love shows your old WOUNDS
+
+### moment 4 · 24:38
+why: a concrete tip from couples research: bring up the "pebble in the shoe" early. easy to picture and easy to use.
+- [youtube] The Pebble in the Shoe Rule for Healthy Relationships #relationships #communication
+- [instagram] Happy couples bring up the pebble in the shoe before it becomes a wound
+- [tiktok] the PEBBLE in your shoe rule
+
+### moment 5 · 39:35
+why: a surprising reframe that your partner shouldn't be your only support, with a personal example from a therapist.
+- [youtube] Why Your Partner Can't Be Your ONLY Support #relationships #friendship
+- [instagram] A therapist on why we need a village, not just a partner
+- [tiktok] this is why you need a VILLAGE
+
+### moment 6 · 27:15
+why: a gentle, hopeful line for anyone post-breakup: an ending doesn't mean the relationship was a waste. it needs no setup.
+- [youtube] A Therapist's Advice on Teen Heartbreak #relationships #breakups
+- [instagram] A relationship that ends doesn't mean it was bad or a waste of time
+- [tiktok] an ending isn't a WASTE

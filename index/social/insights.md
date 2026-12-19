@@ -1,43 +1,43 @@
 # social insights
 
-Generated 2026-12-18 from index/social/posts.json. lift = views / median views of settled posts (14+ days old) of the same platform and kind. Values are medians of lift across posts with that feature; n is the number of posts. Read patterns only where n is 8 or more.
+Generated 2026-12-19 from index/social/posts.json. lift = views / median views of settled posts (14+ days old) of the same platform and kind. Values are medians of lift across posts with that feature; n is the number of posts. Read patterns only where n is 8 or more.
 
 ## playbook (Claude's read of the numbers)
 
 **what travels**
-- one CAPS word beats zero or many (shorts, n=210, 0.80 lift vs 0.29 for none; 2+ caps sits at 0.19–0.26). "how our CHILDHOOD affects our current emotions" hit 2.62.
-- short hooks of 6 words or fewer (shorts, n=67, 0.94 lift vs 0.14 for 12+ words). "ANXIETY 101" hit 2.47.
-- no number in the hook (shorts, n=217, 1.00 lift vs 0.18 with a number). hashtags show a similar split (1–2 tags 1.00 at n=222, none 0.17 at n=367), but they overlap with other features, so treat that as a hint.
-- "this is" hooks (shorts, n=14, 1.29 lift, 79% above baseline). the n is small but the share is strong.
-- topics: social media (n=34, 1.10), sadie recommends (n=27, 1.07), troubled teen industry (n=28, 1.00), depression (n=122, 0.83), relationships (n=133, 0.82), dbt (n=127, 0.79).
-- episodes with a guest do better than solo (n=139 vs 65, 0.75 vs 0.54). a clear promise wins too: "254. how to help someone who doesn't want help (without making it worse)" got 19.65.
-- minis are thin (28 posts, no feature with n≥8 beyond you/your at 1.07 and statement at 0.91), so no firm mini rules yet.
+
+- one CAPS word beats zero or many. on shorts, 1 caps word has median lift 0.80 (n=210) vs 0.29 with none (n=193), and it falls to 0.19 at two (n=92). example: "how our CHILDHOOD affects our current emotions" (2.62x).
+- short hooks, 6 words or fewer: lift 0.94 (n=67), vs 0.44 at medium length (n=415) and 0.15 at 12+ (n=107). example: "ANXIETY 101".
+- 1–2 hashtags: lift 1.00 (n=222) vs 0.17 with none (n=367). no-number hooks also do better: 1.00 (n=217) vs 0.18 (n=372). these may overlap with each other, so don't read them as independent effects.
+- "this is..." hooks: lift 1.29, 79% above baseline (n=14). small, but it's the best hook type.
+- topics on shorts: social media 1.10 (n=34), sadie recommends 1.07 (n=27), troubled teen industry 1.00 (n=28), depression 0.83 (n=122), relationships 0.82 (n=133). example: "Red Flags That You Don't Have Enough BOUNDARIES".
+- minis: only 28 posts, so thin. numbers in the hook look strong (4.45, n=7), e.g. "MINI: 5 Ways to Form a SECURE ATTACHMENT in 5 Mins!" (16.4x), but treat it as a hint.
+- full episodes: guest episodes beat solo, 0.75 (n=139) vs 0.54 (n=65). the biggest winners are topic-led, like "261. what if part of you doesn't want to get better?" (34.9x).
 
 **what sinks**
-- numbers in short hooks (n=372, 0.18). "10 Coping Skills You NEED to Know" got 0.01.
-- long hooks of 12+ words (n=107, 0.14, only 8% above baseline).
-- stacked caps: 3 or more caps words (n=94, about 0.25) and "how to" openers (n=33, 0.28).
-- topics: trauma (n=29, 0.08), body image (n=34, 0.19), anxiety (n=47, 0.22), college (n=68, 0.27) and self-improvement (n=110, 0.24).
+
+- long hooks (12+ words): 0.15, only 8% clear baseline (n=107).
+- three or more CAPS words: 0.26 at 3 (n=58) and 0.25 at 4+ (n=36).
+- anxiety 0.22 (n=47), body image 0.19 (n=34) and trauma 0.08 (n=29) on shorts; college 0.27 (n=68). "how to" 0.28 (n=33) and "you / your" 0.34 (n=89) also lag.
+- "10 Coping Skills You NEED to Know" got 13 views. numbers and "you need to" language underperform on shorts.
 
 **phrasings to reuse**
+
 - this is ___
 - ___ 101
-- how our ___ affects our emotions
+- what if part of you ___?
+- how our ___ affects our ___
+- red flags that ___
 - a therapist's advice on ___
-- what if part of you doesn't want ___?
-- how to help someone who ___ (without making it worse)
-- red flags that you ___
-- the truth about ___
-- ___ is more common than you think
-- my ___ experience
-
-keep each to six words or fewer where you can, with one CAPS word and no digits. the last three are looser fits from the winners, and the "red flags" and "truth" ones come from small samples, so test them.
+- why ___ is so hard
+- the problem with ___ in therapy
 
 **how sadie edits**
-- she drops the hashtags and the quoted or abstract phrasing, and swaps in a plain description of the topic. n=37 edits, all of them changed, and the median similarity is about 0.53.
-- she often rewrites the hook into a question or an invitation: "are you experiencing SELF-INVALIDATION?" and "are you feeling ALONE with your mental health??". she uses one CAPS word on the key topic.
-- she adds the episode number, guest name or "MINI:" label, which makes the hooks longer. that cuts against the short-hook finding, so it's worth watching.
-- she turns drafts like "this is..." into topic-first titles. that moves away from "this is", our best hook type, though that's only n=14.
+
+- she rewrites bare "this is..." drafts into a named topic, often with the guest or episode tag: "this is what self-invalidation sounds like" became "What Does Self-Invalidation Sound Like?! | She Persisted Podcast Ep. 175". about 40 edits, all changed, similarity mostly 0.45–0.65.
+- she drops the hashtags from every draft, which cuts against the hashtag lift above. worth checking whether they're stripped from the title only.
+- she shifts toward questions and "!!" or "?!" endings, and keeps one CAPS word: "what your procrastination REALLY means about you".
+- her edits skew longer than the "this is" drafts, so watch the 12+ word penalty.
 
 ## youtube:short (589 posts with a lift; baseline 991 views)
 
@@ -86,7 +86,7 @@ keep each to six words or fewer where you can, with one CAPS word and no digits.
 | --- | ---: | ---: | ---: |
 | short (≤6 words) | 67 | 0.94 | 48% |
 | medium (7–11) | 415 | 0.44 | 32% |
-| long (12+) | 107 | 0.14 | 8% |
+| long (12+) | 107 | 0.15 | 8% |
 
 **has_number**
 
@@ -255,7 +255,7 @@ keep each to six words or fewer where you can, with one CAPS word and no digits.
 
 | value | n | median lift | above baseline |
 | --- | ---: | ---: | ---: |
-| sadie recommends | 3 | 34.89 | 100% |
+| sadie recommends | 3 | 34.94 | 100% |
 | adhd | 5 | 2.77 | 80% |
 | troubled teen industry | 11 | 1.27 | 64% |
 | trauma | 17 | 1.12 | 53% |
@@ -280,20 +280,20 @@ keep each to six words or fewer where you can, with one CAPS word and no digits.
 | wed | 12 | 0.8 | 50% |
 | sat | 39 | 0.76 | 44% |
 | mon | 22 | 0.76 | 36% |
-| fri | 37 | 0.68 | 38% |
+| fri | 37 | 0.69 | 38% |
 | thu | 41 | 0.68 | 34% |
 | sun | 25 | 0.56 | 32% |
 | tue | 30 | 0.54 | 33% |
 
 **top posts**
 
-- 55.71× · 8914 views · ep 228 · 228. dr. angela duckworth on how to be gritty + set yourself up for SUCCESS!
-- 34.89× · 5583 views · ep 261 · 261. what if part of you doesn’t want to get better? (feat. dr. blaise aguirre)
-- 31× · 4960 views · ep 220 · 220. how to succeed as a psychology major (& what we wish we knew sooner)
-- 23.56× · 3769 views · ep 96 · 96. Eileen Kelly on DBT at McLean, Her Treatment Takeaways, + the Day-to-Day of Living in a Mental Hosptial
-- 22.93× · 3668 views · ep 198 · 198. Chrysalis School Montana: My Troubled Teen Industry Experience
-- 20.86× · 3338 views · ep 197 · 197. Life After The Program feat. Netflix Director & TTI Survivor Katherine Kubler
-- 19.65× · 3144 views · ep 254 · 254. how to help someone who doesn’t want help (without making it worse)
+- 55.84× · 8935 views · ep 228 · 228. dr. angela duckworth on how to be gritty + set yourself up for SUCCESS!
+- 34.94× · 5590 views · ep 261 · 261. what if part of you doesn’t want to get better? (feat. dr. blaise aguirre)
+- 31.23× · 4996 views · ep 220 · 220. how to succeed as a psychology major (& what we wish we knew sooner)
+- 23.55× · 3768 views · ep 96 · 96. Eileen Kelly on DBT at McLean, Her Treatment Takeaways, + the Day-to-Day of Living in a Mental Hosptial
+- 22.99× · 3679 views · ep 198 · 198. Chrysalis School Montana: My Troubled Teen Industry Experience
+- 20.96× · 3353 views · ep 197 · 197. Life After The Program feat. Netflix Director & TTI Survivor Katherine Kubler
+- 19.83× · 3173 views · ep 254 · 254. how to help someone who doesn’t want help (without making it worse)
 - 7.91× · 1266 views · ep 77 · 77. Dr. Kojo Sarfo on ADHD in Women: Presentations, Diagnosis, and Treatment
 - 7.73× · 1236 views · ep 211 · 211. grit (I took angela duckworth's class at upenn)
 - 6.98× · 1116 views · ep 86 · 86. The Teenage Girl's Guide to Increasing Confidence, Self-Esteem, and Self-Love feat. The Teen Life Coach, Sami Halvorsen
@@ -342,7 +342,7 @@ keep each to six words or fewer where you can, with one CAPS word and no digits.
 | --- | ---: | ---: | ---: |
 | 1 | 15 | 0.92 | 47% |
 | 2 | 8 | 1.27 | 75% |
-| 3 | 5 | 1.21 | 80% |
+| 3 | 5 | 1.24 | 80% |
 
 **length**
 
@@ -374,7 +374,7 @@ keep each to six words or fewer where you can, with one CAPS word and no digits.
 
 | value | n | median lift | above baseline |
 | --- | ---: | ---: | ---: |
-| guest | 20 | 1.17 | 60% |
+| guest | 20 | 1.19 | 60% |
 | solo | 8 | 1.07 | 63% |
 
 **topic**
@@ -384,7 +384,7 @@ keep each to six words or fewer where you can, with one CAPS word and no digits.
 | relationships | 5 | 4.45 | 80% |
 | dbt | 6 | 2.53 | 67% |
 | depression | 5 | 2.39 | 80% |
-| self-improvement | 4 | 1.74 | 100% |
+| self-improvement | 4 | 1.75 | 100% |
 | anxiety | 6 | 1.29 | 67% |
 | college | 3 | 0.92 | 33% |
 | social media | 3 | 0.82 | 33% |
@@ -395,7 +395,7 @@ keep each to six words or fewer where you can, with one CAPS word and no digits.
 | value | n | median lift | above baseline |
 | --- | ---: | ---: | ---: |
 | wed | 3 | 4.45 | 67% |
-| mon | 15 | 1.21 | 73% |
+| mon | 15 | 1.24 | 73% |
 | tue | 10 | 0.87 | 40% |
 
 **top posts**
