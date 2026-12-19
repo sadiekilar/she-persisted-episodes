@@ -1,9 +1,11 @@
 # she persisted — episode catalogue (brief)
 
-260 episodes, newest first: number. title | date | tags | guests | link, then a one-line summary. The full version with chapters and pull quotes is index/catalogue.md. Regenerated nightly.
+261 episodes, newest first: number. title | date | tags | guests | link, then a one-line summary. The full version with chapters and pull quotes is index/catalogue.md. Regenerated nightly.
 
-tags: self-improvement (76), depression (64), anxiety (63), relationships (58), parents (57), therapy & treatment (54), dbt (46), emotions (40), college (37), high school (36), trauma (22), social media (19), 20s (17), career (17), body image (17), troubled teen industry (15), adhd (7), therapy (1)
+tags: self-improvement (77), depression (65), anxiety (63), relationships (58), parents (57), therapy & treatment (54), dbt (47), emotions (40), college (37), high school (36), trauma (22), social media (19), 20s (18), career (17), body image (17), troubled teen industry (15), adhd (7), therapy (1)
 
+268. The early signs of depression NO ONE notices… | 2026-12-19 | dbt, depression, 20s, self-improvement | solo | https://shepersistedpodcast.com/episodes/268
+   sadie talks about the small, easy-to-explain-away changes that show up in her habits when her mental health starts to slip, like not refilling her pill organizer, leaving clean laundry in a pile, rewatching comfort…
 267. why you procrastinate (even when you really care) | 2026-11-21 | college, high school, 20s, therapy, emotions, career, adhd | dr. sarah olivo, dr. liz seidler | https://shepersistedpodcast.com/episodes/267
    sadie talks with dr. sarah olivo and dr. liz seidler, clinical psychologists and hosts of the college is fine, everything is fine podcast, about why we procrastinate even on things we care about. they frame…
 266. i thought college would make me happier (what i wish i knew) | 2026-11-07 | college, 20s, high school | solo | https://shepersistedpodcast.com/episodes/266

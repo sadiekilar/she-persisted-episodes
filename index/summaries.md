@@ -1,6 +1,20 @@
 # she persisted — episode summaries
 
-260 episodes, newest first. Full transcripts live in `episodes/ep-NNN.md`.
+261 episodes, newest first. Full transcripts live in `episodes/ep-NNN.md`.
+
+## 268. The early signs of depression NO ONE notices…
+
+- date: 2026-12-19
+- tags: dbt, depression, 20s, self-improvement
+- guests: none (solo)
+- url: https://shepersistedpodcast.com/episodes/268
+- transcript: episodes/ep-268.md (full)
+
+sadie talks about the small, easy-to-explain-away changes that show up in her habits when her mental health starts to slip, like not refilling her pill organizer, leaving clean laundry in a pile, rewatching comfort shows instead of trying anything new, skipping skincare steps, and feeling relieved when plans get canceled. she explains that the first things to go are often the same things that help us feel better, and that it's the pattern across multiple areas that matters, not any one habit. she covers the dbt skills building mastery and accumulating positives, plus behavioral activation and the withdrawal-and-less-joy cycle. for getting back on track she shares opposite action, doing the task on facetime with a friend, and keeping momentum by tackling chores right when she gets home. listeners are encouraged to name their own early warning signs, since awareness is the first step.
+
+> Maintaining your mental health isn't only about reducing negative emotions. It's also about increasing the positive ones in your life
+> you cannot change what you're not aware of. Awareness is always the first step when it comes to mental health
+> it feels really different when you're just maintaining your life versus engaging with it.
 
 ## 267. why you procrastinate (even when you really care)
 

@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-19T11:17:16.381Z",
+ "generatedAt": "2026-12-19T21:54:11.868Z",
  "snapshots": 44,
- "posts": 828,
- "with_stats": 828,
+ "posts": 829,
+ "with_stats": 829,
  "baselines": {
+  "youtube:episode": {
+   "median_views": 162.5,
+   "posts": 44
+  },
   "youtube:short": {
    "median_views": 991,
    "posts": 219
-  },
-  "youtube:episode": {
-   "median_views": 160,
-   "posts": 45
   },
   "youtube:mini": {
    "median_views": 38,
@@ -18,6 +18,49 @@
   }
  },
  "posts_list": [
+  {
+   "id": "yt:5dY9l8yZfAg",
+   "platform": "youtube",
+   "kind": "episode",
+   "episode": 268,
+   "duration_sec": 1507,
+   "published": "2026-12-19",
+   "title": "268. The early signs of depression NO ONE notices…",
+   "hook": "268. The early signs of depression NO ONE notices…",
+   "hashtags": [],
+   "url": "https://www.youtube.com/watch?v=5dY9l8yZfAg",
+   "source": "youtube-api",
+   "first_seen": "2026-12-19",
+   "stats": {
+    "as_of": "2026-12-19",
+    "views": 7,
+    "likes": 1,
+    "comments": 0,
+    "views_7d": null,
+    "views_30d": null
+   },
+   "features": {
+    "hook_type": "statement",
+    "is_question": false,
+    "addresses_you": false,
+    "caps_words": "1",
+    "length": "medium (7–11)",
+    "has_number": "yes",
+    "hashtags": "0",
+    "duration": ">60s",
+    "format": "solo",
+    "topics": [
+     "dbt",
+     "depression",
+     "20s",
+     "self-improvement"
+    ],
+    "weekday": "sat"
+   },
+   "age_days": 1,
+   "views_per_day": 7,
+   "lift": null
+  },
   {
    "id": "yt:N_xZHXTQ1X8",
    "platform": "youtube",
@@ -63,8 +106,8 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 4,
-   "views_per_day": 270.8,
+   "age_days": 5,
+   "views_per_day": 216.6,
    "lift": null
   },
   {
@@ -112,8 +155,8 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 5,
-   "views_per_day": 249.8,
+   "age_days": 6,
+   "views_per_day": 208.2,
    "lift": null
   },
   {
@@ -161,8 +204,8 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 17,
-   "views_per_day": 77.9,
+   "age_days": 18,
+   "views_per_day": 73.6,
    "lift": 1.34
   },
   {
@@ -210,8 +253,8 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 18,
-   "views_per_day": 39.2,
+   "age_days": 19,
+   "views_per_day": 37.2,
    "lift": 0.71
   },
   {
@@ -259,8 +302,8 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 19,
-   "views_per_day": 16.1,
+   "age_days": 20,
+   "views_per_day": 15.3,
    "lift": 0.31
   },
   {
@@ -308,8 +351,8 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 20,
-   "views_per_day": 67.9,
+   "age_days": 21,
+   "views_per_day": 64.6,
    "lift": 1.37
   },
   {
@@ -357,8 +400,8 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 21,
-   "views_per_day": 30.8,
+   "age_days": 22,
+   "views_per_day": 29.4,
    "lift": 0.65
   },
   {
@@ -406,8 +449,8 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 22,
-   "views_per_day": 4.1,
+   "age_days": 23,
+   "views_per_day": 4,
    "lift": 0.09
   },
   {
@@ -455,8 +498,8 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 23,
-   "views_per_day": 21.1,
+   "age_days": 24,
+   "views_per_day": 20.3,
    "lift": 0.49
   },
   {
@@ -504,8 +547,8 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 24,
-   "views_per_day": 7.6,
+   "age_days": 25,
+   "views_per_day": 7.3,
    "lift": 0.18
   },
   {
@@ -553,8 +596,8 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 25,
-   "views_per_day": 5,
+   "age_days": 26,
+   "views_per_day": 4.8,
    "lift": 0.13
   },
   {
@@ -572,10 +615,10 @@
    "first_seen": "2026-11-21",
    "stats": {
     "as_of": "2026-12-19",
-    "views": 551,
+    "views": 552,
     "likes": 10,
     "comments": 0,
-    "views_7d": 126,
+    "views_7d": 127,
     "views_30d": null
    },
    "features": {
@@ -599,9 +642,9 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 28,
-   "views_per_day": 19.7,
-   "lift": 3.44
+   "age_days": 29,
+   "views_per_day": 19,
+   "lift": 3.4
   },
   {
    "id": "yt:YkRgBy_GL5Y",
@@ -643,8 +686,8 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 26,
-   "views_per_day": 1.8,
+   "age_days": 27,
+   "views_per_day": 1.7,
    "lift": 0.05
   },
   {
@@ -687,8 +730,8 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 27,
-   "views_per_day": 4.5,
+   "age_days": 28,
+   "views_per_day": 4.4,
    "lift": 0.12
   },
   {
@@ -731,8 +774,8 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 28,
-   "views_per_day": 6.9,
+   "age_days": 29,
+   "views_per_day": 6.6,
    "lift": 0.19
   },
   {
@@ -775,8 +818,8 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 29,
-   "views_per_day": 2.6,
+   "age_days": 30,
+   "views_per_day": 2.5,
    "lift": 0.07
   },
   {
@@ -819,8 +862,8 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 30,
-   "views_per_day": 3.9,
+   "age_days": 31,
+   "views_per_day": 3.7,
    "lift": 0.12
   },
   {
@@ -863,8 +906,8 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 31,
-   "views_per_day": 2,
+   "age_days": 32,
+   "views_per_day": 1.9,
    "lift": 0.06
   },
   {
@@ -907,8 +950,8 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 32,
-   "views_per_day": 8.6,
+   "age_days": 33,
+   "views_per_day": 8.3,
    "lift": 0.28
   },
   {
@@ -951,8 +994,8 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 33,
-   "views_per_day": 7.2,
+   "age_days": 34,
+   "views_per_day": 7,
    "lift": 0.24
   },
   {
@@ -995,8 +1038,8 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 34,
-   "views_per_day": 1.8,
+   "age_days": 35,
+   "views_per_day": 1.7,
    "lift": 0.06
   },
   {
@@ -1036,9 +1079,9 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 42,
-   "views_per_day": 7.2,
-   "lift": 1.9
+   "age_days": 43,
+   "views_per_day": 7.1,
+   "lift": 1.87
   },
   {
    "id": "yt:QLAh5UmDN6Y",
@@ -1081,8 +1124,8 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 46,
-   "views_per_day": 6.4,
+   "age_days": 47,
+   "views_per_day": 6.3,
    "lift": 0.3
   },
   {
@@ -1126,8 +1169,8 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 47,
-   "views_per_day": 27.4,
+   "age_days": 48,
+   "views_per_day": 26.9,
    "lift": 1.3
   },
   {
@@ -1171,8 +1214,8 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 49,
-   "views_per_day": 6.4,
+   "age_days": 50,
+   "views_per_day": 6.3,
    "lift": 0.32
   },
   {
@@ -1216,8 +1259,8 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 50,
-   "views_per_day": 37,
+   "age_days": 51,
+   "views_per_day": 36.3,
    "lift": 1.87
   },
   {
@@ -1261,8 +1304,8 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 51,
-   "views_per_day": 24.5,
+   "age_days": 52,
+   "views_per_day": 24.1,
    "lift": 1.26
   },
   {
@@ -1306,8 +1349,8 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 52,
-   "views_per_day": 22.2,
+   "age_days": 53,
+   "views_per_day": 21.7,
    "lift": 1.16
   },
   {
@@ -1351,8 +1394,8 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 53,
-   "views_per_day": 27.3,
+   "age_days": 54,
+   "views_per_day": 26.8,
    "lift": 1.46
   },
   {
@@ -1396,8 +1439,8 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 54,
-   "views_per_day": 12.7,
+   "age_days": 55,
+   "views_per_day": 12.5,
    "lift": 0.69
   },
   {
@@ -1415,11 +1458,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-19",
-    "views": 164,
+    "views": 165,
     "likes": 5,
     "comments": 1,
-    "views_7d": 13,
-    "views_30d": 29
+    "views_7d": 14,
+    "views_30d": 30
    },
    "features": {
     "hook_type": "question",
@@ -1438,7 +1481,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 56,
+   "age_days": 57,
    "views_per_day": 2.9,
    "lift": 1.02
   },
@@ -1482,8 +1525,8 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 55,
-   "views_per_day": 22.1,
+   "age_days": 56,
+   "views_per_day": 21.8,
    "lift": 1.23
   },
   {
@@ -1526,8 +1569,8 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 56,
-   "views_per_day": 15.3,
+   "age_days": 57,
+   "views_per_day": 15,
    "lift": 0.86
   },
   {
@@ -1570,8 +1613,8 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 57,
-   "views_per_day": 20.4,
+   "age_days": 58,
+   "views_per_day": 20.1,
    "lift": 1.17
   },
   {
@@ -1614,8 +1657,8 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 58,
-   "views_per_day": 18,
+   "age_days": 59,
+   "views_per_day": 17.7,
    "lift": 1.05
   },
   {
@@ -1658,8 +1701,8 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 59,
-   "views_per_day": 28.5,
+   "age_days": 60,
+   "views_per_day": 28,
    "lift": 1.69
   },
   {
@@ -1702,8 +1745,8 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 60,
-   "views_per_day": 25.3,
+   "age_days": 61,
+   "views_per_day": 24.8,
    "lift": 1.53
   },
   {
@@ -1746,8 +1789,8 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 61,
-   "views_per_day": 21.1,
+   "age_days": 62,
+   "views_per_day": 20.7,
    "lift": 1.3
   },
   {
@@ -1790,8 +1833,8 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 62,
-   "views_per_day": 20.3,
+   "age_days": 63,
+   "views_per_day": 20,
    "lift": 1.27
   },
   {
@@ -1834,8 +1877,8 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 63,
-   "views_per_day": 6.9,
+   "age_days": 64,
+   "views_per_day": 6.8,
    "lift": 0.44
   },
   {
@@ -1878,7 +1921,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 64,
+   "age_days": 65,
    "views_per_day": 4.9,
    "lift": 0.32
   },
@@ -1897,11 +1940,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-19",
-    "views": 361,
+    "views": 362,
     "likes": 11,
     "comments": 1,
-    "views_7d": 27,
-    "views_30d": 42
+    "views_7d": 28,
+    "views_30d": 43
    },
    "features": {
     "hook_type": "you / your",
@@ -1919,9 +1962,9 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 69,
+   "age_days": 70,
    "views_per_day": 5.2,
-   "lift": 2.26
+   "lift": 2.23
   },
   {
    "id": "yt:6NvaMn7VdJI",
@@ -1963,8 +2006,8 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 73,
-   "views_per_day": 4.2,
+   "age_days": 74,
+   "views_per_day": 4.1,
    "lift": 0.31
   },
   {
@@ -2007,8 +2050,8 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 74,
-   "views_per_day": 5.3,
+   "age_days": 75,
+   "views_per_day": 5.2,
    "lift": 0.4
   },
   {
@@ -2051,8 +2094,8 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 75,
-   "views_per_day": 5,
+   "age_days": 76,
+   "views_per_day": 4.9,
    "lift": 0.38
   },
   {
@@ -2095,7 +2138,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 76,
+   "age_days": 77,
    "views_per_day": 4.9,
    "lift": 0.38
   },
@@ -2139,8 +2182,8 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 77,
-   "views_per_day": 13.7,
+   "age_days": 78,
+   "views_per_day": 13.5,
    "lift": 1.06
   },
   {
@@ -2183,8 +2226,8 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 78,
-   "views_per_day": 19.8,
+   "age_days": 79,
+   "views_per_day": 19.6,
    "lift": 1.56
   },
   {
@@ -2227,7 +2270,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 80,
+   "age_days": 81,
    "views_per_day": 3.9,
    "lift": 0.32
   },
@@ -2246,11 +2289,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-19",
-    "views": 491,
+    "views": 492,
     "likes": 12,
     "comments": 2,
-    "views_7d": 90,
-    "views_30d": 149
+    "views_7d": 91,
+    "views_30d": 150
    },
    "features": {
     "hook_type": "i wish i knew",
@@ -2268,9 +2311,9 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 84,
+   "age_days": 85,
    "views_per_day": 5.8,
-   "lift": 3.07
+   "lift": 3.03
   },
   {
    "id": "yt:BGv-le-iv7k",
@@ -2312,8 +2355,8 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 90,
-   "views_per_day": 8.2,
+   "age_days": 91,
+   "views_per_day": 8.1,
    "lift": 0.74
   },
   {
@@ -2356,8 +2399,8 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 91,
-   "views_per_day": 14.3,
+   "age_days": 92,
+   "views_per_day": 14.2,
    "lift": 1.32
   },
   {
@@ -2400,8 +2443,8 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 92,
-   "views_per_day": 10.9,
+   "age_days": 93,
+   "views_per_day": 10.8,
    "lift": 1.02
   },
   {
@@ -2444,8 +2487,8 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 93,
-   "views_per_day": 7.2,
+   "age_days": 94,
+   "views_per_day": 7.1,
    "lift": 0.67
   },
   {
@@ -2488,8 +2531,8 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 94,
-   "views_per_day": 10.1,
+   "age_days": 95,
+   "views_per_day": 10,
    "lift": 0.96
   },
   {
@@ -2532,8 +2575,8 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 95,
-   "views_per_day": 11.2,
+   "age_days": 96,
+   "views_per_day": 11.1,
    "lift": 1.07
   },
   {
@@ -2576,8 +2619,8 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 96,
-   "views_per_day": 11.6,
+   "age_days": 97,
+   "views_per_day": 11.5,
    "lift": 1.12
   },
   {
@@ -2620,7 +2663,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 97,
+   "age_days": 98,
    "views_per_day": 6.9,
    "lift": 0.68
   },
@@ -2639,11 +2682,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-19",
-    "views": 484,
+    "views": 485,
     "likes": 7,
     "comments": 0,
-    "views_7d": 14,
-    "views_30d": 23
+    "views_7d": 15,
+    "views_30d": 24
    },
    "features": {
     "hook_type": "you / your",
@@ -2661,9 +2704,9 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 103,
+   "age_days": 104,
    "views_per_day": 4.7,
-   "lift": 3.03
+   "lift": 2.98
   },
   {
    "id": "yt:3OJ4sSzWIq8",
@@ -2706,8 +2749,8 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 101,
-   "views_per_day": 13.8,
+   "age_days": 102,
+   "views_per_day": 13.7,
    "lift": 1.41
   },
   {
@@ -2751,8 +2794,8 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 102,
-   "views_per_day": 9.7,
+   "age_days": 103,
+   "views_per_day": 9.6,
    "lift": 1
   },
   {
@@ -2796,8 +2839,8 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 103,
-   "views_per_day": 11.7,
+   "age_days": 104,
+   "views_per_day": 11.5,
    "lift": 1.21
   },
   {
@@ -2841,8 +2884,8 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 104,
-   "views_per_day": 9,
+   "age_days": 105,
+   "views_per_day": 8.9,
    "lift": 0.94
   },
   {
@@ -2886,8 +2929,8 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 105,
-   "views_per_day": 8.6,
+   "age_days": 106,
+   "views_per_day": 8.5,
    "lift": 0.91
   },
   {
@@ -2931,8 +2974,8 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 106,
-   "views_per_day": 9.7,
+   "age_days": 107,
+   "views_per_day": 9.6,
    "lift": 1.04
   },
   {
@@ -2976,7 +3019,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 107,
+   "age_days": 108,
    "views_per_day": 7,
    "lift": 0.76
   },
@@ -3021,8 +3064,8 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 108,
-   "views_per_day": 11.3,
+   "age_days": 109,
+   "views_per_day": 11.2,
    "lift": 1.23
   },
   {
@@ -3040,11 +3083,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-19",
-    "views": 5590,
+    "views": 5591,
     "likes": 27,
     "comments": 3,
-    "views_7d": 49,
-    "views_30d": 88
+    "views_7d": 50,
+    "views_30d": 89
    },
    "features": {
     "hook_type": "question",
@@ -3063,9 +3106,9 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 119,
-   "views_per_day": 47,
-   "lift": 34.94
+   "age_days": 120,
+   "views_per_day": 46.6,
+   "lift": 34.41
   },
   {
    "id": "yt:C7iPUV5kCtE",
@@ -3106,7 +3149,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 115,
+   "age_days": 116,
    "views_per_day": 0.7,
    "lift": 0.08
   },
@@ -3149,8 +3192,8 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 116,
-   "views_per_day": 11.6,
+   "age_days": 117,
+   "views_per_day": 11.5,
    "lift": 1.35
   },
   {
@@ -3192,8 +3235,8 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 117,
-   "views_per_day": 4,
+   "age_days": 118,
+   "views_per_day": 3.9,
    "lift": 0.47
   },
   {
@@ -3235,8 +3278,8 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 118,
-   "views_per_day": 10.7,
+   "age_days": 119,
+   "views_per_day": 10.6,
    "lift": 1.28
   },
   {
@@ -3278,8 +3321,8 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 119,
-   "views_per_day": 10.3,
+   "age_days": 120,
+   "views_per_day": 10.2,
    "lift": 1.23
   },
   {
@@ -3318,9 +3361,9 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 134,
+   "age_days": 135,
    "views_per_day": 1.1,
-   "lift": 0.89
+   "lift": 0.87
   },
   {
    "id": "yt:6cY8z9f1fPQ",
@@ -3362,7 +3405,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 121,
+   "age_days": 122,
    "views_per_day": 3,
    "lift": 0.37
   },
@@ -3406,8 +3449,8 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 127,
-   "views_per_day": 0.7,
+   "age_days": 128,
+   "views_per_day": 0.6,
    "lift": 0.08
   },
   {
@@ -3450,8 +3493,8 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 128,
-   "views_per_day": 11.5,
+   "age_days": 129,
+   "views_per_day": 11.4,
    "lift": 1.49
   },
   {
@@ -3494,8 +3537,8 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 129,
-   "views_per_day": 13.7,
+   "age_days": 130,
+   "views_per_day": 13.6,
    "lift": 1.78
   },
   {
@@ -3538,8 +3581,8 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 130,
-   "views_per_day": 2.7,
+   "age_days": 131,
+   "views_per_day": 2.6,
    "lift": 0.35
   },
   {
@@ -3582,7 +3625,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 131,
+   "age_days": 132,
    "views_per_day": 10.9,
    "lift": 1.45
   },
@@ -3623,9 +3666,9 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 149,
+   "age_days": 150,
    "views_per_day": 0.7,
-   "lift": 0.68
+   "lift": 0.67
   },
   {
    "id": "yt:iOAEGh8dFgI",
@@ -3667,8 +3710,8 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 120,
-   "views_per_day": 9.2,
+   "age_days": 121,
+   "views_per_day": 9.1,
    "lift": 1.11
   },
   {
@@ -3711,8 +3754,8 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 132,
-   "views_per_day": 19.6,
+   "age_days": 133,
+   "views_per_day": 19.5,
    "lift": 2.62
   },
   {
@@ -3730,11 +3773,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-19",
-    "views": 188,
+    "views": 189,
     "likes": 2,
     "comments": 0,
-    "views_7d": 9,
-    "views_30d": 21
+    "views_7d": 10,
+    "views_30d": 22
    },
    "features": {
     "hook_type": "you / your",
@@ -3752,9 +3795,9 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 156,
+   "age_days": 157,
    "views_per_day": 1.2,
-   "lift": 1.18
+   "lift": 1.16
   },
   {
    "id": "yt:FhAGiEmRaWw",
@@ -3796,7 +3839,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 156,
+   "age_days": 157,
    "views_per_day": 5.2,
    "lift": 0.82
   },
@@ -3840,7 +3883,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 159,
+   "age_days": 160,
    "views_per_day": 7.1,
    "lift": 1.14
   },
@@ -3884,8 +3927,8 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 160,
-   "views_per_day": 8,
+   "age_days": 161,
+   "views_per_day": 7.9,
    "lift": 1.29
   },
   {
@@ -3928,8 +3971,8 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 161,
-   "views_per_day": 9.5,
+   "age_days": 162,
+   "views_per_day": 9.4,
    "lift": 1.54
   },
   {
@@ -3972,7 +4015,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 162,
+   "age_days": 163,
    "views_per_day": 7.9,
    "lift": 1.29
   },
@@ -4013,8 +4056,8 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 163,
-   "views_per_day": 7.8,
+   "age_days": 164,
+   "views_per_day": 7.7,
    "lift": 1.28
   },
   {
@@ -4032,11 +4075,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-19",
-    "views": 260,
+    "views": 261,
     "likes": 5,
     "comments": 2,
-    "views_7d": 6,
-    "views_30d": 11
+    "views_7d": 7,
+    "views_30d": 12
    },
    "features": {
     "hook_type": "you / your",
@@ -4054,9 +4097,9 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 168,
+   "age_days": 169,
    "views_per_day": 1.5,
-   "lift": 1.63
+   "lift": 1.61
   },
   {
    "id": "yt:BGVK6CVf6_8",
@@ -4099,8 +4142,8 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 179,
-   "views_per_day": 7.2,
+   "age_days": 180,
+   "views_per_day": 7.1,
    "lift": 1.29
   },
   {
@@ -4144,7 +4187,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 202,
+   "age_days": 203,
    "views_per_day": 8.2,
    "lift": 1.67
   },
@@ -4189,7 +4232,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 205,
+   "age_days": 206,
    "views_per_day": 4.9,
    "lift": 1.01
   },
@@ -4234,7 +4277,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 206,
+   "age_days": 207,
    "views_per_day": 3.9,
    "lift": 0.82
   },
@@ -4279,7 +4322,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 214,
+   "age_days": 215,
    "views_per_day": 4.6,
    "lift": 0.99
   },
@@ -4324,7 +4367,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 221,
+   "age_days": 222,
    "views_per_day": 2.6,
    "lift": 0.59
   },
@@ -4366,9 +4409,9 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 229,
+   "age_days": 230,
    "views_per_day": 1.3,
-   "lift": 1.84
+   "lift": 1.82
   },
   {
    "id": "yt:I9ZD4lGHPuc",
@@ -4409,7 +4452,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 220,
+   "age_days": 221,
    "views_per_day": 3.4,
    "lift": 0.76
   },
@@ -4452,8 +4495,8 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 232,
-   "views_per_day": 5.4,
+   "age_days": 233,
+   "views_per_day": 5.3,
    "lift": 1.26
   },
   {
@@ -4495,7 +4538,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 234,
+   "age_days": 235,
    "views_per_day": 5.7,
    "lift": 1.35
   },
@@ -4538,7 +4581,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 238,
+   "age_days": 239,
    "views_per_day": 5.5,
    "lift": 1.33
   },
@@ -4578,9 +4621,9 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 246,
+   "age_days": 247,
    "views_per_day": 0.9,
-   "lift": 1.43
+   "lift": 1.4
   },
   {
    "id": "yt:PM0FTtPJc8o",
@@ -4622,8 +4665,8 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 245,
-   "views_per_day": 7.1,
+   "age_days": 246,
+   "views_per_day": 7,
    "lift": 1.75
   },
   {
@@ -4666,7 +4709,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 247,
+   "age_days": 248,
    "views_per_day": 6.6,
    "lift": 1.65
   },
@@ -4710,8 +4753,8 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 249,
-   "views_per_day": 6.4,
+   "age_days": 250,
+   "views_per_day": 6.3,
    "lift": 1.6
   },
   {
@@ -4754,7 +4797,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 251,
+   "age_days": 252,
    "views_per_day": 5.8,
    "lift": 1.48
   },
@@ -4773,11 +4816,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-19",
-    "views": 3173,
+    "views": 3189,
     "likes": 96,
     "comments": 7,
-    "views_7d": 862,
-    "views_30d": 1431
+    "views_7d": 878,
+    "views_30d": 1447
    },
    "features": {
     "hook_type": "statement",
@@ -4795,9 +4838,9 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 259,
+   "age_days": 260,
    "views_per_day": 12.3,
-   "lift": 19.83
+   "lift": 19.62
   },
   {
    "id": "yt:8cyDR3t5vDg",
@@ -4840,7 +4883,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 245,
+   "age_days": 246,
    "views_per_day": 5.6,
    "lift": 1.39
   },
@@ -4885,7 +4928,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 259,
+   "age_days": 260,
    "views_per_day": 2.8,
    "lift": 0.73
   },
@@ -4930,7 +4973,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 266,
+   "age_days": 267,
    "views_per_day": 4.6,
    "lift": 1.23
   },
@@ -4975,7 +5018,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 266,
+   "age_days": 267,
    "views_per_day": 4.5,
    "lift": 1.22
   },
@@ -5020,7 +5063,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 267,
+   "age_days": 268,
    "views_per_day": 7,
    "lift": 1.88
   },
@@ -5062,9 +5105,9 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 275,
+   "age_days": 276,
    "views_per_day": 0.6,
-   "lift": 1
+   "lift": 0.98
   },
   {
    "id": "yt:Mx-24TFRUe0",
@@ -5108,7 +5151,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 273,
+   "age_days": 274,
    "views_per_day": 1.2,
    "lift": 0.32
   },
@@ -5154,7 +5197,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 274,
+   "age_days": 275,
    "views_per_day": 1.5,
    "lift": 0.42
   },
@@ -5200,7 +5243,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 275,
+   "age_days": 276,
    "views_per_day": 0.3,
    "lift": 0.07
   },
@@ -5246,8 +5289,8 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 276,
-   "views_per_day": 0.7,
+   "age_days": 277,
+   "views_per_day": 0.6,
    "lift": 0.18
   },
   {
@@ -5289,9 +5332,9 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 292,
+   "age_days": 293,
    "views_per_day": 0.4,
-   "lift": 0.74
+   "lift": 0.73
   },
   {
    "id": "yt:6dWA0h1u3Q4",
@@ -5332,8 +5375,8 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 246,
-   "views_per_day": 3.7,
+   "age_days": 247,
+   "views_per_day": 3.6,
    "lift": 0.91
   },
   {
@@ -5375,7 +5418,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 290,
+   "age_days": 291,
    "views_per_day": 2.5,
    "lift": 0.73
   },
@@ -5418,7 +5461,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 291,
+   "age_days": 292,
    "views_per_day": 2.9,
    "lift": 0.86
   },
@@ -5461,7 +5504,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 292,
+   "age_days": 293,
    "views_per_day": 2.2,
    "lift": 0.66
   },
@@ -5480,11 +5523,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-19",
-    "views": 195,
+    "views": 196,
     "likes": 7,
     "comments": 0,
-    "views_7d": 28,
-    "views_30d": 34
+    "views_7d": 29,
+    "views_30d": 35
    },
    "features": {
     "hook_type": "statement",
@@ -5501,9 +5544,9 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 297,
+   "age_days": 298,
    "views_per_day": 0.7,
-   "lift": 1.22
+   "lift": 1.21
   },
   {
    "id": "yt:TlMAEuSTfgQ",
@@ -5546,7 +5589,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 285,
+   "age_days": 286,
    "views_per_day": 0.8,
    "lift": 0.24
   },
@@ -5591,7 +5634,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 286,
+   "age_days": 287,
    "views_per_day": 1.2,
    "lift": 0.36
   },
@@ -5636,7 +5679,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 287,
+   "age_days": 288,
    "views_per_day": 1.3,
    "lift": 0.36
   },
@@ -5681,7 +5724,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 288,
+   "age_days": 289,
    "views_per_day": 0.8,
    "lift": 0.23
   },
@@ -5726,7 +5769,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 289,
+   "age_days": 290,
    "views_per_day": 0.6,
    "lift": 0.17
   },
@@ -5768,9 +5811,9 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 306,
+   "age_days": 307,
    "views_per_day": 0.5,
-   "lift": 1.04
+   "lift": 1.02
   },
   {
    "id": "yt:iFnzmcRkBKU",
@@ -5812,7 +5855,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 298,
+   "age_days": 299,
    "views_per_day": 1.4,
    "lift": 0.41
   },
@@ -5856,7 +5899,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 300,
+   "age_days": 301,
    "views_per_day": 3,
    "lift": 0.9
   },
@@ -5900,7 +5943,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 301,
+   "age_days": 302,
    "views_per_day": 1.2,
    "lift": 0.35
   },
@@ -5944,7 +5987,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 301,
+   "age_days": 302,
    "views_per_day": 2.1,
    "lift": 0.63
   },
@@ -5985,9 +6028,9 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 311,
+   "age_days": 312,
    "views_per_day": 0.3,
-   "lift": 0.59
+   "lift": 0.58
   },
   {
    "id": "yt:n1824_TNGqs",
@@ -6028,7 +6071,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 299,
+   "age_days": 300,
    "views_per_day": 2.8,
    "lift": 0.85
   },
@@ -6071,7 +6114,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 300,
+   "age_days": 301,
    "views_per_day": 1.7,
    "lift": 0.51
   },
@@ -6114,7 +6157,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 303,
+   "age_days": 304,
    "views_per_day": 0.3,
    "lift": 0.1
   },
@@ -6157,7 +6200,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 303,
+   "age_days": 304,
    "views_per_day": 0.6,
    "lift": 0.17
   },
@@ -6200,7 +6243,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 304,
+   "age_days": 305,
    "views_per_day": 2.6,
    "lift": 0.8
   },
@@ -6240,9 +6283,9 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 319,
+   "age_days": 320,
    "views_per_day": 0.2,
-   "lift": 0.33
+   "lift": 0.32
   },
   {
    "id": "yt:gBP2hb3sF6Q",
@@ -6284,7 +6327,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 180,
+   "age_days": 181,
    "views_per_day": 6.2,
    "lift": 1.13
   },
@@ -6328,7 +6371,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 182,
+   "age_days": 183,
    "views_per_day": 10.7,
    "lift": 1.97
   },
@@ -6372,7 +6415,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 183,
+   "age_days": 184,
    "views_per_day": 5.9,
    "lift": 1.09
   },
@@ -6416,7 +6459,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 317,
+   "age_days": 318,
    "views_per_day": 0.1,
    "lift": 0.02
   },
@@ -6460,7 +6503,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 318,
+   "age_days": 319,
    "views_per_day": 2.6,
    "lift": 0.83
   },
@@ -6504,7 +6547,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 319,
+   "age_days": 320,
    "views_per_day": 0.4,
    "lift": 0.12
   },
@@ -6548,7 +6591,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 320,
+   "age_days": 321,
    "views_per_day": 2.6,
    "lift": 0.83
   },
@@ -6589,9 +6632,9 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 333,
+   "age_days": 334,
    "views_per_day": 0.5,
-   "lift": 1.06
+   "lift": 1.05
   },
   {
    "id": "yt:8fkQCTh7Oxc",
@@ -6634,7 +6677,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 321,
+   "age_days": 322,
    "views_per_day": 2.9,
    "lift": 0.95
   },
@@ -6679,7 +6722,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 322,
+   "age_days": 323,
    "views_per_day": 1.8,
    "lift": 0.58
   },
@@ -6724,7 +6767,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 337,
+   "age_days": 338,
    "views_per_day": 2.3,
    "lift": 0.78
   },
@@ -6766,9 +6809,9 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 338,
+   "age_days": 339,
    "views_per_day": 0.7,
-   "lift": 1.39
+   "lift": 1.37
   },
   {
    "id": "yt:-TlZZBJEl9Y",
@@ -6810,7 +6853,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 236,
+   "age_days": 237,
    "views_per_day": 1.1,
    "lift": 0.26
   },
@@ -6854,7 +6897,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 248,
+   "age_days": 249,
    "views_per_day": 1.4,
    "lift": 0.35
   },
@@ -6898,8 +6941,8 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 260,
-   "views_per_day": 4.1,
+   "age_days": 261,
+   "views_per_day": 4,
    "lift": 1.07
   },
   {
@@ -6942,7 +6985,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 262,
+   "age_days": 263,
    "views_per_day": 2.8,
    "lift": 0.73
   },
@@ -6986,7 +7029,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 335,
+   "age_days": 336,
    "views_per_day": 1.8,
    "lift": 0.59
   },
@@ -7030,7 +7073,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 336,
+   "age_days": 337,
    "views_per_day": 1.2,
    "lift": 0.42
   },
@@ -7071,9 +7114,9 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 345,
+   "age_days": 346,
    "views_per_day": 0.2,
-   "lift": 0.42
+   "lift": 0.41
   },
   {
    "id": "yt:OTKCnBtumdI",
@@ -7117,7 +7160,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 323,
+   "age_days": 324,
    "views_per_day": 1.7,
    "lift": 0.54
   },
@@ -7163,7 +7206,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 336,
+   "age_days": 337,
    "views_per_day": 3.1,
    "lift": 1.06
   },
@@ -7206,9 +7249,9 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 347,
+   "age_days": 348,
    "views_per_day": 0.1,
-   "lift": 0.28
+   "lift": 0.27
   },
   {
    "id": "yt:WqWzm5dtZfA",
@@ -7251,7 +7294,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 239,
+   "age_days": 240,
    "views_per_day": 5.9,
    "lift": 1.42
   },
@@ -7296,7 +7339,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 344,
+   "age_days": 345,
    "views_per_day": 2,
    "lift": 0.71
   },
@@ -7341,7 +7384,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 346,
+   "age_days": 347,
    "views_per_day": 4.3,
    "lift": 1.5
   },
@@ -7386,7 +7429,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 348,
+   "age_days": 349,
    "views_per_day": 3.5,
    "lift": 1.24
   },
@@ -7428,9 +7471,9 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 363,
+   "age_days": 364,
    "views_per_day": 0.3,
-   "lift": 0.63
+   "lift": 0.62
   },
   {
    "id": "yt:Pcfp4hwYVTk",
@@ -7475,8 +7518,8 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 6,
-   "views_per_day": 239.2,
+   "age_days": 7,
+   "views_per_day": 205,
    "lift": null
   },
   {
@@ -7522,8 +7565,8 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 7,
-   "views_per_day": 177.6,
+   "age_days": 8,
+   "views_per_day": 155.4,
    "lift": null
   },
   {
@@ -7569,8 +7612,8 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 8,
-   "views_per_day": 300.9,
+   "age_days": 9,
+   "views_per_day": 267.4,
    "lift": null
   },
   {
@@ -7616,8 +7659,8 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 133,
-   "views_per_day": 8.8,
+   "age_days": 134,
+   "views_per_day": 8.7,
    "lift": 1.18
   },
   {
@@ -7663,8 +7706,8 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 134,
-   "views_per_day": 7.4,
+   "age_days": 135,
+   "views_per_day": 7.3,
    "lift": 1
   },
   {
@@ -7710,8 +7753,8 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 135,
-   "views_per_day": 7.9,
+   "age_days": 136,
+   "views_per_day": 7.8,
    "lift": 1.07
   },
   {
@@ -7757,7 +7800,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 136,
+   "age_days": 137,
    "views_per_day": 7.2,
    "lift": 0.99
   },
@@ -7804,7 +7847,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 164,
+   "age_days": 165,
    "views_per_day": 7.6,
    "lift": 1.26
   },
@@ -7851,7 +7894,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 277,
+   "age_days": 278,
    "views_per_day": 2.8,
    "lift": 0.79
   },
@@ -7898,7 +7941,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 278,
+   "age_days": 279,
    "views_per_day": 1.6,
    "lift": 0.45
   },
@@ -7945,7 +7988,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 279,
+   "age_days": 280,
    "views_per_day": 2.4,
    "lift": 0.66
   },
@@ -7992,7 +8035,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 280,
+   "age_days": 281,
    "views_per_day": 4.1,
    "lift": 1.17
   },
@@ -8039,7 +8082,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 281,
+   "age_days": 282,
    "views_per_day": 4.7,
    "lift": 1.33
   },
@@ -8086,7 +8129,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 345,
+   "age_days": 346,
    "views_per_day": 3.1,
    "lift": 1.09
   },
@@ -8133,8 +8176,8 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 347,
-   "views_per_day": 3.1,
+   "age_days": 348,
+   "views_per_day": 3,
    "lift": 1.07
   },
   {
@@ -8180,7 +8223,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 347,
+   "age_days": 348,
    "views_per_day": 3,
    "lift": 1.05
   },
@@ -8227,7 +8270,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 348,
+   "age_days": 349,
    "views_per_day": 2.8,
    "lift": 1
   },
@@ -8274,7 +8317,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 349,
+   "age_days": 350,
    "views_per_day": 3.5,
    "lift": 1.22
   },
@@ -8321,7 +8364,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 350,
+   "age_days": 351,
    "views_per_day": 3.2,
    "lift": 1.12
   },
@@ -8365,9 +8408,9 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 372,
+   "age_days": 373,
    "views_per_day": 0.5,
-   "lift": 1.27
+   "lift": 1.25
   },
   {
    "id": "yt:z5iFWOaEyUg",
@@ -8409,7 +8452,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 185,
+   "age_days": 186,
    "views_per_day": 5.9,
    "lift": 1.11
   },
@@ -8453,7 +8496,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 204,
+   "age_days": 205,
    "views_per_day": 6.4,
    "lift": 1.32
   },
@@ -8497,7 +8540,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 207,
+   "age_days": 208,
    "views_per_day": 2.1,
    "lift": 0.44
   },
@@ -8541,8 +8584,8 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 211,
-   "views_per_day": 6.2,
+   "age_days": 212,
+   "views_per_day": 6.1,
    "lift": 1.31
   },
   {
@@ -8585,7 +8628,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 215,
+   "age_days": 216,
    "views_per_day": 5.6,
    "lift": 1.22
   },
@@ -8629,7 +8672,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 216,
+   "age_days": 217,
    "views_per_day": 5.2,
    "lift": 1.14
   },
@@ -8673,7 +8716,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 217,
+   "age_days": 218,
    "views_per_day": 6.4,
    "lift": 1.4
   },
@@ -8717,7 +8760,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 219,
+   "age_days": 220,
    "views_per_day": 2.3,
    "lift": 0.52
   },
@@ -8761,7 +8804,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 346,
+   "age_days": 347,
    "views_per_day": 3.5,
    "lift": 1.24
   },
@@ -8805,7 +8848,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 349,
+   "age_days": 350,
    "views_per_day": 3.2,
    "lift": 1.13
   },
@@ -8849,7 +8892,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 350,
+   "age_days": 351,
    "views_per_day": 4,
    "lift": 1.4
   },
@@ -8893,7 +8936,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 351,
+   "age_days": 352,
    "views_per_day": 3.8,
    "lift": 1.34
   },
@@ -8937,7 +8980,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 365,
+   "age_days": 366,
    "views_per_day": 2.6,
    "lift": 0.95
   },
@@ -8981,7 +9024,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 366,
+   "age_days": 367,
    "views_per_day": 3.3,
    "lift": 1.21
   },
@@ -9022,9 +9065,9 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 379,
+   "age_days": 380,
    "views_per_day": 0.1,
-   "lift": 0.33
+   "lift": 0.32
   },
   {
    "id": "yt:dpEc28BN_B8",
@@ -9066,7 +9109,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 261,
+   "age_days": 262,
    "views_per_day": 4.9,
    "lift": 1.3
   },
@@ -9110,7 +9153,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 304,
+   "age_days": 305,
    "views_per_day": 0.4,
    "lift": 0.12
   },
@@ -9154,7 +9197,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 305,
+   "age_days": 306,
    "views_per_day": 2.3,
    "lift": 0.7
   },
@@ -9198,7 +9241,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 305,
+   "age_days": 306,
    "views_per_day": 3.2,
    "lift": 0.98
   },
@@ -9242,8 +9285,8 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 306,
-   "views_per_day": 3.1,
+   "age_days": 307,
+   "views_per_day": 3,
    "lift": 0.94
   },
   {
@@ -9286,7 +9329,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 345,
+   "age_days": 346,
    "views_per_day": 3.2,
    "lift": 1.11
   },
@@ -9330,7 +9373,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 366,
+   "age_days": 367,
    "views_per_day": 2.7,
    "lift": 0.99
   },
@@ -9374,7 +9417,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 367,
+   "age_days": 368,
    "views_per_day": 3.2,
    "lift": 1.19
   },
@@ -9418,7 +9461,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 368,
+   "age_days": 369,
    "views_per_day": 2.3,
    "lift": 0.86
   },
@@ -9462,7 +9505,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 369,
+   "age_days": 370,
    "views_per_day": 2.7,
    "lift": 1
   },
@@ -9506,7 +9549,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 370,
+   "age_days": 371,
    "views_per_day": 3,
    "lift": 1.12
   },
@@ -9550,8 +9593,8 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 371,
-   "views_per_day": 3.4,
+   "age_days": 372,
+   "views_per_day": 3.3,
    "lift": 1.26
   },
   {
@@ -9594,7 +9637,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 372,
+   "age_days": 373,
    "views_per_day": 2.8,
    "lift": 1.04
   },
@@ -9638,7 +9681,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 373,
+   "age_days": 374,
    "views_per_day": 2.8,
    "lift": 1.07
   },
@@ -9679,9 +9722,9 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 387,
+   "age_days": 388,
    "views_per_day": 0.2,
-   "lift": 0.53
+   "lift": 0.52
   },
   {
    "id": "yt:rt5vXIS_UZM",
@@ -9723,7 +9766,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 253,
+   "age_days": 254,
    "views_per_day": 5.5,
    "lift": 1.4
   },
@@ -9767,7 +9810,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 293,
+   "age_days": 294,
    "views_per_day": 2.5,
    "lift": 0.75
   },
@@ -9811,7 +9854,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 293,
+   "age_days": 294,
    "views_per_day": 0.9,
    "lift": 0.26
   },
@@ -9855,7 +9898,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 294,
+   "age_days": 295,
    "views_per_day": 2.6,
    "lift": 0.77
   },
@@ -9899,7 +9942,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 294,
+   "age_days": 295,
    "views_per_day": 1.7,
    "lift": 0.51
   },
@@ -9943,7 +9986,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 295,
+   "age_days": 296,
    "views_per_day": 1.7,
    "lift": 0.51
   },
@@ -9987,8 +10030,8 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 367,
-   "views_per_day": 3.5,
+   "age_days": 368,
+   "views_per_day": 3.4,
    "lift": 1.28
   },
   {
@@ -10031,7 +10074,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 368,
+   "age_days": 369,
    "views_per_day": 2.4,
    "lift": 0.9
   },
@@ -10075,7 +10118,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 369,
+   "age_days": 370,
    "views_per_day": 2.9,
    "lift": 1.08
   },
@@ -10119,7 +10162,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 370,
+   "age_days": 371,
    "views_per_day": 3,
    "lift": 1.12
   },
@@ -10163,7 +10206,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 371,
+   "age_days": 372,
    "views_per_day": 2.9,
    "lift": 1.09
   },
@@ -10207,7 +10250,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 372,
+   "age_days": 373,
    "views_per_day": 2.6,
    "lift": 0.99
   },
@@ -10251,7 +10294,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 373,
+   "age_days": 374,
    "views_per_day": 3,
    "lift": 1.13
   },
@@ -10295,7 +10338,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 374,
+   "age_days": 375,
    "views_per_day": 3.5,
    "lift": 1.32
   },
@@ -10314,11 +10357,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-19",
-    "views": 226,
+    "views": 227,
     "likes": 6,
     "comments": 5,
-    "views_7d": 15,
-    "views_30d": 28
+    "views_7d": 16,
+    "views_30d": 29
    },
    "features": {
     "hook_type": "statement",
@@ -10336,9 +10379,9 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 394,
+   "age_days": 395,
    "views_per_day": 0.6,
-   "lift": 1.41
+   "lift": 1.4
   },
   {
    "id": "yt:AowIhds_lzg",
@@ -10355,11 +10398,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-19",
-    "views": 45,
+    "views": 46,
     "likes": 2,
     "comments": 0,
-    "views_7d": 0,
-    "views_30d": 0
+    "views_7d": 1,
+    "views_30d": 1
    },
    "features": {
     "hook_type": "you / your",
@@ -10376,7 +10419,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 400,
+   "age_days": 401,
    "views_per_day": 0.1,
    "lift": 0.28
   },
@@ -10416,9 +10459,9 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 414,
+   "age_days": 415,
    "views_per_day": 0.2,
-   "lift": 0.47
+   "lift": 0.46
   },
   {
    "id": "yt:s7XDsyKdxM8",
@@ -10461,7 +10504,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 177,
+   "age_days": 178,
    "views_per_day": 5.8,
    "lift": 1.04
   },
@@ -10506,7 +10549,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 181,
+   "age_days": 182,
    "views_per_day": 7.6,
    "lift": 1.4
   },
@@ -10551,8 +10594,8 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 184,
-   "views_per_day": 6.7,
+   "age_days": 185,
+   "views_per_day": 6.6,
    "lift": 1.24
   },
   {
@@ -10596,7 +10639,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 203,
+   "age_days": 204,
    "views_per_day": 3.8,
    "lift": 0.79
   },
@@ -10641,7 +10684,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 208,
+   "age_days": 209,
    "views_per_day": 5.6,
    "lift": 1.18
   },
@@ -10686,8 +10729,8 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 209,
-   "views_per_day": 6.1,
+   "age_days": 210,
+   "views_per_day": 6,
    "lift": 1.28
   },
   {
@@ -10731,7 +10774,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 210,
+   "age_days": 211,
    "views_per_day": 5.7,
    "lift": 1.2
   },
@@ -10776,7 +10819,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 339,
+   "age_days": 340,
    "views_per_day": 2,
    "lift": 0.68
   },
@@ -10821,7 +10864,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 340,
+   "age_days": 341,
    "views_per_day": 3.5,
    "lift": 1.2
   },
@@ -10866,7 +10909,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 340,
+   "age_days": 341,
    "views_per_day": 2.2,
    "lift": 0.76
   },
@@ -10911,7 +10954,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 341,
+   "age_days": 342,
    "views_per_day": 3.9,
    "lift": 1.35
   },
@@ -10956,7 +10999,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 341,
+   "age_days": 342,
    "views_per_day": 0,
    "lift": 0.01
   },
@@ -11001,7 +11044,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 342,
+   "age_days": 343,
    "views_per_day": 0.8,
    "lift": 0.28
   },
@@ -11043,9 +11086,9 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 421,
+   "age_days": 422,
    "views_per_day": 0.2,
-   "lift": 0.54
+   "lift": 0.53
   },
   {
    "id": "yt:jOtNStCGGME",
@@ -11084,9 +11127,9 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 433,
-   "views_per_day": 0.2,
-   "lift": 0.41
+   "age_days": 434,
+   "views_per_day": 0.1,
+   "lift": 0.4
   },
   {
    "id": "yt:1RfQCPHkoyM",
@@ -11129,9 +11172,9 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 439,
+   "age_days": 440,
    "views_per_day": 0.6,
-   "lift": 1.62
+   "lift": 1.59
   },
   {
    "id": "yt:5qS7F0ykUQs",
@@ -11170,9 +11213,9 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 447,
+   "age_days": 448,
    "views_per_day": 0.4,
-   "lift": 1.15
+   "lift": 1.13
   },
   {
    "id": "yt:1mhEHrYqmjQ",
@@ -11212,7 +11255,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 454,
+   "age_days": 455,
    "views_per_day": 0.1,
    "lift": 0.38
   },
@@ -11252,9 +11295,9 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 460,
+   "age_days": 461,
    "views_per_day": 0.3,
-   "lift": 0.87
+   "lift": 0.86
   },
   {
    "id": "yt:0WTlNUroJGw",
@@ -11294,9 +11337,9 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 469,
+   "age_days": 470,
    "views_per_day": 0.2,
-   "lift": 0.61
+   "lift": 0.6
   },
   {
    "id": "yt:dzOPo2aONGo",
@@ -11334,9 +11377,9 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 480,
+   "age_days": 481,
    "views_per_day": 1,
-   "lift": 2.91
+   "lift": 2.87
   },
   {
    "id": "yt:wvt09PQYnV0",
@@ -11380,7 +11423,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 233,
+   "age_days": 234,
    "views_per_day": 2.7,
    "lift": 0.64
   },
@@ -11426,7 +11469,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 235,
+   "age_days": 236,
    "views_per_day": 5.5,
    "lift": 1.3
   },
@@ -11472,7 +11515,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 237,
+   "age_days": 238,
    "views_per_day": 6.7,
    "lift": 1.61
   },
@@ -11491,11 +11534,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-19",
-    "views": 8935,
-    "likes": 182,
+    "views": 8937,
+    "likes": 183,
     "comments": 7,
-    "views_7d": 246,
-    "views_30d": 384
+    "views_7d": 248,
+    "views_30d": 386
    },
    "features": {
     "hook_type": "statement",
@@ -11515,9 +11558,9 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 489,
-   "views_per_day": 18.3,
-   "lift": 55.84
+   "age_days": 490,
+   "views_per_day": 18.2,
+   "lift": 55
   },
   {
    "id": "yt:iSIwGO3DnpU",
@@ -11555,9 +11598,9 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 499,
+   "age_days": 500,
    "views_per_day": 0.2,
-   "lift": 0.69
+   "lift": 0.68
   },
   {
    "id": "yt:EXb7ZV7unGM",
@@ -11597,9 +11640,9 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 505,
+   "age_days": 506,
    "views_per_day": 0.2,
-   "lift": 0.48
+   "lift": 0.47
   },
   {
    "id": "yt:Eg8YPW-FXXM",
@@ -11637,9 +11680,9 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 531,
+   "age_days": 532,
    "views_per_day": 0.2,
-   "lift": 0.67
+   "lift": 0.66
   },
   {
    "id": "yt:lVLJE2A3UiY",
@@ -11679,7 +11722,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 541,
+   "age_days": 542,
    "views_per_day": 0.1,
    "lift": 0.33
   },
@@ -11720,9 +11763,9 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 548,
+   "age_days": 549,
    "views_per_day": 0.1,
-   "lift": 0.31
+   "lift": 0.3
   },
   {
    "id": "yt:O159LWWQznw",
@@ -11763,7 +11806,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 567,
+   "age_days": 568,
    "views_per_day": 0.2,
    "lift": 0.54
   },
@@ -11782,11 +11825,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-19",
-    "views": 833,
+    "views": 843,
     "likes": 19,
     "comments": 4,
-    "views_7d": 127,
-    "views_30d": 256
+    "views_7d": 137,
+    "views_30d": 266
    },
    "features": {
     "hook_type": "statement",
@@ -11804,9 +11847,9 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 582,
+   "age_days": 583,
    "views_per_day": 1.4,
-   "lift": 5.21
+   "lift": 5.19
   },
   {
    "id": "yt:I1sqLxG8BTQ",
@@ -11823,11 +11866,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-19",
-    "views": 4996,
+    "views": 5014,
     "likes": 133,
     "comments": 3,
-    "views_7d": 721,
-    "views_30d": 1139
+    "views_7d": 739,
+    "views_30d": 1157
    },
    "features": {
     "hook_type": "statement",
@@ -11845,9 +11888,9 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 585,
-   "views_per_day": 8.5,
-   "lift": 31.23
+   "age_days": 586,
+   "views_per_day": 8.6,
+   "lift": 30.86
   },
   {
    "id": "yt:wz3i2CM238k",
@@ -11886,9 +11929,9 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 595,
+   "age_days": 596,
    "views_per_day": 0.1,
-   "lift": 0.49
+   "lift": 0.48
   },
   {
    "id": "yt:NOaCYc105WU",
@@ -11927,9 +11970,9 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 601,
+   "age_days": 602,
    "views_per_day": 0.1,
-   "lift": 0.36
+   "lift": 0.35
   },
   {
    "id": "yt:Ywzoi-vKwm8",
@@ -11967,9 +12010,9 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 618,
+   "age_days": 619,
    "views_per_day": 0.2,
-   "lift": 0.71
+   "lift": 0.7
   },
   {
    "id": "yt:SQijDcJSNCU",
@@ -12008,9 +12051,9 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 629,
+   "age_days": 630,
    "views_per_day": 0.1,
-   "lift": 0.48
+   "lift": 0.47
   },
   {
    "id": "yt:CrWEG1xtlyo",
@@ -12049,9 +12092,9 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 634,
+   "age_days": 635,
    "views_per_day": 0.9,
-   "lift": 3.51
+   "lift": 3.46
   },
   {
    "id": "yt:YKUggVw6wgc",
@@ -12089,9 +12132,9 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 648,
+   "age_days": 649,
    "views_per_day": 0.2,
-   "lift": 1.01
+   "lift": 0.99
   },
   {
    "id": "yt:JySwk6wdlfY",
@@ -12131,9 +12174,9 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 658,
+   "age_days": 659,
    "views_per_day": 0.1,
-   "lift": 0.32
+   "lift": 0.31
   },
   {
    "id": "yt:PkGEQA2obco",
@@ -12172,9 +12215,9 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 670,
+   "age_days": 671,
    "views_per_day": 0.3,
-   "lift": 1.31
+   "lift": 1.29
   },
   {
    "id": "yt:WEuYWY27Prk",
@@ -12213,9 +12256,9 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 681,
+   "age_days": 682,
    "views_per_day": 1.8,
-   "lift": 7.73
+   "lift": 7.61
   },
   {
    "id": "yt:p2eTzYMnFZI",
@@ -12232,11 +12275,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-19",
-    "views": 365,
+    "views": 366,
     "likes": 6,
     "comments": 1,
-    "views_7d": 3,
-    "views_30d": 6
+    "views_7d": 4,
+    "views_30d": 7
    },
    "features": {
     "hook_type": "you / your",
@@ -12253,9 +12296,9 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 687,
+   "age_days": 688,
    "views_per_day": 0.5,
-   "lift": 2.28
+   "lift": 2.25
   },
   {
    "id": "yt:cDwkROCUrtA",
@@ -12293,7 +12336,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 674,
+   "age_days": 675,
    "views_per_day": 0.2,
    "lift": 0.16
   },
@@ -12333,9 +12376,9 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 701,
+   "age_days": 702,
    "views_per_day": 0.2,
-   "lift": 0.95
+   "lift": 0.94
   },
   {
    "id": "yt:3FKDMTqJURo",
@@ -12373,9 +12416,9 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 701,
+   "age_days": 702,
    "views_per_day": 0.1,
-   "lift": 0.47
+   "lift": 0.46
   },
   {
    "id": "yt:Hq3CuU86-6w",
@@ -12413,9 +12456,9 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 737,
+   "age_days": 738,
    "views_per_day": 0.1,
-   "lift": 0.62
+   "lift": 0.61
   },
   {
    "id": "yt:cAUfLOkOExo",
@@ -12454,9 +12497,9 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 746,
+   "age_days": 747,
    "views_per_day": 0.2,
-   "lift": 0.84
+   "lift": 0.82
   },
   {
    "id": "yt:8a0E1bIIqfc",
@@ -12495,9 +12538,9 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 757,
+   "age_days": 758,
    "views_per_day": 0.1,
-   "lift": 0.5
+   "lift": 0.49
   },
   {
    "id": "yt:K961LPU4hj4",
@@ -12536,9 +12579,9 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 767,
+   "age_days": 768,
    "views_per_day": 0.1,
-   "lift": 0.64
+   "lift": 0.63
   },
   {
    "id": "yt:DIms9Uko328",
@@ -12576,9 +12619,9 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 791,
+   "age_days": 792,
    "views_per_day": 0.5,
-   "lift": 2.49
+   "lift": 2.45
   },
   {
    "id": "yt:sEOpVhAGE4k",
@@ -12616,9 +12659,9 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 813,
+   "age_days": 814,
    "views_per_day": 0.9,
-   "lift": 4.68
+   "lift": 4.6
   },
   {
    "id": "yt:ePWBl2j4Fb4",
@@ -12657,9 +12700,9 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 819,
+   "age_days": 820,
    "views_per_day": 0.2,
-   "lift": 1.16
+   "lift": 1.14
   },
   {
    "id": "yt:eCRDcZAvFyU",
@@ -12698,7 +12741,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 826,
+   "age_days": 827,
    "views_per_day": 0.1,
    "lift": 0.39
   },
@@ -12738,9 +12781,9 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 834,
+   "age_days": 835,
    "views_per_day": 0.2,
-   "lift": 1.02
+   "lift": 1
   },
   {
    "id": "yt:d9ffkCTrPpE",
@@ -12757,11 +12800,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-19",
-    "views": 3679,
+    "views": 3681,
     "likes": 66,
     "comments": 12,
-    "views_7d": 137,
-    "views_30d": 205
+    "views_7d": 139,
+    "views_30d": 207
    },
    "features": {
     "hook_type": "statement",
@@ -12778,9 +12821,9 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 853,
+   "age_days": 854,
    "views_per_day": 4.3,
-   "lift": 22.99
+   "lift": 22.65
   },
   {
    "id": "yt:YnrQOydrUpU",
@@ -12797,11 +12840,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-19",
-    "views": 3353,
+    "views": 3356,
     "likes": 70,
     "comments": 16,
-    "views_7d": 118,
-    "views_30d": 219
+    "views_7d": 121,
+    "views_30d": 222
    },
    "features": {
     "hook_type": "statement",
@@ -12818,9 +12861,9 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 869,
+   "age_days": 870,
    "views_per_day": 3.9,
-   "lift": 20.96
+   "lift": 20.65
   },
   {
    "id": "yt:9-rxCir8-C0",
@@ -12858,9 +12901,9 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 880,
+   "age_days": 881,
    "views_per_day": 0.8,
-   "lift": 4.64
+   "lift": 4.57
   },
   {
    "id": "yt:BRNmLfO0_DE",
@@ -12898,9 +12941,9 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 891,
+   "age_days": 892,
    "views_per_day": 0.1,
-   "lift": 0.76
+   "lift": 0.74
   },
   {
    "id": "yt:YVbwpMQ0MAI",
@@ -12938,9 +12981,9 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 903,
+   "age_days": 904,
    "views_per_day": 0.1,
-   "lift": 0.83
+   "lift": 0.82
   },
   {
    "id": "yt:npDzZGcv3SM",
@@ -12980,9 +13023,9 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 903,
+   "age_days": 904,
    "views_per_day": 0.1,
-   "lift": 0.29
+   "lift": 0.28
   },
   {
    "id": "yt:mZoim3D9ffg",
@@ -13020,9 +13063,9 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 930,
+   "age_days": 931,
    "views_per_day": 0.1,
-   "lift": 0.43
+   "lift": 0.42
   },
   {
    "id": "yt:yrH_-zHwVyM",
@@ -13060,9 +13103,9 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 938,
+   "age_days": 939,
    "views_per_day": 0.1,
-   "lift": 0.76
+   "lift": 0.74
   },
   {
    "id": "yt:ibc1Oi8UaQ8",
@@ -13101,9 +13144,9 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 945,
+   "age_days": 946,
    "views_per_day": 0.2,
-   "lift": 1.14
+   "lift": 1.13
   },
   {
    "id": "yt:mPUnD-L05Q4",
@@ -13144,7 +13187,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 937,
+   "age_days": 938,
    "views_per_day": 0.5,
    "lift": 0.44
   },
@@ -13187,7 +13230,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 939,
+   "age_days": 940,
    "views_per_day": 1,
    "lift": 0.92
   },
@@ -13227,9 +13270,9 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 955,
+   "age_days": 956,
    "views_per_day": 0.9,
-   "lift": 5.26
+   "lift": 5.18
   },
   {
    "id": "yt:i2u6JqKWyyw",
@@ -13267,9 +13310,9 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 969,
+   "age_days": 970,
    "views_per_day": 0.3,
-   "lift": 1.66
+   "lift": 1.63
   },
   {
    "id": "yt:60KfysFzXQQ",
@@ -13308,9 +13351,9 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 978,
+   "age_days": 979,
    "views_per_day": 0.7,
-   "lift": 4.41
+   "lift": 4.34
   },
   {
    "id": "yt:Ix50kkBh5xk",
@@ -13349,9 +13392,9 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 985,
+   "age_days": 986,
    "views_per_day": 0.1,
-   "lift": 0.56
+   "lift": 0.55
   },
   {
    "id": "yt:E3yE9-A2How",
@@ -13390,9 +13433,9 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 991,
+   "age_days": 992,
    "views_per_day": 0,
-   "lift": 0.28
+   "lift": 0.27
   },
   {
    "id": "yt:rKfbQsW3eu8",
@@ -13431,9 +13474,9 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 999,
+   "age_days": 1000,
    "views_per_day": 0.1,
-   "lift": 0.68
+   "lift": 0.67
   },
   {
    "id": "yt:GvJ0rg5OrdA",
@@ -13473,9 +13516,9 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1008,
+   "age_days": 1009,
    "views_per_day": 0.1,
-   "lift": 0.74
+   "lift": 0.73
   },
   {
    "id": "yt:lR7gWrcdU-s",
@@ -13513,7 +13556,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1016,
+   "age_days": 1017,
    "views_per_day": 0.1,
    "lift": 0.49
   },
@@ -13553,9 +13596,9 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1023,
+   "age_days": 1024,
    "views_per_day": 0.1,
-   "lift": 0.57
+   "lift": 0.56
   },
   {
    "id": "yt:yXAo3J1-u6E",
@@ -13593,9 +13636,9 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1035,
+   "age_days": 1036,
    "views_per_day": 0.3,
-   "lift": 1.87
+   "lift": 1.84
   },
   {
    "id": "yt:iVyc5_r-qC8",
@@ -13634,9 +13677,9 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1044,
+   "age_days": 1045,
    "views_per_day": 0.1,
-   "lift": 0.51
+   "lift": 0.5
   },
   {
    "id": "yt:i_HwN6ztYE0",
@@ -13676,9 +13719,9 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1047,
+   "age_days": 1048,
    "views_per_day": 0.1,
-   "lift": 0.43
+   "lift": 0.42
   },
   {
    "id": "yt:_7Ql8FO-pv4",
@@ -13716,7 +13759,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1027,
+   "age_days": 1028,
    "views_per_day": 0.1,
    "lift": 0.07
   },
@@ -13756,7 +13799,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1030,
+   "age_days": 1031,
    "views_per_day": 0,
    "lift": 0.03
   },
@@ -13796,9 +13839,9 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1057,
+   "age_days": 1058,
    "views_per_day": 0,
-   "lift": 0.19
+   "lift": 0.18
   },
   {
    "id": "yt:zH65zsZy0-o",
@@ -13836,7 +13879,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1040,
+   "age_days": 1041,
    "views_per_day": 0,
    "lift": 0.04
   },
@@ -13876,7 +13919,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1042,
+   "age_days": 1043,
    "views_per_day": 0.5,
    "lift": 0.57
   },
@@ -13916,9 +13959,9 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1064,
+   "age_days": 1065,
    "views_per_day": 0.2,
-   "lift": 1.59
+   "lift": 1.56
   },
   {
    "id": "yt:TYjhdJ4dpGY",
@@ -13957,7 +14000,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1043,
+   "age_days": 1044,
    "views_per_day": 0.3,
    "lift": 0.34
   },
@@ -13998,7 +14041,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1044,
+   "age_days": 1045,
    "views_per_day": 0,
    "lift": 0.03
   },
@@ -14039,7 +14082,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1045,
+   "age_days": 1046,
    "views_per_day": 0,
    "lift": 0.05
   },
@@ -14080,9 +14123,9 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1071,
+   "age_days": 1072,
    "views_per_day": 0.2,
-   "lift": 1.05
+   "lift": 1.03
   },
   {
    "id": "yt:Gnzqj0HEyh8",
@@ -14121,7 +14164,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1051,
+   "age_days": 1052,
    "views_per_day": 0.2,
    "lift": 0.21
   },
@@ -14162,7 +14205,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1052,
+   "age_days": 1053,
    "views_per_day": 0.1,
    "lift": 0.16
   },
@@ -14203,7 +14246,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1057,
+   "age_days": 1058,
    "views_per_day": 0.1,
    "lift": 0.12
   },
@@ -14244,7 +14287,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1058,
+   "age_days": 1059,
    "views_per_day": 0.1,
    "lift": 0.08
   },
@@ -14285,7 +14328,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1063,
+   "age_days": 1064,
    "views_per_day": 0,
    "lift": 0.02
   },
@@ -14326,7 +14369,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1064,
+   "age_days": 1065,
    "views_per_day": 0.1,
    "lift": 0.12
   },
@@ -14367,9 +14410,9 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1076,
+   "age_days": 1077,
    "views_per_day": 0.1,
-   "lift": 0.88
+   "lift": 0.86
   },
   {
    "id": "yt:7lx-cXto6ko",
@@ -14407,7 +14450,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1062,
+   "age_days": 1063,
    "views_per_day": 0.1,
    "lift": 0.07
   },
@@ -14447,7 +14490,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1069,
+   "age_days": 1070,
    "views_per_day": 0.2,
    "lift": 0.17
   },
@@ -14487,9 +14530,9 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1092,
+   "age_days": 1093,
    "views_per_day": 0.1,
-   "lift": 0.81
+   "lift": 0.79
   },
   {
    "id": "yt:khnpdxHPNlg",
@@ -14527,7 +14570,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1060,
+   "age_days": 1061,
    "views_per_day": 2.4,
    "lift": 2.54
   },
@@ -14567,7 +14610,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1068,
+   "age_days": 1069,
    "views_per_day": 0.1,
    "lift": 0.06
   },
@@ -14607,7 +14650,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1075,
+   "age_days": 1076,
    "views_per_day": 2.4,
    "lift": 2.55
   },
@@ -14649,7 +14692,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1078,
+   "age_days": 1079,
    "views_per_day": 2.6,
    "lift": 2.82
   },
@@ -14689,7 +14732,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1079,
+   "age_days": 1080,
    "views_per_day": 0.1,
    "lift": 0.08
   },
@@ -14729,7 +14772,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1086,
+   "age_days": 1087,
    "views_per_day": 0.1,
    "lift": 0.07
   },
@@ -14769,9 +14812,9 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1100,
+   "age_days": 1101,
    "views_per_day": 0.1,
-   "lift": 0.75
+   "lift": 0.74
   },
   {
    "id": "yt:IQOWG0BXWFs",
@@ -14810,7 +14853,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1081,
+   "age_days": 1082,
    "views_per_day": 0.1,
    "lift": 0.08
   },
@@ -14851,9 +14894,9 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1105,
+   "age_days": 1106,
    "views_per_day": 0,
-   "lift": 0.19
+   "lift": 0.18
   },
   {
    "id": "yt:9eLx83i9bso",
@@ -14893,9 +14936,9 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1114,
+   "age_days": 1115,
    "views_per_day": 0.4,
-   "lift": 2.71
+   "lift": 2.66
   },
   {
    "id": "yt:W2Bg_4C2Sao",
@@ -14935,7 +14978,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1084,
+   "age_days": 1085,
    "views_per_day": 0.1,
    "lift": 0.08
   },
@@ -14977,7 +15020,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1085,
+   "age_days": 1086,
    "views_per_day": 0.2,
    "lift": 0.22
   },
@@ -15019,7 +15062,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1106,
+   "age_days": 1107,
    "views_per_day": 0,
    "lift": 0.01
   },
@@ -15061,7 +15104,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1108,
+   "age_days": 1109,
    "views_per_day": 0.2,
    "lift": 0.17
   },
@@ -15103,9 +15146,9 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1120,
+   "age_days": 1121,
    "views_per_day": 0.2,
-   "lift": 1.41
+   "lift": 1.39
   },
   {
    "id": "yt:6LUHL68GKtA",
@@ -15143,9 +15186,9 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1128,
+   "age_days": 1129,
    "views_per_day": 0.1,
-   "lift": 0.69
+   "lift": 0.68
   },
   {
    "id": "yt:0ELcxi8M3O4",
@@ -15187,8 +15230,8 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 178,
-   "views_per_day": 8.1,
+   "age_days": 179,
+   "views_per_day": 8,
    "lift": 1.45
   },
   {
@@ -15228,9 +15271,9 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1141,
+   "age_days": 1142,
    "views_per_day": 0.1,
-   "lift": 0.69
+   "lift": 0.68
   },
   {
    "id": "yt:5npVGMVCAO0",
@@ -15268,7 +15311,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1091,
+   "age_days": 1092,
    "views_per_day": 0.1,
    "lift": 0.09
   },
@@ -15308,7 +15351,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1092,
+   "age_days": 1093,
    "views_per_day": 0.9,
    "lift": 0.94
   },
@@ -15348,9 +15391,9 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1148,
+   "age_days": 1149,
    "views_per_day": 0.1,
-   "lift": 0.43
+   "lift": 0.42
   },
   {
    "id": "yt:vmaHvBig05I",
@@ -15389,7 +15432,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1100,
+   "age_days": 1101,
    "views_per_day": 0.1,
    "lift": 0.11
   },
@@ -15430,7 +15473,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1113,
+   "age_days": 1114,
    "views_per_day": 0.1,
    "lift": 0.07
   },
@@ -15471,7 +15514,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1115,
+   "age_days": 1116,
    "views_per_day": 0.1,
    "lift": 0.08
   },
@@ -15512,9 +15555,9 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1153,
+   "age_days": 1154,
    "views_per_day": 0.1,
-   "lift": 0.48
+   "lift": 0.47
   },
   {
    "id": "yt:z-IHNTqlhsc",
@@ -15552,7 +15595,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1124,
+   "age_days": 1125,
    "views_per_day": 0.1,
    "lift": 0.07
   },
@@ -15592,7 +15635,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1125,
+   "age_days": 1126,
    "views_per_day": 0.2,
    "lift": 0.21
   },
@@ -15632,9 +15675,9 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1160,
+   "age_days": 1161,
    "views_per_day": 0.1,
-   "lift": 0.63
+   "lift": 0.62
   },
   {
    "id": "yt:lzMldlK9Ub0",
@@ -15672,7 +15715,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1123,
+   "age_days": 1124,
    "views_per_day": 0.1,
    "lift": 0.12
   },
@@ -15712,7 +15755,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1130,
+   "age_days": 1131,
    "views_per_day": 0.2,
    "lift": 0.23
   },
@@ -15752,9 +15795,9 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1169,
+   "age_days": 1170,
    "views_per_day": 0.2,
-   "lift": 1.31
+   "lift": 1.29
   },
   {
    "id": "yt:hTS0GrHT0sc",
@@ -15792,7 +15835,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1101,
+   "age_days": 1102,
    "views_per_day": 0,
    "lift": 0.03
   },
@@ -15832,7 +15875,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1126,
+   "age_days": 1127,
    "views_per_day": 0.1,
    "lift": 0.12
   },
@@ -15872,7 +15915,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1131,
+   "age_days": 1132,
    "views_per_day": 0.1,
    "lift": 0.09
   },
@@ -15912,7 +15955,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1133,
+   "age_days": 1134,
    "views_per_day": 0,
    "lift": 0.03
   },
@@ -15952,9 +15995,9 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1177,
+   "age_days": 1178,
    "views_per_day": 0.1,
-   "lift": 0.56
+   "lift": 0.55
   },
   {
    "id": "yt:o01RykIxYbg",
@@ -15992,7 +16035,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1137,
+   "age_days": 1138,
    "views_per_day": 0.2,
    "lift": 0.25
   },
@@ -16032,7 +16075,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1140,
+   "age_days": 1141,
    "views_per_day": 0.1,
    "lift": 0.08
   },
@@ -16072,9 +16115,9 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1183,
+   "age_days": 1184,
    "views_per_day": 0.1,
-   "lift": 0.56
+   "lift": 0.55
   },
   {
    "id": "yt:xMNsdhx6lL8",
@@ -16112,9 +16155,9 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1189,
+   "age_days": 1190,
    "views_per_day": 0,
-   "lift": 0.29
+   "lift": 0.28
   },
   {
    "id": "yt:6HX9V9xLpG8",
@@ -16152,7 +16195,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1135,
+   "age_days": 1136,
    "views_per_day": 0.1,
    "lift": 0.13
   },
@@ -16192,7 +16235,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1145,
+   "age_days": 1146,
    "views_per_day": 0.1,
    "lift": 0.07
   },
@@ -16232,9 +16275,9 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1196,
+   "age_days": 1197,
    "views_per_day": 0,
-   "lift": 0.29
+   "lift": 0.28
   },
   {
    "id": "yt:DjYke81rRMU",
@@ -16275,7 +16318,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 218,
+   "age_days": 219,
    "views_per_day": 1.5,
    "lift": 0.34
   },
@@ -16315,7 +16358,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1139,
+   "age_days": 1140,
    "views_per_day": 0.1,
    "lift": 0.06
   },
@@ -16355,7 +16398,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1141,
+   "age_days": 1142,
    "views_per_day": 0.3,
    "lift": 0.38
   },
@@ -16395,7 +16438,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1148,
+   "age_days": 1149,
    "views_per_day": 0.1,
    "lift": 0.14
   },
@@ -16435,7 +16478,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1149,
+   "age_days": 1150,
    "views_per_day": 0.1,
    "lift": 0.08
   },
@@ -16475,7 +16518,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1203,
+   "age_days": 1204,
    "views_per_day": 0.1,
    "lift": 0.38
   },
@@ -16516,7 +16559,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1153,
+   "age_days": 1154,
    "views_per_day": 0.1,
    "lift": 0.08
   },
@@ -16557,7 +16600,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1154,
+   "age_days": 1155,
    "views_per_day": 0.1,
    "lift": 0.11
   },
@@ -16598,7 +16641,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1155,
+   "age_days": 1156,
    "views_per_day": 0.2,
    "lift": 0.21
   },
@@ -16639,9 +16682,9 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1212,
+   "age_days": 1213,
    "views_per_day": 0.4,
-   "lift": 3.11
+   "lift": 3.06
   },
   {
    "id": "yt:hZFz-xjHEvI",
@@ -16679,7 +16722,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1156,
+   "age_days": 1157,
    "views_per_day": 0,
    "lift": 0.04
   },
@@ -16719,7 +16762,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1157,
+   "age_days": 1158,
    "views_per_day": 0,
    "lift": 0.04
   },
@@ -16759,9 +16802,9 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1215,
+   "age_days": 1216,
    "views_per_day": 0.1,
-   "lift": 0.96
+   "lift": 0.94
   },
   {
    "id": "yt:HWHIId_CpQg",
@@ -16800,7 +16843,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1158,
+   "age_days": 1159,
    "views_per_day": 0.1,
    "lift": 0.14
   },
@@ -16841,7 +16884,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1224,
+   "age_days": 1225,
    "views_per_day": 0.1,
    "lift": 0.57
   },
@@ -16881,7 +16924,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1176,
+   "age_days": 1177,
    "views_per_day": 2.2,
    "lift": 2.59
   },
@@ -16921,7 +16964,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1177,
+   "age_days": 1178,
    "views_per_day": 0,
    "lift": 0.03
   },
@@ -16961,7 +17004,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1178,
+   "age_days": 1179,
    "views_per_day": 0.1,
    "lift": 0.12
   },
@@ -17001,7 +17044,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1179,
+   "age_days": 1180,
    "views_per_day": 0.1,
    "lift": 0.15
   },
@@ -17041,9 +17084,9 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1246,
+   "age_days": 1247,
    "views_per_day": 0.1,
-   "lift": 0.73
+   "lift": 0.72
   },
   {
    "id": "yt:HnIKFcjdi2s",
@@ -17083,7 +17126,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1187,
+   "age_days": 1188,
    "views_per_day": 0,
    "lift": 0.06
   },
@@ -17125,7 +17168,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1189,
+   "age_days": 1190,
    "views_per_day": 0.1,
    "lift": 0.15
   },
@@ -17167,9 +17210,9 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1267,
+   "age_days": 1268,
    "views_per_day": 0.2,
-   "lift": 1.67
+   "lift": 1.64
   },
   {
    "id": "yt:LjDBNf2bfrM",
@@ -17207,7 +17250,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1102,
+   "age_days": 1103,
    "views_per_day": 0,
    "lift": 0.04
   },
@@ -17249,7 +17292,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1193,
+   "age_days": 1194,
    "views_per_day": 0.1,
    "lift": 0.14
   },
@@ -17289,7 +17332,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1194,
+   "age_days": 1195,
    "views_per_day": 0.1,
    "lift": 0.08
   },
@@ -17329,7 +17372,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1195,
+   "age_days": 1196,
    "views_per_day": 0.1,
    "lift": 0.16
   },
@@ -17369,9 +17412,9 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1273,
+   "age_days": 1274,
    "views_per_day": 0.1,
-   "lift": 0.56
+   "lift": 0.55
   },
   {
    "id": "yt:A3-proOiOIc",
@@ -17409,7 +17452,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1197,
+   "age_days": 1198,
    "views_per_day": 0,
    "lift": 0.04
   },
@@ -17449,7 +17492,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1198,
+   "age_days": 1199,
    "views_per_day": 0.1,
    "lift": 0.17
   },
@@ -17489,7 +17532,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1199,
+   "age_days": 1200,
    "views_per_day": 0.1,
    "lift": 0.1
   },
@@ -17529,9 +17572,9 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1279,
+   "age_days": 1280,
    "views_per_day": 0,
-   "lift": 0.37
+   "lift": 0.36
   },
   {
    "id": "yt:BYZvzm8zpK0",
@@ -17569,9 +17612,9 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1294,
+   "age_days": 1295,
    "views_per_day": 0.1,
-   "lift": 0.53
+   "lift": 0.52
   },
   {
    "id": "yt:27gaB8GK9Xg",
@@ -17610,7 +17653,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1204,
+   "age_days": 1205,
    "views_per_day": 0.1,
    "lift": 0.15
   },
@@ -17651,7 +17694,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1205,
+   "age_days": 1206,
    "views_per_day": 0.1,
    "lift": 0.14
   },
@@ -17692,9 +17735,9 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1300,
+   "age_days": 1301,
    "views_per_day": 0,
-   "lift": 0.19
+   "lift": 0.18
   },
   {
    "id": "yt:F4b2_JrdGZw",
@@ -17733,7 +17776,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1274,
+   "age_days": 1275,
    "views_per_day": 1.5,
    "lift": 1.95
   },
@@ -17774,7 +17817,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1275,
+   "age_days": 1276,
    "views_per_day": 0.1,
    "lift": 0.1
   },
@@ -17815,7 +17858,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1276,
+   "age_days": 1277,
    "views_per_day": 0.5,
    "lift": 0.61
   },
@@ -17856,7 +17899,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1277,
+   "age_days": 1278,
    "views_per_day": 1.5,
    "lift": 1.97
   },
@@ -17897,7 +17940,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1279,
+   "age_days": 1280,
    "views_per_day": 0.3,
    "lift": 0.38
   },
@@ -17938,9 +17981,9 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1309,
+   "age_days": 1310,
    "views_per_day": 0,
-   "lift": 0.34
+   "lift": 0.33
   },
   {
    "id": "yt:H_xbIDwkfMQ",
@@ -17978,7 +18021,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1206,
+   "age_days": 1207,
    "views_per_day": 1.4,
    "lift": 1.74
   },
@@ -18018,7 +18061,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1278,
+   "age_days": 1279,
    "views_per_day": 0.2,
    "lift": 0.19
   },
@@ -18058,7 +18101,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1280,
+   "age_days": 1281,
    "views_per_day": 0.3,
    "lift": 0.4
   },
@@ -18098,7 +18141,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1283,
+   "age_days": 1284,
    "views_per_day": 0,
    "lift": 0.02
   },
@@ -18138,9 +18181,9 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1316,
+   "age_days": 1317,
    "views_per_day": 0.1,
-   "lift": 0.49
+   "lift": 0.48
   },
   {
    "id": "yt:f-DND4c4sNM",
@@ -18180,9 +18223,9 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1324,
+   "age_days": 1325,
    "views_per_day": 0.1,
-   "lift": 0.58
+   "lift": 0.57
   },
   {
    "id": "yt:0Kr5R0I8bLs",
@@ -18220,7 +18263,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1281,
+   "age_days": 1282,
    "views_per_day": 0.5,
    "lift": 0.64
   },
@@ -18260,7 +18303,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1286,
+   "age_days": 1287,
    "views_per_day": 0.2,
    "lift": 0.21
   },
@@ -18300,7 +18343,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1287,
+   "age_days": 1288,
    "views_per_day": 0.2,
    "lift": 0.3
   },
@@ -18340,7 +18383,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1288,
+   "age_days": 1289,
    "views_per_day": 0,
    "lift": 0.03
   },
@@ -18380,7 +18423,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1330,
+   "age_days": 1331,
    "views_per_day": 0,
    "lift": 0.36
   },
@@ -18423,7 +18466,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1290,
+   "age_days": 1291,
    "views_per_day": 0.1,
    "lift": 0.07
   },
@@ -18466,7 +18509,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1292,
+   "age_days": 1293,
    "views_per_day": 1.1,
    "lift": 1.47
   },
@@ -18509,7 +18552,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1293,
+   "age_days": 1294,
    "views_per_day": 0.2,
    "lift": 0.31
   },
@@ -18552,7 +18595,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1294,
+   "age_days": 1295,
    "views_per_day": 0.2,
    "lift": 0.26
   },
@@ -18595,7 +18638,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1296,
+   "age_days": 1297,
    "views_per_day": 1.5,
    "lift": 1.97
   },
@@ -18638,9 +18681,9 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1339,
+   "age_days": 1340,
    "views_per_day": 0.1,
-   "lift": 1.12
+   "lift": 1.1
   },
   {
    "id": "yt:X86ZMNfOMF4",
@@ -18678,7 +18721,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1307,
+   "age_days": 1308,
    "views_per_day": 0.3,
    "lift": 0.43
   },
@@ -18718,7 +18761,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1308,
+   "age_days": 1309,
    "views_per_day": 0.1,
    "lift": 0.1
   },
@@ -18758,7 +18801,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1309,
+   "age_days": 1310,
    "views_per_day": 0.1,
    "lift": 0.13
   },
@@ -18798,7 +18841,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1310,
+   "age_days": 1311,
    "views_per_day": 0.1,
    "lift": 0.15
   },
@@ -18838,9 +18881,9 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1346,
+   "age_days": 1347,
    "views_per_day": 0.1,
-   "lift": 0.46
+   "lift": 0.45
   },
   {
    "id": "yt:FJtdT6tahrQ",
@@ -18878,7 +18921,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1291,
+   "age_days": 1292,
    "views_per_day": 1,
    "lift": 1.27
   },
@@ -18918,7 +18961,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1311,
+   "age_days": 1312,
    "views_per_day": 0.1,
    "lift": 0.15
   },
@@ -18937,11 +18980,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-19",
-    "views": 1614,
+    "views": 1619,
     "likes": 51,
     "comments": 1,
-    "views_7d": 23,
-    "views_30d": 51
+    "views_7d": 28,
+    "views_30d": 56
    },
    "features": {
     "hook_type": "this is",
@@ -18958,7 +19001,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1312,
+   "age_days": 1313,
    "views_per_day": 1.2,
    "lift": 1.63
   },
@@ -18998,7 +19041,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1314,
+   "age_days": 1315,
    "views_per_day": 0.5,
    "lift": 0.62
   },
@@ -19038,7 +19081,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1315,
+   "age_days": 1316,
    "views_per_day": 0.6,
    "lift": 0.8
   },
@@ -19078,7 +19121,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1318,
+   "age_days": 1319,
    "views_per_day": 0.3,
    "lift": 0.41
   },
@@ -19118,7 +19161,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1319,
+   "age_days": 1320,
    "views_per_day": 1.6,
    "lift": 2.11
   },
@@ -19158,7 +19201,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1320,
+   "age_days": 1321,
    "views_per_day": 0.1,
    "lift": 0.1
   },
@@ -19198,9 +19241,9 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1353,
+   "age_days": 1354,
    "views_per_day": 0.3,
-   "lift": 2.77
+   "lift": 2.73
   },
   {
    "id": "yt:xgSYi1mBJO8",
@@ -19238,7 +19281,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1316,
+   "age_days": 1317,
    "views_per_day": 0.1,
    "lift": 0.18
   },
@@ -19278,7 +19321,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1321,
+   "age_days": 1322,
    "views_per_day": 0.2,
    "lift": 0.29
   },
@@ -19318,7 +19361,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1326,
+   "age_days": 1327,
    "views_per_day": 1.1,
    "lift": 1.46
   },
@@ -19358,7 +19401,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1328,
+   "age_days": 1329,
    "views_per_day": 0.6,
    "lift": 0.75
   },
@@ -19398,9 +19441,9 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1360,
+   "age_days": 1361,
    "views_per_day": 0.1,
-   "lift": 0.73
+   "lift": 0.72
   },
   {
    "id": "yt:muWFIWy-33w",
@@ -19417,11 +19460,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-19",
-    "views": 136,
+    "views": 137,
     "likes": 2,
     "comments": 0,
-    "views_7d": 0,
-    "views_30d": 0
+    "views_7d": 1,
+    "views_30d": 1
    },
    "features": {
     "hook_type": "question",
@@ -19439,7 +19482,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1329,
+   "age_days": 1330,
    "views_per_day": 0.1,
    "lift": 0.14
   },
@@ -19480,7 +19523,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1330,
+   "age_days": 1331,
    "views_per_day": 0.1,
    "lift": 0.1
   },
@@ -19521,7 +19564,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1333,
+   "age_days": 1334,
    "views_per_day": 0.1,
    "lift": 0.19
   },
@@ -19562,7 +19605,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1335,
+   "age_days": 1336,
    "views_per_day": 0.1,
    "lift": 0.18
   },
@@ -19603,7 +19646,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1367,
+   "age_days": 1368,
    "views_per_day": 0,
    "lift": 0.14
   },
@@ -19643,7 +19686,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1322,
+   "age_days": 1323,
    "views_per_day": 1.2,
    "lift": 1.59
   },
@@ -19683,7 +19726,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1323,
+   "age_days": 1324,
    "views_per_day": 0.3,
    "lift": 0.45
   },
@@ -19723,7 +19766,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1327,
+   "age_days": 1328,
    "views_per_day": 0.9,
    "lift": 1.22
   },
@@ -19763,7 +19806,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1346,
+   "age_days": 1347,
    "views_per_day": 0.3,
    "lift": 0.42
   },
@@ -19803,7 +19846,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1347,
+   "age_days": 1348,
    "views_per_day": 0,
    "lift": 0.04
   },
@@ -19843,7 +19886,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1366,
+   "age_days": 1367,
    "views_per_day": 0.5,
    "lift": 0.65
   },
@@ -19883,7 +19926,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1367,
+   "age_days": 1368,
    "views_per_day": 0,
    "lift": 0.03
   },
@@ -19923,7 +19966,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1367,
+   "age_days": 1368,
    "views_per_day": 0,
    "lift": 0.05
   },
@@ -19963,7 +20006,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1367,
+   "age_days": 1368,
    "views_per_day": 0.1,
    "lift": 0.07
   },
@@ -20003,7 +20046,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1367,
+   "age_days": 1368,
    "views_per_day": 0.4,
    "lift": 0.6
   },
@@ -20043,7 +20086,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1367,
+   "age_days": 1368,
    "views_per_day": 0.5,
    "lift": 0.62
   },
@@ -20083,7 +20126,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1367,
+   "age_days": 1368,
    "views_per_day": 0.3,
    "lift": 0.43
   },
@@ -20123,9 +20166,9 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1374,
+   "age_days": 1375,
    "views_per_day": 0.1,
-   "lift": 1.1
+   "lift": 1.08
   },
   {
    "id": "yt:6zqFYGJG2DY",
@@ -20164,7 +20207,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1345,
+   "age_days": 1346,
    "views_per_day": 0.1,
    "lift": 0.15
   },
@@ -20205,7 +20248,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1348,
+   "age_days": 1349,
    "views_per_day": 0.3,
    "lift": 0.39
   },
@@ -20246,7 +20289,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1373,
+   "age_days": 1374,
    "views_per_day": 0.4,
    "lift": 0.58
   },
@@ -20287,7 +20330,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1373,
+   "age_days": 1374,
    "views_per_day": 0.2,
    "lift": 0.28
   },
@@ -20328,7 +20371,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1373,
+   "age_days": 1374,
    "views_per_day": 0.5,
    "lift": 0.73
   },
@@ -20369,7 +20412,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1373,
+   "age_days": 1374,
    "views_per_day": 0.1,
    "lift": 0.2
   },
@@ -20410,7 +20453,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1374,
+   "age_days": 1375,
    "views_per_day": 0.1,
    "lift": 0.2
   },
@@ -20451,7 +20494,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1374,
+   "age_days": 1375,
    "views_per_day": 0.2,
    "lift": 0.25
   },
@@ -20492,7 +20535,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1374,
+   "age_days": 1375,
    "views_per_day": 0,
    "lift": 0.06
   },
@@ -20533,7 +20576,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1381,
+   "age_days": 1382,
    "views_per_day": 0,
    "lift": 0.3
   },
@@ -20574,7 +20617,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1354,
+   "age_days": 1355,
    "views_per_day": 0.2,
    "lift": 0.23
   },
@@ -20615,7 +20658,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1355,
+   "age_days": 1356,
    "views_per_day": 0.1,
    "lift": 0.17
   },
@@ -20656,7 +20699,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1381,
+   "age_days": 1382,
    "views_per_day": 1.3,
    "lift": 1.85
   },
@@ -20697,7 +20740,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1381,
+   "age_days": 1382,
    "views_per_day": 0.6,
    "lift": 0.81
   },
@@ -20738,7 +20781,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1381,
+   "age_days": 1382,
    "views_per_day": 0.3,
    "lift": 0.4
   },
@@ -20779,7 +20822,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1382,
+   "age_days": 1383,
    "views_per_day": 0.3,
    "lift": 0.42
   },
@@ -20820,7 +20863,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1382,
+   "age_days": 1383,
    "views_per_day": 1,
    "lift": 1.43
   },
@@ -20861,7 +20904,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1382,
+   "age_days": 1383,
    "views_per_day": 1.2,
    "lift": 1.61
   },
@@ -20902,7 +20945,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1382,
+   "age_days": 1383,
    "views_per_day": 0.2,
    "lift": 0.31
   },
@@ -20943,9 +20986,9 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1388,
+   "age_days": 1389,
    "views_per_day": 0.1,
-   "lift": 0.74
+   "lift": 0.73
   },
   {
    "id": "yt:DsK0KXh17F0",
@@ -20984,7 +21027,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1356,
+   "age_days": 1357,
    "views_per_day": 1.2,
    "lift": 1.62
   },
@@ -21025,7 +21068,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1389,
+   "age_days": 1390,
    "views_per_day": 0,
    "lift": 0.02
   },
@@ -21066,7 +21109,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1389,
+   "age_days": 1390,
    "views_per_day": 0,
    "lift": 0.04
   },
@@ -21107,7 +21150,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1389,
+   "age_days": 1390,
    "views_per_day": 0,
    "lift": 0.04
   },
@@ -21148,7 +21191,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1389,
+   "age_days": 1390,
    "views_per_day": 0,
    "lift": 0.05
   },
@@ -21189,7 +21232,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1389,
+   "age_days": 1390,
    "views_per_day": 0.5,
    "lift": 0.72
   },
@@ -21230,7 +21273,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1389,
+   "age_days": 1390,
    "views_per_day": 0.1,
    "lift": 0.08
   },
@@ -21271,7 +21314,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1389,
+   "age_days": 1390,
    "views_per_day": 0.1,
    "lift": 0.14
   },
@@ -21312,9 +21355,9 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1395,
+   "age_days": 1396,
    "views_per_day": 0.1,
-   "lift": 0.56
+   "lift": 0.55
   },
   {
    "id": "yt:SOyV_f_Gy9Y",
@@ -21350,7 +21393,7 @@
     "topics": [],
     "weekday": "tue"
    },
-   "age_days": 1369,
+   "age_days": 1370,
    "views_per_day": 0.5,
    "lift": 0.67
   },
@@ -21388,7 +21431,7 @@
     "topics": [],
     "weekday": "mon"
    },
-   "age_days": 1370,
+   "age_days": 1371,
    "views_per_day": 1,
    "lift": 1.33
   },
@@ -21426,7 +21469,7 @@
     "topics": [],
     "weekday": "sun"
    },
-   "age_days": 1371,
+   "age_days": 1372,
    "views_per_day": 0.3,
    "lift": 0.39
   },
@@ -21464,7 +21507,7 @@
     "topics": [],
     "weekday": "thu"
    },
-   "age_days": 1402,
+   "age_days": 1403,
    "views_per_day": 0,
    "lift": 0.22
   },
@@ -21505,7 +21548,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1373,
+   "age_days": 1374,
    "views_per_day": 1.5,
    "lift": 2.03
   },
@@ -21546,7 +21589,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1376,
+   "age_days": 1377,
    "views_per_day": 1.2,
    "lift": 1.72
   },
@@ -21587,7 +21630,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1377,
+   "age_days": 1378,
    "views_per_day": 0.1,
    "lift": 0.18
   },
@@ -21628,7 +21671,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1379,
+   "age_days": 1380,
    "views_per_day": 0.3,
    "lift": 0.48
   },
@@ -21669,7 +21712,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1380,
+   "age_days": 1381,
    "views_per_day": 0.7,
    "lift": 0.92
   },
@@ -21710,7 +21753,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1405,
+   "age_days": 1406,
    "views_per_day": 1.7,
    "lift": 2.35
   },
@@ -21751,7 +21794,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1405,
+   "age_days": 1406,
    "views_per_day": 0.4,
    "lift": 0.58
   },
@@ -21792,7 +21835,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1405,
+   "age_days": 1406,
    "views_per_day": 0.9,
    "lift": 1.25
   },
@@ -21833,7 +21876,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1408,
+   "age_days": 1409,
    "views_per_day": 1.5,
    "lift": 2.11
   },
@@ -21874,7 +21917,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1409,
+   "age_days": 1410,
    "views_per_day": 1.7,
    "lift": 2.43
   },
@@ -21915,9 +21958,9 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1409,
+   "age_days": 1410,
    "views_per_day": 0.2,
-   "lift": 1.97
+   "lift": 1.94
   },
   {
    "id": "yt:ohvwkOm4HI4",
@@ -21955,7 +21998,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1150,
+   "age_days": 1151,
    "views_per_day": 0.4,
    "lift": 0.43
   },
@@ -21995,7 +22038,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1411,
+   "age_days": 1412,
    "views_per_day": 0.2,
    "lift": 0.31
   },
@@ -22035,7 +22078,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1411,
+   "age_days": 1412,
    "views_per_day": 0.2,
    "lift": 0.23
   },
@@ -22075,7 +22118,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1412,
+   "age_days": 1413,
    "views_per_day": 0.1,
    "lift": 0.17
   },
@@ -22115,7 +22158,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1413,
+   "age_days": 1414,
    "views_per_day": 0.1,
    "lift": 0.18
   },
@@ -22155,7 +22198,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1414,
+   "age_days": 1415,
    "views_per_day": 0,
    "lift": 0.04
   },
@@ -22195,7 +22238,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1416,
+   "age_days": 1417,
    "views_per_day": 0.3,
    "lift": 0.37
   },
@@ -22235,9 +22278,9 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1416,
+   "age_days": 1417,
    "views_per_day": 0.1,
-   "lift": 0.92
+   "lift": 0.9
   },
   {
    "id": "yt:hS03fqAuR34",
@@ -22276,7 +22319,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1387,
+   "age_days": 1388,
    "views_per_day": 0.1,
    "lift": 0.12
   },
@@ -22317,7 +22360,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1390,
+   "age_days": 1391,
    "views_per_day": 0,
    "lift": 0.04
   },
@@ -22358,9 +22401,9 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1423,
+   "age_days": 1424,
    "views_per_day": 0.1,
-   "lift": 0.46
+   "lift": 0.45
   },
   {
    "id": "yt:QV2Frl5yZEs",
@@ -22399,7 +22442,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1391,
+   "age_days": 1392,
    "views_per_day": 0.7,
    "lift": 0.92
   },
@@ -22440,7 +22483,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1428,
+   "age_days": 1429,
    "views_per_day": 0.1,
    "lift": 0.11
   },
@@ -22481,7 +22524,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1429,
+   "age_days": 1430,
    "views_per_day": 0.1,
    "lift": 0.08
   },
@@ -22522,7 +22565,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1430,
+   "age_days": 1431,
    "views_per_day": 0.1,
    "lift": 0.08
   },
@@ -22563,7 +22606,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1430,
+   "age_days": 1431,
    "views_per_day": 0,
    "lift": 0.34
   },
@@ -22606,7 +22649,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 158,
+   "age_days": 159,
    "views_per_day": 8.8,
    "lift": 1.41
   },
@@ -22646,7 +22689,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1431,
+   "age_days": 1432,
    "views_per_day": 1.1,
    "lift": 1.56
   },
@@ -22686,7 +22729,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1432,
+   "age_days": 1433,
    "views_per_day": 0,
    "lift": 0.04
   },
@@ -22726,7 +22769,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1433,
+   "age_days": 1434,
    "views_per_day": 1.7,
    "lift": 2.43
   },
@@ -22766,7 +22809,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1434,
+   "age_days": 1435,
    "views_per_day": 1.1,
    "lift": 1.63
   },
@@ -22806,7 +22849,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1435,
+   "age_days": 1436,
    "views_per_day": 0.1,
    "lift": 0.14
   },
@@ -22846,7 +22889,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1436,
+   "age_days": 1437,
    "views_per_day": 0.4,
    "lift": 0.61
   },
@@ -22886,7 +22929,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1437,
+   "age_days": 1438,
    "views_per_day": 0.3,
    "lift": 0.42
   },
@@ -22926,9 +22969,9 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1437,
+   "age_days": 1438,
    "views_per_day": 0,
-   "lift": 0.16
+   "lift": 0.15
   },
   {
    "id": "yt:fVxaCiLbpHU",
@@ -22966,7 +23009,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1413,
+   "age_days": 1414,
    "views_per_day": 0.2,
    "lift": 0.26
   },
@@ -23006,7 +23049,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1414,
+   "age_days": 1415,
    "views_per_day": 0.1,
    "lift": 0.1
   },
@@ -23046,7 +23089,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1416,
+   "age_days": 1417,
    "views_per_day": 0.2,
    "lift": 0.35
   },
@@ -23086,7 +23129,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1444,
+   "age_days": 1445,
    "views_per_day": 0,
    "lift": 0.17
   },
@@ -23128,9 +23171,9 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1453,
+   "age_days": 1454,
    "views_per_day": 0.1,
-   "lift": 1.24
+   "lift": 1.22
   },
   {
    "id": "yt:7QKVmv0iH-A",
@@ -23172,7 +23215,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 157,
+   "age_days": 158,
    "views_per_day": 11.2,
    "lift": 1.78
   },
@@ -23213,7 +23256,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1437,
+   "age_days": 1438,
    "views_per_day": 0,
    "lift": 0.03
   },
@@ -23254,7 +23297,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1452,
+   "age_days": 1453,
    "views_per_day": 0,
    "lift": 0.04
   },
@@ -23295,7 +23338,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1453,
+   "age_days": 1454,
    "views_per_day": 0.9,
    "lift": 1.28
   },
@@ -23336,7 +23379,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1454,
+   "age_days": 1455,
    "views_per_day": 1,
    "lift": 1.47
   },
@@ -23377,7 +23420,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1455,
+   "age_days": 1456,
    "views_per_day": 0,
    "lift": 0.07
   },
@@ -23418,7 +23461,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1456,
+   "age_days": 1457,
    "views_per_day": 0.2,
    "lift": 0.35
   },
@@ -23459,7 +23502,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1457,
+   "age_days": 1458,
    "views_per_day": 0,
    "lift": 0.05
   },
@@ -23500,7 +23543,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1458,
+   "age_days": 1459,
    "views_per_day": 0.9,
    "lift": 1.32
   },
@@ -23541,7 +23584,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1460,
+   "age_days": 1461,
    "views_per_day": 0,
    "lift": 0.44
   },
@@ -23583,7 +23626,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1439,
+   "age_days": 1440,
    "views_per_day": 0.3,
    "lift": 0.41
   },
@@ -23625,7 +23668,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1440,
+   "age_days": 1441,
    "views_per_day": 0.7,
    "lift": 0.96
   },
@@ -23667,7 +23710,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1441,
+   "age_days": 1442,
    "views_per_day": 0.1,
    "lift": 0.16
   },
@@ -23709,7 +23752,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1459,
+   "age_days": 1460,
    "views_per_day": 0,
    "lift": 0.03
   },
@@ -23751,7 +23794,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1460,
+   "age_days": 1461,
    "views_per_day": 0.4,
    "lift": 0.62
   },
@@ -23793,7 +23836,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1461,
+   "age_days": 1462,
    "views_per_day": 0.1,
    "lift": 0.12
   },
@@ -23812,11 +23855,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-19",
-    "views": 293,
+    "views": 294,
     "likes": 3,
     "comments": 0,
-    "views_7d": 0,
-    "views_30d": 4
+    "views_7d": 1,
+    "views_30d": 5
    },
    "features": {
     "hook_type": "statement",
@@ -23835,7 +23878,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1462,
+   "age_days": 1463,
    "views_per_day": 0.2,
    "lift": 0.3
   },
@@ -23877,7 +23920,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1463,
+   "age_days": 1464,
    "views_per_day": 0.2,
    "lift": 0.25
   },
@@ -23919,7 +23962,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1464,
+   "age_days": 1465,
    "views_per_day": 0.1,
    "lift": 0.21
   },
@@ -23961,7 +24004,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1465,
+   "age_days": 1466,
    "views_per_day": 0.2,
    "lift": 0.34
   },
@@ -24003,9 +24046,9 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1467,
+   "age_days": 1468,
    "views_per_day": 0,
-   "lift": 0.19
+   "lift": 0.18
   },
   {
    "id": "yt:Mmntl6G1xrk",
@@ -24046,7 +24089,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1467,
+   "age_days": 1468,
    "views_per_day": 0.5,
    "lift": 0.77
   },
@@ -24089,7 +24132,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1468,
+   "age_days": 1469,
    "views_per_day": 0.5,
    "lift": 0.78
   },
@@ -24132,7 +24175,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1469,
+   "age_days": 1470,
    "views_per_day": 1,
    "lift": 1.5
   },
@@ -24175,7 +24218,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1470,
+   "age_days": 1471,
    "views_per_day": 1.9,
    "lift": 2.87
   },
@@ -24218,7 +24261,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1471,
+   "age_days": 1472,
    "views_per_day": 1.5,
    "lift": 2.23
   },
@@ -24261,7 +24304,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1472,
+   "age_days": 1473,
    "views_per_day": 0,
    "lift": 0.02
   },
@@ -24304,7 +24347,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1472,
+   "age_days": 1473,
    "views_per_day": 1.8,
    "lift": 2.72
   },
@@ -24323,11 +24366,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-19",
-    "views": 59,
+    "views": 60,
     "likes": 2,
     "comments": 0,
-    "views_7d": 0,
-    "views_30d": 0
+    "views_7d": 1,
+    "views_30d": 1
    },
    "features": {
     "hook_type": "statement",
@@ -24347,7 +24390,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1474,
+   "age_days": 1475,
    "views_per_day": 0,
    "lift": 0.37
   },
@@ -24388,7 +24431,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1464,
+   "age_days": 1465,
    "views_per_day": 0.5,
    "lift": 0.74
   },
@@ -24429,7 +24472,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1465,
+   "age_days": 1466,
    "views_per_day": 0.1,
    "lift": 0.14
   },
@@ -24470,7 +24513,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1474,
+   "age_days": 1475,
    "views_per_day": 0,
    "lift": 0.04
   },
@@ -24511,7 +24554,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1475,
+   "age_days": 1476,
    "views_per_day": 0,
    "lift": 0.01
   },
@@ -24552,7 +24595,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1476,
+   "age_days": 1477,
    "views_per_day": 0,
    "lift": 0.02
   },
@@ -24593,7 +24636,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1477,
+   "age_days": 1478,
    "views_per_day": 0.2,
    "lift": 0.29
   },
@@ -24634,7 +24677,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1478,
+   "age_days": 1479,
    "views_per_day": 0.8,
    "lift": 1.24
   },
@@ -24675,7 +24718,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1479,
+   "age_days": 1480,
    "views_per_day": 0,
    "lift": 0.04
   },
@@ -24716,7 +24759,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1479,
+   "age_days": 1480,
    "views_per_day": 0.1,
    "lift": 0.13
   },
@@ -24757,7 +24800,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1481,
+   "age_days": 1482,
    "views_per_day": 0,
    "lift": 0.36
   },
@@ -24797,9 +24840,9 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1482,
+   "age_days": 1483,
    "views_per_day": 0,
-   "lift": 0.11
+   "lift": 0.1
   },
   {
    "id": "yt:VaJD6xHfWJs",
@@ -24837,9 +24880,9 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1495,
+   "age_days": 1496,
    "views_per_day": 0.2,
-   "lift": 1.73
+   "lift": 1.7
   },
   {
    "id": "yt:KT93nYv-5UU",
@@ -24877,7 +24920,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1481,
+   "age_days": 1482,
    "views_per_day": 0.2,
    "lift": 0.31
   },
@@ -24917,7 +24960,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1482,
+   "age_days": 1483,
    "views_per_day": 1.3,
    "lift": 1.9
   },
@@ -24957,7 +25000,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1483,
+   "age_days": 1484,
    "views_per_day": 0.8,
    "lift": 1.14
   },
@@ -24997,7 +25040,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1484,
+   "age_days": 1485,
    "views_per_day": 1.1,
    "lift": 1.72
   },
@@ -25037,7 +25080,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1485,
+   "age_days": 1486,
    "views_per_day": 0.2,
    "lift": 0.26
   },
@@ -25077,7 +25120,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1486,
+   "age_days": 1487,
    "views_per_day": 1,
    "lift": 1.51
   },
@@ -25117,7 +25160,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1494,
+   "age_days": 1495,
    "views_per_day": 0.1,
    "lift": 0.08
   },
@@ -25157,8 +25200,8 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1495,
-   "views_per_day": 2,
+   "age_days": 1496,
+   "views_per_day": 1.9,
    "lift": 2.94
   },
   {
@@ -25197,7 +25240,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1496,
+   "age_days": 1497,
    "views_per_day": 0.1,
    "lift": 0.2
   },
@@ -25237,7 +25280,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1497,
+   "age_days": 1498,
    "views_per_day": 0.1,
    "lift": 0.18
   },
@@ -25277,7 +25320,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1498,
+   "age_days": 1499,
    "views_per_day": 0.1,
    "lift": 0.13
   },
@@ -25317,7 +25360,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1499,
+   "age_days": 1500,
    "views_per_day": 0.2,
    "lift": 0.25
   },
@@ -25357,7 +25400,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1500,
+   "age_days": 1501,
    "views_per_day": 0,
    "lift": 0.03
   },
@@ -25397,9 +25440,9 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1502,
+   "age_days": 1503,
    "views_per_day": 0.1,
-   "lift": 0.51
+   "lift": 0.5
   },
   {
    "id": "yt:ujJL0pPbq7U",
@@ -25438,7 +25481,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1440,
+   "age_days": 1441,
    "views_per_day": 0.1,
    "lift": 0.19
   },
@@ -25479,7 +25522,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1441,
+   "age_days": 1442,
    "views_per_day": 0.2,
    "lift": 0.34
   },
@@ -25520,7 +25563,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1442,
+   "age_days": 1443,
    "views_per_day": 0.1,
    "lift": 0.19
   },
@@ -25561,7 +25604,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1443,
+   "age_days": 1444,
    "views_per_day": 0,
    "lift": 0.06
   },
@@ -25602,7 +25645,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1468,
+   "age_days": 1469,
    "views_per_day": 0.4,
    "lift": 0.56
   },
@@ -25643,7 +25686,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1469,
+   "age_days": 1470,
    "views_per_day": 1.7,
    "lift": 2.47
   },
@@ -25684,7 +25727,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1470,
+   "age_days": 1471,
    "views_per_day": 0.8,
    "lift": 1.12
   },
@@ -25725,7 +25768,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1471,
+   "age_days": 1472,
    "views_per_day": 0.3,
    "lift": 0.42
   },
@@ -25766,7 +25809,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1472,
+   "age_days": 1473,
    "views_per_day": 0.4,
    "lift": 0.64
   },
@@ -25807,7 +25850,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1474,
+   "age_days": 1475,
    "views_per_day": 0,
    "lift": 0.01
   },
@@ -25848,7 +25891,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1475,
+   "age_days": 1476,
    "views_per_day": 0,
    "lift": 0.01
   },
@@ -25889,7 +25932,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1476,
+   "age_days": 1477,
    "views_per_day": 0,
    "lift": 0.01
   },
@@ -25930,9 +25973,9 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1505,
+   "age_days": 1506,
    "views_per_day": 0,
-   "lift": 0.24
+   "lift": 0.23
   },
   {
    "id": "yt:gg2y3BVAch8",
@@ -25970,7 +26013,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1510,
+   "age_days": 1511,
    "views_per_day": 0.1,
    "lift": 0.11
   },
@@ -26010,7 +26053,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1511,
+   "age_days": 1512,
    "views_per_day": 0,
    "lift": 0.02
   },
@@ -26050,7 +26093,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1512,
+   "age_days": 1513,
    "views_per_day": 0.1,
    "lift": 0.09
   },
@@ -26090,7 +26133,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1513,
+   "age_days": 1514,
    "views_per_day": 0,
    "lift": 0.06
   },
@@ -26130,7 +26173,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1514,
+   "age_days": 1515,
    "views_per_day": 0,
    "lift": 0.05
   },
@@ -26170,7 +26213,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1515,
+   "age_days": 1516,
    "views_per_day": 0.1,
    "lift": 0.14
   },
@@ -26210,7 +26253,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1515,
+   "age_days": 1516,
    "views_per_day": 0,
    "lift": 0.06
   },
@@ -26250,9 +26293,9 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1516,
+   "age_days": 1517,
    "views_per_day": 0,
-   "lift": 0.36
+   "lift": 0.35
   },
   {
    "id": "yt:ub-_y2Q8FYI",
@@ -26290,7 +26333,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1478,
+   "age_days": 1479,
    "views_per_day": 0,
    "lift": 0.06
   },
@@ -26330,7 +26373,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1479,
+   "age_days": 1480,
    "views_per_day": 0.1,
    "lift": 0.12
   },
@@ -26370,7 +26413,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1480,
+   "age_days": 1481,
    "views_per_day": 0.1,
    "lift": 0.16
   },
@@ -26410,7 +26453,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1481,
+   "age_days": 1482,
    "views_per_day": 0,
    "lift": 0.03
   },
@@ -26450,7 +26493,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1482,
+   "age_days": 1483,
    "views_per_day": 0.2,
    "lift": 0.23
   },
@@ -26490,9 +26533,9 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1521,
+   "age_days": 1522,
    "views_per_day": 0.2,
-   "lift": 2.18
+   "lift": 2.15
   },
   {
    "id": "yt:RXn33BXYhec",
@@ -26530,7 +26573,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1485,
+   "age_days": 1486,
    "views_per_day": 0,
    "lift": 0.01
   },
@@ -26570,7 +26613,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1487,
+   "age_days": 1488,
    "views_per_day": 0,
    "lift": 0.01
   },
@@ -26610,7 +26653,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1488,
+   "age_days": 1489,
    "views_per_day": 0,
    "lift": 0.06
   },
@@ -26650,7 +26693,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1489,
+   "age_days": 1490,
    "views_per_day": 0.2,
    "lift": 0.28
   },
@@ -26690,7 +26733,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1490,
+   "age_days": 1491,
    "views_per_day": 0.1,
    "lift": 0.13
   },
@@ -26730,7 +26773,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1491,
+   "age_days": 1492,
    "views_per_day": 0.1,
    "lift": 0.15
   },
@@ -26770,7 +26813,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1509,
+   "age_days": 1510,
    "views_per_day": 0,
    "lift": 0.01
   },
@@ -26810,7 +26853,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1524,
+   "age_days": 1525,
    "views_per_day": 0,
    "lift": 0.25
   },
@@ -26852,7 +26895,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1511,
+   "age_days": 1512,
    "views_per_day": 0.1,
    "lift": 0.22
   },
@@ -26894,7 +26937,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1512,
+   "age_days": 1513,
    "views_per_day": 0.1,
    "lift": 0.13
   },
@@ -26936,9 +26979,9 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1535,
+   "age_days": 1536,
    "views_per_day": 0.1,
-   "lift": 0.52
+   "lift": 0.51
   },
   {
    "id": "yt:GDmMucehsTU",
@@ -26976,7 +27019,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1514,
+   "age_days": 1515,
    "views_per_day": 0.1,
    "lift": 0.14
   },
@@ -27016,7 +27059,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1518,
+   "age_days": 1519,
    "views_per_day": 0.1,
    "lift": 0.15
   },
@@ -27056,7 +27099,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1519,
+   "age_days": 1520,
    "views_per_day": 0.1,
    "lift": 0.13
   },
@@ -27096,7 +27139,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1520,
+   "age_days": 1521,
    "views_per_day": 0.3,
    "lift": 0.39
   },
@@ -27136,9 +27179,9 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1546,
+   "age_days": 1547,
    "views_per_day": 0.1,
-   "lift": 0.74
+   "lift": 0.73
   },
   {
    "id": "yt:wQokttRVqu0",
@@ -27176,7 +27219,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1521,
+   "age_days": 1522,
    "views_per_day": 0.1,
    "lift": 0.15
   },
@@ -27216,7 +27259,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1523,
+   "age_days": 1524,
    "views_per_day": 0.1,
    "lift": 0.11
   },
@@ -27256,9 +27299,9 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1553,
+   "age_days": 1554,
    "views_per_day": 0,
-   "lift": 0.43
+   "lift": 0.42
   },
   {
    "id": "yt:wSfplv69okQ",
@@ -27296,7 +27339,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1523,
+   "age_days": 1524,
    "views_per_day": 0,
    "lift": 0.05
   },
@@ -27336,7 +27379,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1525,
+   "age_days": 1526,
    "views_per_day": 0,
    "lift": 0.06
   },
@@ -27376,7 +27419,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1526,
+   "age_days": 1527,
    "views_per_day": 0,
    "lift": 0.05
   },
@@ -27416,7 +27459,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1527,
+   "age_days": 1528,
    "views_per_day": 0,
    "lift": 0.07
   },
@@ -27456,9 +27499,9 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1562,
+   "age_days": 1563,
    "views_per_day": 0.3,
-   "lift": 2.68
+   "lift": 2.64
   },
   {
    "id": "yt:vHtKs51S0XI",
@@ -27496,7 +27539,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1528,
+   "age_days": 1529,
    "views_per_day": 0.1,
    "lift": 0.21
   },
@@ -27536,7 +27579,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1530,
+   "age_days": 1531,
    "views_per_day": 0.3,
    "lift": 0.44
   },
@@ -27576,9 +27619,9 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1571,
+   "age_days": 1572,
    "views_per_day": 0,
-   "lift": 0.48
+   "lift": 0.47
   },
   {
    "id": "yt:Omwy5D8EW8o",
@@ -27617,7 +27660,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1531,
+   "age_days": 1532,
    "views_per_day": 0,
    "lift": 0.01
   },
@@ -27658,7 +27701,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1532,
+   "age_days": 1533,
    "views_per_day": 0,
    "lift": 0.02
   },
@@ -27699,7 +27742,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1533,
+   "age_days": 1534,
    "views_per_day": 0,
    "lift": 0.02
   },
@@ -27740,7 +27783,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1534,
+   "age_days": 1535,
    "views_per_day": 0.8,
    "lift": 1.18
   },
@@ -27781,7 +27824,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1535,
+   "age_days": 1536,
    "views_per_day": 0,
    "lift": 0
   },
@@ -27822,7 +27865,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1536,
+   "age_days": 1537,
    "views_per_day": 0.3,
    "lift": 0.49
   },
@@ -27863,7 +27906,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1537,
+   "age_days": 1538,
    "views_per_day": 1,
    "lift": 1.61
   },
@@ -27904,9 +27947,9 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1583,
+   "age_days": 1584,
    "views_per_day": 0,
-   "lift": 0.37
+   "lift": 0.36
   },
   {
    "id": "yt:EVhU2FrWaS0",
@@ -27945,7 +27988,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1538,
+   "age_days": 1539,
    "views_per_day": 1.1,
    "lift": 1.68
   },
@@ -27986,7 +28029,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1539,
+   "age_days": 1540,
    "views_per_day": 0.9,
    "lift": 1.32
   },
@@ -28027,7 +28070,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1540,
+   "age_days": 1541,
    "views_per_day": 0.6,
    "lift": 0.88
   },
@@ -28068,7 +28111,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1542,
+   "age_days": 1543,
    "views_per_day": 0.4,
    "lift": 0.64
   },
@@ -28109,9 +28152,9 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1590,
+   "age_days": 1591,
    "views_per_day": 0,
-   "lift": 0.48
+   "lift": 0.47
   },
   {
    "id": "yt:oLwaWcsKraM",
@@ -28149,7 +28192,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1544,
+   "age_days": 1545,
    "views_per_day": 0.2,
    "lift": 0.36
   },
@@ -28189,7 +28232,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1545,
+   "age_days": 1546,
    "views_per_day": 0.2,
    "lift": 0.34
   },
@@ -28229,7 +28272,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1546,
+   "age_days": 1547,
    "views_per_day": 0.1,
    "lift": 0.14
   },
@@ -28269,7 +28312,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1547,
+   "age_days": 1548,
    "views_per_day": 0,
    "lift": 0.03
   },
@@ -28309,7 +28352,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1548,
+   "age_days": 1549,
    "views_per_day": 0.2,
    "lift": 0.26
   },
@@ -28349,7 +28392,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1549,
+   "age_days": 1550,
    "views_per_day": 0.8,
    "lift": 1.18
   },
@@ -28389,9 +28432,9 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1597,
+   "age_days": 1598,
    "views_per_day": 0.3,
-   "lift": 2.76
+   "lift": 2.72
   },
   {
    "id": "yt:hR6KJTKY-cA",
@@ -28429,7 +28472,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1573,
+   "age_days": 1574,
    "views_per_day": 0,
    "lift": 0.03
   },
@@ -28469,7 +28512,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1574,
+   "age_days": 1575,
    "views_per_day": 0.1,
    "lift": 0.13
   },
@@ -28509,7 +28552,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1575,
+   "age_days": 1576,
    "views_per_day": 0.9,
    "lift": 1.37
   },
@@ -28549,7 +28592,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1577,
+   "age_days": 1578,
    "views_per_day": 0.1,
    "lift": 0.09
   },
@@ -28589,9 +28632,9 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1605,
+   "age_days": 1606,
    "views_per_day": 0.1,
-   "lift": 0.61
+   "lift": 0.6
   },
   {
    "id": "yt:WmZzf2qkEZM",
@@ -28630,7 +28673,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1581,
+   "age_days": 1582,
    "views_per_day": 0.3,
    "lift": 0.52
   },
@@ -28671,7 +28714,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1582,
+   "age_days": 1583,
    "views_per_day": 0.7,
    "lift": 1.07
   },
@@ -28712,7 +28755,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1583,
+   "age_days": 1584,
    "views_per_day": 0.8,
    "lift": 1.21
   },
@@ -28753,7 +28796,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1584,
+   "age_days": 1585,
    "views_per_day": 0.6,
    "lift": 0.96
   },
@@ -28794,7 +28837,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1585,
+   "age_days": 1586,
    "views_per_day": 0.3,
    "lift": 0.54
   },
@@ -28835,7 +28878,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1586,
+   "age_days": 1587,
    "views_per_day": 0.1,
    "lift": 0.13
   },
@@ -28876,9 +28919,9 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1613,
+   "age_days": 1614,
    "views_per_day": 0,
-   "lift": 0.4
+   "lift": 0.39
   },
   {
    "id": "yt:hRAzKjSBIsI",
@@ -28916,7 +28959,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1589,
+   "age_days": 1590,
    "views_per_day": 1.2,
    "lift": 1.88
   },
@@ -28956,7 +28999,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1603,
+   "age_days": 1604,
    "views_per_day": 0,
    "lift": 0.05
   },
@@ -28996,9 +29039,9 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1623,
+   "age_days": 1624,
    "views_per_day": 0.5,
-   "lift": 5.5
+   "lift": 5.42
   },
   {
    "id": "yt:hksvJ6zxaWI",
@@ -29036,9 +29079,9 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1633,
+   "age_days": 1634,
    "views_per_day": 0.1,
-   "lift": 0.6
+   "lift": 0.59
   },
   {
    "id": "yt:QzlVXB4pdk0",
@@ -29076,7 +29119,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1396,
+   "age_days": 1397,
    "views_per_day": 0.1,
    "lift": 0.07
   },
@@ -29116,7 +29159,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1396,
+   "age_days": 1397,
    "views_per_day": 0.1,
    "lift": 0.11
   },
@@ -29156,7 +29199,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1396,
+   "age_days": 1397,
    "views_per_day": 0.1,
    "lift": 0.12
   },
@@ -29196,7 +29239,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1401,
+   "age_days": 1402,
    "views_per_day": 1,
    "lift": 1.35
   },
@@ -29236,7 +29279,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1401,
+   "age_days": 1402,
    "views_per_day": 0,
    "lift": 0.07
   },
@@ -29276,7 +29319,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1607,
+   "age_days": 1608,
    "views_per_day": 0.1,
    "lift": 0.21
   },
@@ -29316,7 +29359,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1608,
+   "age_days": 1609,
    "views_per_day": 1.6,
    "lift": 2.64
   },
@@ -29356,7 +29399,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1609,
+   "age_days": 1610,
    "views_per_day": 0.2,
    "lift": 0.37
   },
@@ -29396,7 +29439,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1610,
+   "age_days": 1611,
    "views_per_day": 0,
    "lift": 0.01
   },
@@ -29436,9 +29479,9 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1640,
+   "age_days": 1641,
    "views_per_day": 0.1,
-   "lift": 1.19
+   "lift": 1.17
   },
   {
    "id": "yt:QpNVLpkXBmI",
@@ -29476,7 +29519,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1615,
+   "age_days": 1616,
    "views_per_day": 0.2,
    "lift": 0.33
   },
@@ -29516,7 +29559,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1616,
+   "age_days": 1617,
    "views_per_day": 1.1,
    "lift": 1.78
   },
@@ -29556,7 +29599,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1617,
+   "age_days": 1618,
    "views_per_day": 0.1,
    "lift": 0.19
   },
@@ -29596,7 +29639,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1618,
+   "age_days": 1619,
    "views_per_day": 0,
    "lift": 0.03
   },
@@ -29636,7 +29679,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1619,
+   "age_days": 1620,
    "views_per_day": 0,
    "lift": 0.01
   },
@@ -29676,7 +29719,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1620,
+   "age_days": 1621,
    "views_per_day": 0.3,
    "lift": 0.49
   },
@@ -29716,7 +29759,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1646,
+   "age_days": 1647,
    "views_per_day": 0,
    "lift": 0.28
   },
@@ -29757,7 +29800,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1644,
+   "age_days": 1645,
    "views_per_day": 0.1,
    "lift": 0.09
   },
@@ -29798,7 +29841,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1644,
+   "age_days": 1645,
    "views_per_day": 0.3,
    "lift": 0.51
   },
@@ -29839,7 +29882,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1645,
+   "age_days": 1646,
    "views_per_day": 0.4,
    "lift": 0.64
   },
@@ -29880,9 +29923,9 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1661,
+   "age_days": 1662,
    "views_per_day": 0.2,
-   "lift": 2.29
+   "lift": 2.25
   },
   {
    "id": "yt:T4rl_3Q_O2k",
@@ -29923,7 +29966,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1645,
+   "age_days": 1646,
    "views_per_day": 0,
    "lift": 0.02
   },
@@ -29966,7 +30009,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1645,
+   "age_days": 1646,
    "views_per_day": 0,
    "lift": 0.03
   },
@@ -30009,7 +30052,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1645,
+   "age_days": 1646,
    "views_per_day": 0,
    "lift": 0.01
   },
@@ -30052,7 +30095,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1645,
+   "age_days": 1646,
    "views_per_day": 0,
    "lift": 0.03
   },
@@ -30095,7 +30138,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1645,
+   "age_days": 1646,
    "views_per_day": 0,
    "lift": 0.01
   },
@@ -30138,9 +30181,9 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1667,
+   "age_days": 1668,
    "views_per_day": 0.1,
-   "lift": 0.83
+   "lift": 0.81
   },
   {
    "id": "yt:BwqrKei2iQI",
@@ -30176,9 +30219,9 @@
     "topics": [],
     "weekday": "wed"
    },
-   "age_days": 1676,
+   "age_days": 1677,
    "views_per_day": 0.2,
-   "lift": 2.04
+   "lift": 2.01
   },
   {
    "id": "yt:ITH5QFtgusY",
@@ -30216,7 +30259,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1683,
+   "age_days": 1684,
    "views_per_day": 1.2,
    "lift": 2.11
   },
@@ -30256,7 +30299,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1683,
+   "age_days": 1684,
    "views_per_day": 0.3,
    "lift": 0.48
   },
@@ -30296,7 +30339,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1683,
+   "age_days": 1684,
    "views_per_day": 0.1,
    "lift": 0.11
   },
@@ -30336,7 +30379,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1683,
+   "age_days": 1684,
    "views_per_day": 0,
    "lift": 0.08
   },
@@ -30376,7 +30419,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1683,
+   "age_days": 1684,
    "views_per_day": 0.1,
    "lift": 0.1
   },
@@ -30416,9 +30459,9 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1690,
+   "age_days": 1691,
    "views_per_day": 0.2,
-   "lift": 1.79
+   "lift": 1.77
   },
   {
    "id": "yt:_xVdFiQim-M",
@@ -30456,7 +30499,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1683,
+   "age_days": 1684,
    "views_per_day": 0.1,
    "lift": 0.18
   },
@@ -30496,7 +30539,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1683,
+   "age_days": 1684,
    "views_per_day": 0.1,
    "lift": 0.09
   },
@@ -30536,7 +30579,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1683,
+   "age_days": 1684,
    "views_per_day": 0,
    "lift": 0.07
   },
@@ -30576,9 +30619,9 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1698,
+   "age_days": 1699,
    "views_per_day": 0.1,
-   "lift": 0.56
+   "lift": 0.55
   },
   {
    "id": "yt:rQZ0m_T5n0U",
@@ -30617,7 +30660,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1683,
+   "age_days": 1684,
    "views_per_day": 0.2,
    "lift": 0.32
   },
@@ -30658,7 +30701,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1683,
+   "age_days": 1684,
    "views_per_day": 0.3,
    "lift": 0.49
   },
@@ -30677,11 +30720,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-19",
-    "views": 2330,
+    "views": 2329,
     "likes": 25,
     "comments": 1,
-    "views_7d": 63,
-    "views_30d": 92
+    "views_7d": 62,
+    "views_30d": 91
    },
    "features": {
     "hook_type": "statement",
@@ -30699,7 +30742,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1683,
+   "age_days": 1684,
    "views_per_day": 1.4,
    "lift": 2.35
   },
@@ -30718,11 +30761,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-19",
-    "views": 3768,
+    "views": 3769,
     "likes": 47,
     "comments": 3,
-    "views_7d": 101,
-    "views_30d": 167
+    "views_7d": 102,
+    "views_30d": 168
    },
    "features": {
     "hook_type": "statement",
@@ -30740,9 +30783,9 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1703,
+   "age_days": 1704,
    "views_per_day": 2.2,
-   "lift": 23.55
+   "lift": 23.19
   },
   {
    "id": "yt:nC-PDhLC2XA",
@@ -30781,9 +30824,9 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1710,
+   "age_days": 1711,
    "views_per_day": 0,
-   "lift": 0.51
+   "lift": 0.5
   },
   {
    "id": "yt:ZwIOe4ie3Ds",
@@ -30822,7 +30865,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1717,
+   "age_days": 1718,
    "views_per_day": 0,
    "lift": 0.39
   },
@@ -30863,7 +30906,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1683,
+   "age_days": 1684,
    "views_per_day": 0,
    "lift": 0.03
   },
@@ -30904,7 +30947,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1683,
+   "age_days": 1684,
    "views_per_day": 0,
    "lift": 0.03
   },
@@ -30945,7 +30988,7 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1724,
+   "age_days": 1725,
    "views_per_day": 0,
    "lift": 0.28
   },
@@ -30985,9 +31028,9 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1730,
+   "age_days": 1731,
    "views_per_day": 0.1,
-   "lift": 1.33
+   "lift": 1.3
   },
   {
    "id": "yt:gAmSG-iWoVc",
@@ -31025,7 +31068,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1739,
+   "age_days": 1740,
    "views_per_day": 0,
    "lift": 0.22
   },
@@ -31067,7 +31110,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1683,
+   "age_days": 1684,
    "views_per_day": 0,
    "lift": 0.02
   },
@@ -31109,7 +31152,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1683,
+   "age_days": 1684,
    "views_per_day": 1.3,
    "lift": 2.26
   },
@@ -31151,7 +31194,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1747,
+   "age_days": 1748,
    "views_per_day": 0,
    "lift": 0.41
   },
@@ -31193,9 +31236,9 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1753,
+   "age_days": 1754,
    "views_per_day": 0,
-   "lift": 0.35
+   "lift": 0.34
   },
   {
    "id": "yt:k5q-XPX0Yec",
@@ -31233,7 +31276,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1753,
+   "age_days": 1754,
    "views_per_day": 0,
    "lift": 0.03
   },
@@ -31273,7 +31316,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1753,
+   "age_days": 1754,
    "views_per_day": 0,
    "lift": 0.06
   },
@@ -31313,7 +31356,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1753,
+   "age_days": 1754,
    "views_per_day": 0,
    "lift": 0.08
   },
@@ -31353,7 +31396,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1753,
+   "age_days": 1754,
    "views_per_day": 0,
    "lift": 0.05
   },
@@ -31393,9 +31436,9 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1761,
+   "age_days": 1762,
    "views_per_day": 0,
-   "lift": 0.28
+   "lift": 0.27
   },
   {
    "id": "yt:nCkYbdRMP-w",
@@ -31434,7 +31477,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1761,
+   "age_days": 1762,
    "views_per_day": 0,
    "lift": 0.01
   },
@@ -31475,7 +31518,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1761,
+   "age_days": 1762,
    "views_per_day": 0,
    "lift": 0.01
   },
@@ -31516,7 +31559,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1761,
+   "age_days": 1762,
    "views_per_day": 0,
    "lift": 0.02
   },
@@ -31557,9 +31600,9 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1768,
+   "age_days": 1769,
    "views_per_day": 0,
-   "lift": 0.36
+   "lift": 0.35
   },
   {
    "id": "yt:5JnehdQ2goo",
@@ -31598,7 +31641,7 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1764,
+   "age_days": 1765,
    "views_per_day": 0,
    "lift": 0.02
   },
@@ -31639,9 +31682,9 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1775,
+   "age_days": 1776,
    "views_per_day": 0.6,
-   "lift": 6.98
+   "lift": 6.87
   },
   {
    "id": "yt:_S5-Ql2D5qA",
@@ -31679,7 +31722,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1418,
+   "age_days": 1419,
    "views_per_day": 0.8,
    "lift": 1.1
   },
@@ -31719,7 +31762,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1419,
+   "age_days": 1420,
    "views_per_day": 0.2,
    "lift": 0.26
   },
@@ -31759,7 +31802,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1419,
+   "age_days": 1420,
    "views_per_day": 0,
    "lift": 0.07
   },
@@ -31799,7 +31842,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1419,
+   "age_days": 1420,
    "views_per_day": 0.1,
    "lift": 0.17
   },
@@ -31839,7 +31882,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1419,
+   "age_days": 1420,
    "views_per_day": 0.1,
    "lift": 0.15
   },
@@ -31879,7 +31922,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1419,
+   "age_days": 1420,
    "views_per_day": 0,
    "lift": 0.01
   },
@@ -31919,9 +31962,9 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1782,
+   "age_days": 1783,
    "views_per_day": 0,
-   "lift": 0.28
+   "lift": 0.27
   },
   {
    "id": "yt:RR3IJui6d0k",
@@ -31959,9 +32002,9 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1789,
+   "age_days": 1790,
    "views_per_day": 0.1,
-   "lift": 1.19
+   "lift": 1.17
   },
   {
    "id": "yt:iHWGkrPfAMA",
@@ -32000,7 +32043,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1796,
+   "age_days": 1797,
    "views_per_day": 0,
    "lift": 0.11
   },
@@ -32041,9 +32084,9 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1802,
+   "age_days": 1803,
    "views_per_day": 0,
-   "lift": 0.29
+   "lift": 0.28
   },
   {
    "id": "yt:zZEv4tPOiWM",
@@ -32082,9 +32125,9 @@
     ],
     "weekday": "thu"
    },
-   "age_days": 1808,
+   "age_days": 1809,
    "views_per_day": 0.2,
-   "lift": 1.82
+   "lift": 1.79
   },
   {
    "id": "yt:Ye5aI1VSWkA",
@@ -32125,9 +32168,9 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1818,
+   "age_days": 1819,
    "views_per_day": 0.1,
-   "lift": 0.77
+   "lift": 0.76
   },
   {
    "id": "yt:avKYCfibdVc",
@@ -32165,9 +32208,9 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1839,
+   "age_days": 1840,
    "views_per_day": 0,
-   "lift": 0.35
+   "lift": 0.34
   },
   {
    "id": "yt:Bdk_JzcsDf4",
@@ -32207,9 +32250,9 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1852,
+   "age_days": 1853,
    "views_per_day": 0.1,
-   "lift": 1.36
+   "lift": 1.34
   },
   {
    "id": "yt:1dhkRLhA7-o",
@@ -32247,9 +32290,9 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1867,
+   "age_days": 1868,
    "views_per_day": 0.7,
-   "lift": 7.91
+   "lift": 7.79
   },
   {
    "id": "yt:VyTyDH2f1Bo",
@@ -32288,9 +32331,9 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 1879,
+   "age_days": 1880,
    "views_per_day": 0.1,
-   "lift": 1
+   "lift": 0.98
   },
   {
    "id": "yt:XE9JKvRHWAM",
@@ -32328,9 +32371,9 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 1887,
+   "age_days": 1888,
    "views_per_day": 0,
-   "lift": 0.56
+   "lift": 0.55
   },
   {
    "id": "yt:8-qaqql2Olc",
@@ -32370,9 +32413,9 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1897,
+   "age_days": 1898,
    "views_per_day": 0,
-   "lift": 0.56
+   "lift": 0.55
   },
   {
    "id": "yt:al27PWNmCiE",
@@ -32411,9 +32454,9 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1903,
+   "age_days": 1904,
    "views_per_day": 0.1,
-   "lift": 1.08
+   "lift": 1.06
   },
   {
    "id": "yt:l35986Gloh4",
@@ -32453,9 +32496,9 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 1910,
+   "age_days": 1911,
    "views_per_day": 0.1,
-   "lift": 1.48
+   "lift": 1.46
   },
   {
    "id": "yt:ldDOxAS8R1c",
@@ -32493,9 +32536,9 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 1916,
+   "age_days": 1917,
    "views_per_day": 0,
-   "lift": 0.08
+   "lift": 0.07
   },
   {
    "id": "yt:lC_4F4spHxU",
@@ -32534,9 +32577,9 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 1953,
+   "age_days": 1954,
    "views_per_day": 0,
-   "lift": 0.58
+   "lift": 0.57
   },
   {
    "id": "yt:yegH7i7chVk",
@@ -32575,9 +32618,9 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1982,
+   "age_days": 1983,
    "views_per_day": 0,
-   "lift": 0.58
+   "lift": 0.57
   },
   {
    "id": "yt:aPsI9uYCwEM",
@@ -32615,7 +32658,7 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 1996,
+   "age_days": 1997,
    "views_per_day": 0,
    "lift": 0.09
   },
@@ -32655,9 +32698,9 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 2010,
+   "age_days": 2011,
    "views_per_day": 0.3,
-   "lift": 3.29
+   "lift": 3.24
   },
   {
    "id": "yt:vjsBx1k_obY",
@@ -32697,9 +32740,9 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 2037,
+   "age_days": 2038,
    "views_per_day": 0.2,
-   "lift": 2.41
+   "lift": 2.37
   },
   {
    "id": "yt:_wNF9rmZNbU",
@@ -32735,7 +32778,7 @@
     "topics": [],
     "weekday": "wed"
    },
-   "age_days": 1487,
+   "age_days": 1488,
    "views_per_day": 0.6,
    "lift": 0.95
   },
@@ -32773,7 +32816,7 @@
     "topics": [],
     "weekday": "tue"
    },
-   "age_days": 1488,
+   "age_days": 1489,
    "views_per_day": 0.1,
    "lift": 0.16
   },
@@ -32811,7 +32854,7 @@
     "topics": [],
     "weekday": "tue"
    },
-   "age_days": 1488,
+   "age_days": 1489,
    "views_per_day": 0,
    "lift": 0.06
   },
@@ -32849,7 +32892,7 @@
     "topics": [],
     "weekday": "mon"
    },
-   "age_days": 1489,
+   "age_days": 1490,
    "views_per_day": 0.1,
    "lift": 0.2
   },
@@ -32887,7 +32930,7 @@
     "topics": [],
     "weekday": "sat"
    },
-   "age_days": 1491,
+   "age_days": 1492,
    "views_per_day": 0.5,
    "lift": 0.77
   },
@@ -32906,11 +32949,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-19",
-    "views": 2008,
+    "views": 2011,
     "likes": 9,
     "comments": 1,
-    "views_7d": 108,
-    "views_30d": 108
+    "views_7d": 111,
+    "views_30d": 111
    },
    "features": {
     "hook_type": "statement",
@@ -32925,7 +32968,7 @@
     "topics": [],
     "weekday": "fri"
    },
-   "age_days": 1492,
+   "age_days": 1493,
    "views_per_day": 1.3,
    "lift": 2.03
   },
@@ -32963,7 +33006,7 @@
     "topics": [],
     "weekday": "thu"
    },
-   "age_days": 1493,
+   "age_days": 1494,
    "views_per_day": 0.1,
    "lift": 0.08
   },
@@ -33001,9 +33044,9 @@
     "topics": [],
     "weekday": "fri"
    },
-   "age_days": 2052,
+   "age_days": 2053,
    "views_per_day": 0.2,
-   "lift": 2.1
+   "lift": 2.07
   },
   {
    "id": "yt:8aJ7GCJOrVI",
@@ -33043,9 +33086,9 @@
     ],
     "weekday": "fri"
    },
-   "age_days": 2059,
+   "age_days": 2060,
    "views_per_day": 0,
-   "lift": 0.36
+   "lift": 0.35
   },
   {
    "id": "yt:OR2I_Gtda8E",
@@ -33081,9 +33124,9 @@
     "topics": [],
     "weekday": "sat"
    },
-   "age_days": 2065,
+   "age_days": 2066,
    "views_per_day": 0.1,
-   "lift": 0.68
+   "lift": 0.66
   },
   {
    "id": "yt:BGA98ODWuLU",
@@ -33122,7 +33165,7 @@
     ],
     "weekday": "sun"
    },
-   "age_days": 2071,
+   "age_days": 2072,
    "views_per_day": 0,
    "lift": 0.26
   },
@@ -33141,11 +33184,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-19",
-    "views": 960,
+    "views": 961,
     "likes": 18,
     "comments": 1,
-    "views_7d": 24,
-    "views_30d": 52
+    "views_7d": 25,
+    "views_30d": 53
    },
    "features": {
     "hook_type": "statement",
@@ -33163,9 +33206,9 @@
     ],
     "weekday": "sat"
    },
-   "age_days": 2079,
+   "age_days": 2080,
    "views_per_day": 0.5,
-   "lift": 6
+   "lift": 5.91
   },
   {
    "id": "yt:-wA8MG9-TTc",
@@ -33201,7 +33244,7 @@
     "topics": [],
     "weekday": "wed"
    },
-   "age_days": 1445,
+   "age_days": 1446,
    "views_per_day": 0.2,
    "lift": 0.29
   },
@@ -33239,7 +33282,7 @@
     "topics": [],
     "weekday": "tue"
    },
-   "age_days": 1446,
+   "age_days": 1447,
    "views_per_day": 0.2,
    "lift": 0.34
   },
@@ -33277,7 +33320,7 @@
     "topics": [],
     "weekday": "mon"
    },
-   "age_days": 1447,
+   "age_days": 1448,
    "views_per_day": 0.4,
    "lift": 0.54
   },
@@ -33315,7 +33358,7 @@
     "topics": [],
     "weekday": "sun"
    },
-   "age_days": 1448,
+   "age_days": 1449,
    "views_per_day": 0.5,
    "lift": 0.68
   },
@@ -33353,7 +33396,7 @@
     "topics": [],
     "weekday": "sat"
    },
-   "age_days": 1449,
+   "age_days": 1450,
    "views_per_day": 0.2,
    "lift": 0.3
   },
@@ -33391,7 +33434,7 @@
     "topics": [],
     "weekday": "fri"
    },
-   "age_days": 1450,
+   "age_days": 1451,
    "views_per_day": 0.3,
    "lift": 0.38
   },
@@ -33429,7 +33472,7 @@
     "topics": [],
     "weekday": "thu"
    },
-   "age_days": 1451,
+   "age_days": 1452,
    "views_per_day": 0.1,
    "lift": 0.14
   },
@@ -33473,7 +33516,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 390,
+   "age_days": 391,
    "views_per_day": 0.2,
    "lift": 2.26
   },
@@ -33516,7 +33559,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 404,
+   "age_days": 405,
    "views_per_day": 0.4,
    "lift": 4.55
   },
@@ -33558,7 +33601,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 418,
+   "age_days": 419,
    "views_per_day": 0.2,
    "lift": 2.66
   },
@@ -33599,7 +33642,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 431,
+   "age_days": 432,
    "views_per_day": 0.1,
    "lift": 0.92
   },
@@ -33640,7 +33683,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 467,
+   "age_days": 468,
    "views_per_day": 0.1,
    "lift": 1
   },
@@ -33681,7 +33724,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 481,
+   "age_days": 482,
    "views_per_day": 0.1,
    "lift": 1.05
   },
@@ -33722,7 +33765,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 509,
+   "age_days": 510,
    "views_per_day": 0.1,
    "lift": 0.84
   },
@@ -33764,7 +33807,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 529,
+   "age_days": 530,
    "views_per_day": 0.1,
    "lift": 0.82
   },
@@ -33806,7 +33849,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 544,
+   "age_days": 545,
    "views_per_day": 0,
    "lift": 0.42
   },
@@ -33847,7 +33890,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 620,
+   "age_days": 621,
    "views_per_day": 0.1,
    "lift": 1.13
   },
@@ -33888,7 +33931,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 656,
+   "age_days": 657,
    "views_per_day": 0.1,
    "lift": 1.08
   },
@@ -33930,7 +33973,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 675,
+   "age_days": 676,
    "views_per_day": 0.3,
    "lift": 4.45
   },
@@ -33974,7 +34017,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 698,
+   "age_days": 699,
    "views_per_day": 0.1,
    "lift": 2.39
   },
@@ -34015,7 +34058,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 717,
+   "age_days": 718,
    "views_per_day": 0.9,
    "lift": 16.37
   },
@@ -34056,7 +34099,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 733,
+   "age_days": 734,
    "views_per_day": 0.1,
    "lift": 1.45
   },
@@ -34097,7 +34140,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 746,
+   "age_days": 747,
    "views_per_day": 0,
    "lift": 0.71
   },
@@ -34139,7 +34182,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 775,
+   "age_days": 776,
    "views_per_day": 0.1,
    "lift": 2.5
   },
@@ -34180,7 +34223,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 788,
+   "age_days": 789,
    "views_per_day": 0.1,
    "lift": 1.45
   },
@@ -34221,7 +34264,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 809,
+   "age_days": 810,
    "views_per_day": 0.1,
    "lift": 2.42
   },
@@ -34263,7 +34306,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 823,
+   "age_days": 824,
    "views_per_day": 0,
    "lift": 0.79
   },
@@ -34305,7 +34348,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 844,
+   "age_days": 845,
    "views_per_day": 0,
    "lift": 0.82
   },
@@ -34347,7 +34390,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 865,
+   "age_days": 866,
    "views_per_day": 1.8,
    "lift": 41.39
   },
@@ -34388,7 +34431,7 @@
     ],
     "weekday": "wed"
    },
-   "age_days": 885,
+   "age_days": 886,
    "views_per_day": 0,
    "lift": 0.84
   },
@@ -34430,7 +34473,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 894,
+   "age_days": 895,
    "views_per_day": 0.1,
    "lift": 1.24
   },
@@ -34472,7 +34515,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 908,
+   "age_days": 909,
    "views_per_day": 0,
    "lift": 0.45
   },
@@ -34513,7 +34556,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 915,
+   "age_days": 916,
    "views_per_day": 0,
    "lift": 0.53
   },
@@ -34554,7 +34597,7 @@
     ],
     "weekday": "tue"
    },
-   "age_days": 928,
+   "age_days": 929,
    "views_per_day": 0,
    "lift": 0.55
   },
@@ -34595,7 +34638,7 @@
     ],
     "weekday": "mon"
    },
-   "age_days": 936,
+   "age_days": 937,
    "views_per_day": 0.5,
    "lift": 12.32
   }

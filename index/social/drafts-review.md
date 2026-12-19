@@ -5343,3 +5343,117 @@ why: a gentle, hopeful line for anyone post-breakup: an ending doesn't mean the 
 - [youtube] A Therapist's Advice on Teen Heartbreak #relationships #breakups
 - [instagram] A relationship that ends doesn't mean it was bad or a waste of time
 - [tiktok] an ending isn't a WASTE
+
+## ep 268 · 268. The early signs of depression NO ONE notices…
+
+### moment 1 · 0:00
+why: a clear claim up front that names the "functioning but flat" feeling, so it works with no context.
+- [youtube] doing everything right and still feeling FLAT #depression #dbt
+- [instagram] you can do everything you're supposed to and still feel like you're losing your life
+- [tiktok] maintaining vs ENGAGING with your life
+
+### moment 2 · 1:07
+why: a surprising reframe. the first things to slip are the ones quietly protecting your mental health.
+- [youtube] this is what slips FIRST in depression #depression #dbt
+- [instagram] the first things you stop doing are the ones that were holding you up
+- [tiktok] this is what slips FIRST
+
+### moment 3 · 3:42
+why: the laundry-on-the-couch example is concrete and relatable, and it shows "technically fine" versus quietly struggling.
+- [youtube] the laundry pile is a SIGNAL #depression #20s
+- [instagram] the laundry gets washed, but it never gets folded. that's worth noticing.
+- [tiktok] the laundry pile on your couch
+
+### moment 4 · 9:42
+why: a clear, useful question that separates comfort from avoidance, without telling anyone to quit their comfort show.
+- [youtube] comfort shows vs. a shrinking LIFE #depression #dbt
+- [instagram] the question isn't whether to stop rewatching the show. it's what else you still make room for.
+- [tiktok] comfort or a shrinking WORLD
+
+### moment 5 · 11:42
+why: a small, personal, specific line about tiny moments of connection (texting a friend a post) that most people never think of as a warning sign.
+- [youtube] the text you stopped SENDING #depression #20s
+- [instagram] when you stop sending your friends things that remind you of them, pay attention
+- [tiktok] you stopped sending those memes
+
+### moment 6 · 20:29
+why: a concrete tip. opposite action explained in plain words with real examples, ending in an easy way to start.
+- [youtube] opposite ACTION, explained simply #dbt #selfimprovement
+- [instagram] when you want to skip the step, do it anyway. here's why it works.
+- [tiktok] a DBT skill for low-energy days
+
+## ep 75 · 75. Amen Clinic's Dr. Jay Faber on Teenage Substance Use: Brain Impacts, Long-Term Effects, and Quitting Tips
+
+### moment 1 · 7:47
+why: a stark stat (90% smoking again at six months) that reframes relapse as expected, and he follows it with the "pick up the pieces" advice. it works on its own for anyone who has tried to quit.
+- [youtube] nicotine is the most ADDICTIVE substance #nicotine #teens
+- [instagram] why quitting nicotine takes more than one try
+- [tiktok] the truth about QUITTING nicotine
+
+### moment 2 · 9:47
+why: a plain explanation of why cravings show up out of nowhere (a smell, a place, a person), which answers "why do i still want it?" without any jargon.
+- [youtube] this is why cravings hit out of NOWHERE #addiction #brain
+- [instagram] this is why a random smell can trigger a craving
+- [tiktok] this is why cravings HIT
+
+### moment 3 · 23:06
+why: it gives a realistic alternative to "just avoid every party." the claim is that you can't escape exposure, so you learn to manage peers instead.
+- [youtube] the truth about PARTIES and not drinking #college #sobriety
+- [instagram] you can skip the drinking and still have the best night
+- [tiktok] a therapist's advice on PARTIES
+
+### moment 4 · 23:59
+why: a concrete tip, "replace it with something just as enjoyable," backed by two examples: a counselor who swims a mile and a half a day, and sadie's friend with the giant hot chocolate.
+- [youtube] just keep going with a REPLACEMENT #quitting #recovery
+- [instagram] quitting works better when you have a swap, like hot chocolate
+- [tiktok] the REPLACEMENT trick
+
+### moment 5 · 25:05
+why: two red flags that are easy to check against your own life: using to feel like yourself, and not being able to skip it for one weekend.
+- [youtube] red flags that you're using to COPE #substanceuse #teens
+- [instagram] red flags that weed or drinking has become a coping tool
+- [tiktok] red flags it's not just FUN
+
+### moment 6 · 33:33
+why: it challenges the "you can't get addicted to pot" myth with a number (only about 20% still sober after a year), then gives the two things that help: a group and a mentor.
+- [youtube] the truth about quitting WEED #marijuana #teens
+- [instagram] the truth about quitting weed, and what actually helps
+- [tiktok] the truth about quitting WEED
+
+## ep 74 · 74. Sophie Gray (Founder of DiveThru) on Diet Culture, Body Neutrality, Teenage Self-Harm, and Mental Health Education
+
+### moment 1 · 1:31
+why: a concrete, usable pep talk for any outcome you're waiting on, and it works with no context. it's the clearest dbt skill in the episode.
+- [youtube] this is NON-ATTACHMENT #dbt #mindfulness
+- [instagram] the pep talk for waiting on a grade you can't change
+- [tiktok] this is non-attachment in action
+
+### moment 2 · 12:29
+why: a clean reframe of the "snitching" fear that holds a lot of teens back from telling anyone about bullying.
+- [youtube] telling an adult isn't SNITCHING #bullying #teenmentalhealth
+- [instagram] it's not snitching. it's advocating for yourself.
+- [tiktok] not snitching, just advocating
+
+### moment 3 · 15:00
+why: sophie explains what self-harm was really about for her (control over emotional pain) with no graphic detail, which can help someone feel understood.
+- [youtube] why self-harm felt like CONTROL #selfharm #teenmentalhealth
+- [instagram] sophie on what self-harm was really about for her, and what helped
+- [tiktok] what self-harm really was for me
+
+### moment 4 · 21:21
+why: a personal line that undercuts the "get the body, get happy" promise. she got the body and was miserable, and that's what pushed her toward body neutrality.
+- [youtube] the truth about DIET culture #bodyneutrality #dietculture
+- [instagram] sophie got the body she thought would fix everything. it didn't.
+- [tiktok] i got the body. i was miserable.
+
+### moment 5 · 32:19
+why: a compassionate line on generational cycles that works for anyone frustrated with their parents. it's a relationship topic, which performs well.
+- [youtube] parents can only go as DEEP as they've gone #parents #relationships
+- [instagram] our parents could only meet us as deep as they'd met themselves
+- [tiktok] why our parents couldn't show up
+
+### moment 6 · 34:26
+why: a founder reframing rest as productive, with a permission-giving ending that fits the audience's burnout and perfectionism.
+- [youtube] rest IS productive #burnout #mentalhealth
+- [instagram] "this is me being productive because i'm resting." sophie on guilt-free downtime
+- [tiktok] resting is being productive
