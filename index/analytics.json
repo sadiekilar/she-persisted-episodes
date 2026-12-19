@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T21:54:11.168Z",
+ "generatedAt": "2026-12-19T21:56:24.482Z",
  "rule": "youtube.views counts only videos in the podcast playlist; clips (shorts) are reported separately and are never plays or downloads",
  "playlist": "PLGLC3-iJIHRQBUXr2D4FfHv7tCyn6wqyu",
  "snapshots": 44,
@@ -923,7 +923,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 19,
-    "views": 21393
+    "views": 21394
    },
    "minis": {
     "count": 0,

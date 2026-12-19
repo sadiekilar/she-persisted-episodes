@@ -5457,3 +5457,117 @@ why: a founder reframing rest as productive, with a permission-giving ending tha
 - [youtube] rest IS productive #burnout #mentalhealth
 - [instagram] "this is me being productive because i'm resting." sophie on guilt-free downtime
 - [tiktok] resting is being productive
+
+## ep 73 · 73. Victoria Garrick on Student-Athlete Mental Health, Body Image, Intuitive Eating, Vulnerability, and College Lifestyle
+
+### moment 1 · 12:17
+why: a clear, relatable claim about why athletes hide struggles, and it shows how secrecy made things worse. it works for anyone who feels they have to look strong.
+- [youtube] why athletes HIDE their anxiety #mentalhealth #athletes
+- [instagram] i thought needing help meant i was weak, so i kept it a secret
+- [tiktok] the secret that made it WORSE
+
+### moment 2 · 12:40
+why: a surprising reframe from someone who thought it couldn't happen to her. "mental health can happen to anyone" lands in about 30 seconds.
+- [youtube] this is why it CAN happen to you #depression #mentalhealth
+- [instagram] i never thought it would happen to me. outgoing, driven, athletic, and it did
+- [tiktok] this is what i got wrong
+
+### moment 3 · 20:31
+why: a plain, personal line comparing mental and physical health, followed by a clear takeaway about taking breaks. it makes a case for rest without any hype.
+- [youtube] mental health is a BREAK worth taking #mentalhealth #rest
+- [instagram] you wouldn't play on a broken leg. your mind needs the same care
+- [tiktok] your mind needs a BREAK too
+
+### moment 4 · 22:28
+why: a body image reframe. she goes from chasing "skinny" to appreciating what a strong body does, which speaks to a lot of young women.
+- [youtube] this is what my strong body taught me #bodyimage #selfacceptance
+- [instagram] i spent years thinking one body type was the only beautiful one
+- [tiktok] there is not just ONE body
+
+### moment 5 · 24:23
+why: a counterintuitive tip about binge eating. restricting is what makes you lose control, so the fix is the opposite of what people expect.
+- [youtube] the truth about BINGE eating #intuitiveeating #bodyimage
+- [instagram] if you binge, restricting may be what's keeping you stuck
+- [tiktok] why restricting backfires
+
+### moment 6 · 26:17
+why: a concrete three-step script for a food or body thought that creeps in: trust yourself, have compassion, take a breath. it can be used right away.
+- [youtube] what to do when a FOOD thought creeps in #intuitiveeating #selfcompassion
+- [instagram] when a body thought creeps in, try this three-step reset
+- [tiktok] a 3-step reset for hard thoughts
+
+## ep 72 · 72. Almost 30's Krista Williams on How Meditation Will Change Your Life, Body Acceptance, Experiencing Your Emotions, and Surviving Depression + Anxiety
+
+### moment 1 · 16:23
+why: a clean reframe that stands alone. emotions are temporary messengers, not your identity, and it's tied to how the teen brain works.
+- [youtube] you are not your EMOTIONS #emotions #mentalhealth
+- [instagram] emotions are temporary, and they're telling you something
+- [tiktok] you are not your EMOTIONS
+
+### moment 2 · 33:01
+why: a personal story with a surprise ending. krista hit her goal weight and wasn't any happier, which breaks the "if i look good i'll feel good" belief.
+- [youtube] the goal weight TRAP #bodyacceptance #mentalhealth
+- [instagram] i hit my goal weight and i was not any happier
+- [tiktok] i hit my goal weight. nothing changed
+
+### moment 3 · 21:52
+why: a simple, doable tip on trauma work. it says what healing actually asks of you without any jargon.
+- [youtube] feel it to HEAL it #trauma #healing
+- [instagram] the simplest part of trauma work is also the hardest
+- [tiktok] feel it to HEAL it
+
+### moment 4 · 39:48
+why: this reassures anyone who thinks they're bad at meditating. the point is coming back to yourself, not having a perfect session.
+- [youtube] you can't be bad at MEDITATION #meditation #mentalhealth
+- [instagram] i once meditated for 20 minutes thinking about annoying people
+- [tiktok] there's no bad way to MEDITATE
+
+### moment 5 · 9:17
+why: a vivid personal line about "the feeling" at age 10, and it names childhood loneliness in a way listeners will recognize.
+- [youtube] the feeling i had at 10 years old #depression #childhood
+- [instagram] when i was 10, i called it "the feeling"
+- [tiktok] i called it "the feeling" at 10
+
+### moment 6 · 14:14
+why: it reframes the fear of change. when you're already at the bottom, small steps feel less scary than staying where you are.
+- [youtube] why small STEPS feel less scary #depression #smallsteps
+- [instagram] when you're already at the bottom, small steps feel less scary
+- [tiktok] small STEPS when it feels this bad
+
+## ep 71 · 71. 1st Month of College DEBRIEF: Tips for Move-In, Socializing, Productivity, Studying, and more!
+
+### moment 1 · 22:36
+why: a calm counter to the "say yes to everything" advice, and it gives permission to skip the party without missing out.
+- [youtube] you don't have to say yes to EVERYTHING #college #fomo
+- [instagram] "say yes to everything" isn't the rule. you can go home early and still make friends.
+- [tiktok] you can skip the party
+
+### moment 2 · 23:32
+why: a clear reframe of FOMO, and it holds up for any group chat or party you weren't invited to.
+- [youtube] FOMO is real but it's not life or death #college #fomo
+- [instagram] FOMO is real, but missing one party won't wreck your social life.
+- [tiktok] missing one party won't ruin it
+
+### moment 3 · 24:52
+why: it names a socializing style, foundation first and friends second, that many introverted listeners will recognize in themselves.
+- [youtube] how i make friends: FOUNDATION first #socializing #introvert
+- [instagram] i build my routine first, then my friendships. that's okay if it's you too.
+- [tiktok] friends can come second
+
+### moment 4 · 25:22
+why: it's a warm, reassuring line for anyone who is lonely in their first weeks and expects to have a best friend by day two.
+- [youtube] you won't find your people in 24 HOURS #college #friendship
+- [instagram] you won't find your best friends in 24 hours, and that's totally normal.
+- [tiktok] no best friend yet? normal.
+
+### moment 5 · 10:46
+why: a concrete tip for a stressful day. It's a coping-ahead plan that works for any big event, not just move-in.
+- [youtube] cope AHEAD for move-in day #college #dbt
+- [instagram] move-in day is stressful, so plan a lunch break and a 10-minute pause.
+- [tiktok] plan your break before move-in
+
+### moment 6 · 21:01
+why: the advice is for parents and friends, which makes it easy to share. It also gives college kids words for "i love you, i'm just tired."
+- [youtube] how to support someone at COLLEGE (from a freshman) #college #family
+- [instagram] to the people who love a freshman: check in, but give them space.
+- [tiktok] send this to your parents
