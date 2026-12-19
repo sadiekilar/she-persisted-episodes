@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T21:56:25.314Z",
+ "generatedAt": "2026-12-19T22:23:21.701Z",
  "note": "lift = views / median views of settled posts (14+ days old) of the same platform and kind. Values are medians of lift across posts with that feature; n is the number of posts. Read patterns only where n is 8 or more.",
  "baselines": {
   "youtube:episode": {
@@ -691,12 +691,12 @@
      },
      "high school": {
       "n": 1,
-      "median_lift": 3.4,
+      "median_lift": 3.39,
       "share_above_1": 100
      },
      "therapy": {
       "n": 1,
-      "median_lift": 3.4,
+      "median_lift": 3.39,
       "share_above_1": 100
      },
      "adhd": {
@@ -829,7 +829,7 @@
      "episode": 228,
      "hook": "228. dr. angela duckworth on how to be gritty + set yourself up for SUCCESS!",
      "lift": 55,
-     "views": 8938,
+     "views": 8937,
      "published": "2025-08-17",
      "hook_type": "statement"
     },
@@ -846,8 +846,8 @@
      "id": "yt:I1sqLxG8BTQ",
      "episode": 220,
      "hook": "220. how to succeed as a psychology major (& what we wish we knew sooner)",
-     "lift": 30.85,
-     "views": 5013,
+     "lift": 30.87,
+     "views": 5016,
      "published": "2025-05-13",
      "hook_type": "statement"
     },
@@ -864,8 +864,8 @@
      "id": "yt:d9ffkCTrPpE",
      "episode": 198,
      "hook": "198. Chrysalis School Montana: My Troubled Teen Industry Experience",
-     "lift": 22.65,
-     "views": 3681,
+     "lift": 22.66,
+     "views": 3683,
      "published": "2024-08-18",
      "hook_type": "statement"
     },

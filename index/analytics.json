@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T21:56:24.482Z",
+ "generatedAt": "2026-12-19T22:23:21.111Z",
  "rule": "youtube.views counts only videos in the podcast playlist; clips (shorts) are reported separately and are never plays or downloads",
  "playlist": "PLGLC3-iJIHRQBUXr2D4FfHv7tCyn6wqyu",
  "snapshots": 44,

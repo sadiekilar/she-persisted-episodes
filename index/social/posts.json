@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T21:56:25.285Z",
+ "generatedAt": "2026-12-19T22:23:21.672Z",
  "snapshots": 44,
  "posts": 829,
  "with_stats": 829,
@@ -615,10 +615,10 @@
    "first_seen": "2026-11-21",
    "stats": {
     "as_of": "2026-12-19",
-    "views": 552,
+    "views": 551,
     "likes": 10,
     "comments": 0,
-    "views_7d": 127,
+    "views_7d": 126,
     "views_30d": null
    },
    "features": {
@@ -644,7 +644,7 @@
    },
    "age_days": 29,
    "views_per_day": 19,
-   "lift": 3.4
+   "lift": 3.39
   },
   {
    "id": "yt:YkRgBy_GL5Y",
@@ -11534,11 +11534,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-19",
-    "views": 8938,
+    "views": 8937,
     "likes": 183,
     "comments": 7,
-    "views_7d": 249,
-    "views_30d": 387
+    "views_7d": 248,
+    "views_30d": 386
    },
    "features": {
     "hook_type": "statement",
@@ -11866,11 +11866,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-19",
-    "views": 5013,
+    "views": 5016,
     "likes": 133,
     "comments": 3,
-    "views_7d": 738,
-    "views_30d": 1156
+    "views_7d": 741,
+    "views_30d": 1159
    },
    "features": {
     "hook_type": "statement",
@@ -11890,7 +11890,7 @@
    },
    "age_days": 586,
    "views_per_day": 8.6,
-   "lift": 30.85
+   "lift": 30.87
   },
   {
    "id": "yt:wz3i2CM238k",
@@ -12800,11 +12800,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-19",
-    "views": 3681,
+    "views": 3683,
     "likes": 66,
     "comments": 12,
-    "views_7d": 139,
-    "views_30d": 207
+    "views_7d": 141,
+    "views_30d": 209
    },
    "features": {
     "hook_type": "statement",
@@ -12823,7 +12823,7 @@
    },
    "age_days": 854,
    "views_per_day": 4.3,
-   "lift": 22.65
+   "lift": 22.66
   },
   {
    "id": "yt:YnrQOydrUpU",

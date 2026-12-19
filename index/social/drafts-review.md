@@ -5571,3 +5571,117 @@ why: the advice is for parents and friends, which makes it easy to share. It als
 - [youtube] how to support someone at COLLEGE (from a freshman) #college #family
 - [instagram] to the people who love a freshman: check in, but give them space.
 - [tiktok] send this to your parents
+
+## ep 69 · 69. Navigating Anxiety as a Teenager: Coping Skills, Listener Q+A, Personal Experiences, and More
+
+### moment 1 · 10:20
+why: gives a clear definition of anxiety as a survival signal, then draws the line between a valid feeling and a response that's bigger than the threat. it works as a standalone explainer, and the "feeling is valid, intensity isn't justified" idea is easy to repeat.
+- [youtube] ANXIETY 101: feeling it vs having it #anxiety #teenmentalhealth
+- [instagram] anxiety isn't the problem. the size of the alarm is.
+- [tiktok] ANXIETY 101
+
+### moment 2 · 14:41
+why: the "saber-toothed tiger level fear over an assignment" image and the final exam comparison give listeners a way to explain anxiety to parents and teachers, which is useful to forward.
+- [youtube] how to explain ANXIETY to your parents #anxiety #mentalhealth
+- [instagram] when your brain treats a due date like a saber-toothed tiger
+- [tiktok] explain anxiety to your parents
+
+### moment 3 · 22:00
+why: a concrete in-the-moment tip. it starts with the STOP skill and gives permission to do just one small thing, like a breath or a sip of water, instead of everything.
+- [youtube] what to do in a PANIC attack #panicattack #dbt
+- [instagram] you don't need all the skills. one breath counts.
+- [tiktok] if you only do ONE thing
+
+### moment 4 · 24:34
+why: radical acceptance as a reframe. fighting a panic attack adds distress, and saying "i'm having a panic attack right now" is what lets you cope with it.
+- [youtube] why fighting panic makes it WORSE #anxiety #radicalacceptance
+- [instagram] telling yourself "i'm fine" mid-panic can make it louder.
+- [tiktok] stop fighting the panic
+
+### moment 5 · 26:26
+why: a personal line from sadie about sobbing on the street freshman year, followed by why going outside worked. it's vulnerable, specific and relatable.
+- [youtube] what a panic attack at school looked like for me #anxiety #panicattack
+- [instagram] freshman year, i sobbed on the street. going outside helped.
+- [tiktok] my panic attacks at school
+
+### moment 6 · 34:13
+why: a how-to for helping a friend, with the mock trial story. hand them the coping skill, keep your voice calm, and don't ask questions yet. it's something a listener can use the same day.
+- [youtube] how to help a friend in a PANIC attack #panicattack #friendship
+- [instagram] when a friend panics, don't ask what happened. hand them cold water.
+- [tiktok] help a friend having panic
+
+## ep 68 · 68. How Our Mental + Physical Health Are Connected feat. Laura Martin
+
+### moment 1 · 7:37
+why: a clear, surprising explanation of why depression and anxiety show up as digestion and period problems, and it makes sense of symptoms many listeners have lived through.
+- [youtube] why ANXIETY hits your stomach #gutbrain #anxiety
+- [instagram] when your body is in survival mode, digestion and hormones are the first things to shut down
+- [tiktok] why your STOMACH reacts to stress
+
+### moment 2 · 12:22
+why: a concrete, relatable contrast between depression and anxiety in the gut, anchored by the "speech day bathroom run" example almost everyone has felt.
+- [youtube] depression vs ANXIETY in the body #mentalhealth #depression
+- [instagram] why you have to run to the bathroom before a speech, and what it says about anxiety
+- [tiktok] why nerves send you to the BATHROOM
+
+### moment 3 · 20:00
+why: a personal reframe built on a simple test: you'd rush your little sister to the best care, so why do you tell yourself to tough it out?
+- [youtube] if it were your sister, what would you do? #selfcompassion #depression
+- [instagram] you would never tell your little sister to "just tough it out" when she's in pain
+- [tiktok] you'd never tell her to TOUGH it out
+
+### moment 4 · 25:46
+why: it reframes the hard truth that nobody can heal you, then turns it into something hopeful: you can have a lot of people in your corner without being alone.
+- [youtube] why healing is on YOU, but not alone #healing #depression
+- [instagram] no one can do your healing for you, and that doesn't mean you're alone
+- [tiktok] no one can heal FOR you, but you're not alone
+
+### moment 5 · 31:55
+why: a concrete tip for steadying mood through blood sugar, with a clear, doable routine: a balanced breakfast, then eating every three to four hours.
+- [youtube] eat this way when your mood feels off #bloodsugar #anxiety
+- [instagram] a steadier mood can start with breakfast and eating every three to four hours
+- [tiktok] the BREAKFAST rule for steadier mood
+
+### moment 6 · 35:53
+why: a small, doable tip for anyone who over-plans and then avoids everything: start with one tiny habit and give it a full 63 days.
+- [youtube] start with ONE tiny habit, not a huge plan #habits #anxiety
+- [instagram] if you have no habits yet, start by making your bed for 63 days
+- [tiktok] start with just making your BED
+
+## ep 67 · 67. High School RECAP
+
+### moment 1 · 11:34
+why: a calm, permission-giving reframe for stressed students. it names the fear (one grade, one quiz) and answers it with her own missed semester and bad calculus grade.
+- [youtube] high school is not the END of anything #teenstress #highschool
+- [instagram] i missed a semester and a bad calc grade, and i still got into college
+- [tiktok] this quiz won't decide your FUTURE
+
+### moment 2 · 12:45
+why: it redefines a "successful" high school in one line anyone can use, and it works with no context from the episode.
+- [youtube] what a SUCCESSFUL high school means #highschool #mentalhealth
+- [instagram] it's not your grades or your GPA. it's whether you can look back and feel proud.
+- [tiktok] this is a successful HIGH SCHOOL
+
+### moment 3 · 13:29
+why: it reframes getting help as easier now than later, which speaks to a teen who is unsure about asking her parents for support.
+- [youtube] why high school is the BEST time to get help #teenmentalhealth #therapy
+- [instagram] if you're wondering whether to ask for support, here's why now is a good time
+- [tiktok] why NOW is the time to get help
+
+### moment 4 · 1:54
+why: this is a concrete, usable skill. cope ahead is easy to try before the first day of school or any stressful event.
+- [youtube] cope ahead 101 #dbt #copingskills
+- [instagram] how to plan for a stressful day before it happens, one DBT skill
+- [tiktok] this is how to COPE AHEAD
+
+### moment 5 · 4:42
+why: it challenges the idea that therapy is something you "graduate" from, and it describes what therapy can look like later on. that is a surprising take for her audience.
+- [youtube] do you ever "graduate" from THERAPY? #therapy #mentalhealth
+- [instagram] therapy isn't a before and after. for some people it's just where they check in.
+- [tiktok] you don't have to "finish" THERAPY
+
+### moment 6 · 20:50
+why: it's a direct tip on choosing activities, and it gives a different answer from the usual advice to pad a college resume.
+- [youtube] stop joining clubs for your RESUME #highschool #collegeprep
+- [instagram] a club you love will say more to colleges than one you tolerate for the resume
+- [tiktok] pick the club that gives you ENERGY
