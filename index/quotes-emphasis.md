@@ -2,7 +2,7 @@
 
 254 approved quotes. Capitalise the words to emphasise (2 to 5 words, one phrase), commit, and the next refresh shows them upright in CAPS; the rest of the quote stays lowercase italic. A line with no CAPS shows the whole quote in italic. Don't change the words themselves here; edit the quote on the episode instead.
 
-- 268: Maintaining your mental health isn't only about reducing negative emotions. It's also about increasing the positive ones.
+- 268: maintaining your mental health isn't ONLY about REDUCING negative emotions. it's also about INCREASING the positive ones.
 - 267: PROCRASTINATION really is an EMOTION REGULATION problem.
 - 266: LOOKING adjusted and FEELING adjusted are not the SAME THING.
 - 265: the squeaky wheel gets the grease, so it’s the kid who has ESCALATED their cries for DISTRESS that finally gets taken SERIOUSLY because families are BUSY, HECTIC, and STRAINED a lot of the time
