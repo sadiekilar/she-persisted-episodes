@@ -5799,3 +5799,117 @@ why: a funny, relatable story about failing a drama club audition three times, w
 - [youtube] I Failed the Audition THREE Times | Ep. 63 Rae Fung #rejection #selfimprovement
 - [instagram] i auditioned for drama club three times and failed. it's why i became a speaker
 - [tiktok] rejection REDIRECTED my whole path
+
+## ep 62 · 62. The Evolution of the Treatment Industry, Navigating Adolescent Addiction, and the Compassionate Care Model feat. Evan Haines
+
+### moment 1 · 10:17
+why: a personal, vulnerable line about losing his mom at 14 and shutting down. it needs no setup and speaks to anyone who has numbed grief. (trim to about 10:17–11:46, content warning: suicide.)
+- [youtube] I Shut Down: Grief at 14 #grief #addiction
+- [instagram] he was 14 when he lost his mom, and he didn't cry for 20 years
+- [tiktok] the day he stopped crying
+
+### moment 2 · 15:00
+why: a concrete tip for anyone who tried a meeting or group once and felt like it wasn't for them. it's short, practical and encouraging.
+- [youtube] Keep LOOKING for Your People #recovery #community
+- [instagram] if the first group doesn't feel right, don't quit. keep looking.
+- [tiktok] it took 5 years to find my people
+
+### moment 3 · 21:55
+why: the reframe of relief at finally having a word for what was happening. it speaks to anyone who has been waiting for a name for their struggle.
+- [youtube] the Relief of a LABEL #addiction #mentalhealth
+- [instagram] "i was relieved. i finally had a word for it."
+- [tiktok] when a diagnosis feels like relief
+
+### moment 4 · 29:05
+why: a sharp, clear claim about who gets treated with punishment and control. it ties into the troubled teen industry, which is a strong topic for the show.
+- [youtube] Troubled Teen Industry: 10,000 KIDS #troubledteenindustry #mentalhealth
+- [instagram] there are about 10,000 kids in troubled teen programs right now
+- [tiktok] legally kidnapped as a teen
+
+### moment 5 · 48:46
+why: a clear reframe on adolescent treatment. a teenager who is rebellious isn't broken, which gives teens a line they can hold onto.
+- [youtube] Teen Rebellion Is NORMAL #teens #mentalhealth
+- [instagram] you're a teenager. you did nothing wrong. that's the point.
+- [tiktok] normal teen rebellion isn't a disorder
+
+### moment 6 · 55:23
+why: a plain account of how wilderness therapy actually works, plus the idea that consent and choice are what's missing. it builds on the troubled teen topic that does well.
+- [youtube] Wilderness Therapy, Explained #troubledteenindustry #therapy
+- [instagram] taken at night, no contact for weeks. he says it should be illegal.
+- [tiktok] what wilderness therapy really is
+
+## ep 61 · 61. Bite Sized Mindfulness for Adolescents feat. Kira Willey
+
+### moment 1 · 24:55
+why: three 30-second tools a listener can use right now, and the STOP acronym is easy to save and repeat.
+- [youtube] a STOP break for when you're SPIRALING (under 70 chars) #mindfulness #anxiety
+- [instagram] the 4-letter break that calms a racing mind in 30 seconds
+- [tiktok] the STOP break for a spiraling mind
+
+### moment 2 · 22:30
+why: a clear science explanation of why a few slow breaths calm the brain's alarm system, with no jargon.
+- [youtube] why a few slow breaths calm your AMYGDALA #mindfulness #anxiety
+- [instagram] it only takes a handful of slow breaths to tell your brain you're safe
+- [tiktok] how breathing tells your brain you're safe
+
+### moment 3 · 35:20
+why: reframes stress as a brain doing its job, not something being "wrong with you," which speaks straight to teens who feel broken.
+- [youtube] there's nothing WRONG with you, it's your lizard brain #anxiety #teenmentalhealth
+- [instagram] "there's nothing wrong with you." this is what your brain is doing when you stress
+- [tiktok] nothing is wrong with you. it's your amygdala
+
+### moment 4 · 41:18
+why: a relatable, non-preachy line about scrolling and losing track of your body, plus a simple fix (a reminder alarm).
+- [youtube] a mindfulness alarm for your SCROLLING habit #socialmedia #mindfulness
+- [instagram] you've been scrolling for an hour and didn't even mean to. try this
+- [tiktok] set an alarm to check in mid-scroll
+
+### moment 5 · 14:34
+why: a personal, comforting line from sadie for anyone who feels stuck in recovery, and it stands alone as an idea.
+- [youtube] when recovery feels STUCK: impermanence is on your side #depression #healing
+- [instagram] "impermanence will be on your side." what i tell myself on the hardest days
+- [tiktok] when you've tried and nothing changes
+
+### moment 6 · 4:22
+why: a concrete three-step method for building self-discipline from sadie's own therapy session, usable for any habit.
+- [youtube] self-DISCIPLINE: a therapist's 3-step method #selfimprovement #habits
+- [instagram] my therapist's 3 steps for building self-discipline, for any habit you want
+- [tiktok] a therapist's 3 steps to self-discipline
+
+## ep 60 · 60. Vulnerability, Relatability, and Empowerment feat. Zachery Dereniowski
+
+### moment 1 · 0:28
+why: a clear claim that travels on its own: people want to be heard, not fixed, and anyone can do that.
+- [youtube] people want you to LISTEN, not fix it (39 chars, then hashtags) #relationships #support
+- [instagram] most people don't want answers. they want someone to listen and validate.
+- [tiktok] they don't want a fix, they want LISTENING
+
+### moment 2 · 21:58
+why: a concrete, surprising tip for talking to someone who shuts down: parallel processing, like scrolling your phone so she keeps talking.
+- [youtube] why I scroll my phone while my sister talks #relationships #communication
+- [instagram] if i stare at you, you'll stop talking. a weirdly good way to listen.
+- [tiktok] the PARALLEL listening trick
+
+### moment 3 · 25:00
+why: a tip anyone can use today: set a 30-minute timer to feel your feelings fully, then do one small thing to move on.
+- [youtube] feel it for 30 minutes, then move on #depression #selfimprovement
+- [instagram] set an alarm, cry on purpose, then wash your face. the micro goal method.
+- [tiktok] the 30-minute MICRO goal rule
+
+### moment 4 · 18:01
+why: a concrete anxiety tool. your three looping thoughts are not 300, and writing the worst case shrinks it.
+- [youtube] you don't have 300 thoughts, just THREE #anxiety #journaling
+- [instagram] your overthinking is probably 3 thoughts on repeat. write them down.
+- [tiktok] overthinking is just 3 thoughts
+
+### moment 5 · 10:17
+why: a personal reframe from sadie: telling yourself "this will be hard and get easier" beats "i should be able to do this."
+- [youtube] stop saying "other people can get up early" #selfimprovement #habits
+- [instagram] i stopped asking why it's so hard and started saying "this is hard, and it gets easier."
+- [tiktok] validate the HARD part first
+
+### moment 6 · 29:00
+why: a vulnerable personal line about why the first ask for help is hardest: it makes everything real, and it isn't weakness.
+- [youtube] the hardest thing i ever did was ask for help #anxiety #depression
+- [instagram] asking for help meant it was real. it also meant i had people in my corner.
+- [tiktok] asking for help is not WEAK

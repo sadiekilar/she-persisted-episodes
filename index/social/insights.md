@@ -4,41 +4,39 @@ Generated 2026-12-20 from index/social/posts.json. lift = views / median views o
 
 ## playbook (Claude's read of the numbers)
 
-**what travels**
-
-- **short hooks (≤6 words).** n=67, lift 0.94 vs 0.44 for medium and 0.15 for long (n=107). shorts of 12+ words are the clearest drag. example: "THIS is Your Number One Goal in College Apps" is long, so aim for the short end.
-- **exactly one CAPS word.** n=210, lift 0.80, against 0.19–0.29 for zero, two, three or more. one word of emphasis works, a pile of them doesn't. example: "how our CHILDHOOD affects our current emotions" (2.62).
-- **no number in a short hook.** n=217, lift 1.00 vs 0.18 with a number (n=372). "this is" openers are the best hook type at n=14, lift 1.29, with 79% above baseline.
-- **1–2 hashtags on shorts.** n=222, lift 1.00 vs 0.17 with none (n=367).
-- **topics on shorts.** social media (n=34, 1.10), troubled teen industry (n=28, 1.00), depression (n=122, 0.83), relationships (n=133, 0.82), dbt (n=127, 0.79). example: "A Therapist's Advice on BOUNDARIES" (2.54).
-- **episodes: topic and curiosity titles.** troubled teen industry (n=11, 1.25) beats the baseline. example: "198. Chrysalis School Montana: My Troubled Teen Industry Experience" (22.66). "i wish i knew" and numbered lists look strong but n=4 each, so that's thin.
-- **minis with a number.** n=7, lift 4.45, though this is under 8 and thin. example: "MINI: 5 Ways to Form a SECURE ATTACHMENT in 5 Mins!" (16.37).
+**what travels** (shorts, where the sample is biggest; baseline median is 991 views)
+- short hooks, 6 words or fewer: n=67, lift 0.94, vs 0.44 for medium and 0.15 for long. "ANXIETY 101 | Ep. 120 SOLO EP" hit 2.47.
+- exactly ONE caps word: n=210, lift 0.80. zero caps is 0.29 (n=193) and two is 0.19 (n=92). "how our CHILDHOOD affects our current emotions" hit 2.62.
+- "this is" openers: n=14, lift 1.29, 79% beat baseline. none are in the top list, so the sample is small.
+- relationship and boundary topics: relationships n=133, lift 0.82. "Red Flags That You Don't Have Enough BOUNDARIES" hit 2.55.
+- social media (n=34, 1.10), sadie recommends (n=27, 1.07) and troubled teen industry (n=28, 1.00) all beat the other topics. depression (n=122, 0.83) and dbt (n=127, 0.79) also do well.
+- 1–2 hashtags: n=222, lift 1.00 vs 0.17 with none (n=367). no number in the hook: n=217, lift 1.00 vs 0.18 (n=372). both could be confounded by era or episode numbers in titles, so treat them as leads.
 
 **what sinks**
+- long hooks, 12+ words: n=107, lift 0.15, and only 8% beat baseline.
+- 3+ caps words: about 0.25 (n=94). "THIS 1 THING PREDICTS YOUR THERAPY SUCCESS?!" got 10 views.
+- trauma (n=29, 0.08), body image (n=34, 0.19), anxiety (n=47, 0.22) and college (n=68, 0.27) all trail.
+- "how to" (n=33, 0.28) and "you / your" (n=89, 0.34) hooks also lag.
 
-- **long shorts (12+ words).** n=107, lift 0.15, only 8% above 1.
-- **numbers and no hashtags on shorts.** lift 0.18 and 0.17.
-- **"watch this if", "stop / never", "how to".** "how to" is n=33 at 0.28. the other two are n=7 and n=6, so thin.
-- **anxiety, trauma, body image, college shorts.** n=29–68, lifts 0.08–0.27. example: "EXTERNAL FACTORS IMPACTING SLEEP?" (0.01).
+full episodes and minis are too thin to read. episode n is small per feature, and minis have n≤8 for most features, so no pattern is claimed there.
 
 **phrasings to reuse**
-
-- this is ___
-- a therapist's advice on ___
-- how our ___ affects our emotions
-- red flags that you don't have enough ___
 - ___ 101
-- what if part of you doesn't want ___?
-- how to help someone who ___ (without making it worse)
-- why your ___ can be so lonely
-- ___ is more common than you think
+- how our ___ affects our current emotions
+- red flags that you don't have enough ___
+- a therapist's advice on ___
+- teen ___ needs
+- the problem of ___ in therapy
+- ___'s advice for teens
+- this is what ___ sounds like
+- just keep going: on ___
+- ___ in treatment: what it's really like
 
-**how sadie edits**
-
-- **she drops the hashtags from the hook text.** nearly every draft had two hashtags, and none of the posted titles do.
-- **she lengthens and labels.** drafts are short and punchy, while posted titles are often longer with "| She Persisted Ep. ___" and the guest name. this runs against the short-hook lift, so test it.
-- **she uses topic-forward framings.** "this is why…" drafts became "Are You Consistently in BAD Relationships?!" and "what your procrastination REALLY means about you".
-- **she keeps CAPS on one word** and adds "?!" or "!!" often, and uses "MINI:" with "5 mins" on minis.
+**how sadie edits** (41 logged edits, every draft changed, similarity 0.45–0.72)
+- she drops the "this is…" opener and the hashtags, even though "this is" openers and 1–2 hashtags both lift in the data. worth testing whether keeping them helps.
+- she rewrites toward titles and direct questions, often adding the guest tag, like "Are You Consistently in BAD Relationships?! | She Persisted Ep. 177". these run longer than the winning short hooks.
+- she almost always puts one or two words in CAPS, which fits the one-caps-word win.
+- minis get a "MINI:" prefix and a "5 ways / 5 mins" format. mini numbered hooks are n=3, so that's too thin to judge.
 
 ## youtube:short (589 posts with a lift; baseline 991 views)
 
@@ -190,7 +188,7 @@ Generated 2026-12-20 from index/social/posts.json. lift = views / median views o
 | --- | ---: | ---: | ---: |
 | i wish i knew | 4 | 1.85 | 75% |
 | numbered list | 4 | 1.48 | 50% |
-| statement | 113 | 0.73 | 41% |
+| statement | 113 | 0.74 | 41% |
 | question | 15 | 0.57 | 33% |
 | you / your | 66 | 0.55 | 26% |
 | the truth / secret | 3 | 0.55 | 33% |
@@ -256,7 +254,7 @@ Generated 2026-12-20 from index/social/posts.json. lift = views / median views o
 
 | value | n | median lift | above baseline |
 | --- | ---: | ---: | ---: |
-| sadie recommends | 3 | 34.41 | 100% |
+| sadie recommends | 3 | 34.44 | 100% |
 | adhd | 5 | 2.73 | 80% |
 | troubled teen industry | 11 | 1.25 | 64% |
 | trauma | 17 | 1.1 | 53% |
@@ -288,13 +286,13 @@ Generated 2026-12-20 from index/social/posts.json. lift = views / median views o
 
 **top posts**
 
-- 55× · 8938 views · ep 228 · 228. dr. angela duckworth on how to be gritty + set yourself up for SUCCESS!
-- 34.41× · 5591 views · ep 261 · 261. what if part of you doesn’t want to get better? (feat. dr. blaise aguirre)
-- 30.87× · 5016 views · ep 220 · 220. how to succeed as a psychology major (& what we wish we knew sooner)
-- 23.2× · 3770 views · ep 96 · 96. Eileen Kelly on DBT at McLean, Her Treatment Takeaways, + the Day-to-Day of Living in a Mental Hosptial
-- 22.66× · 3683 views · ep 198 · 198. Chrysalis School Montana: My Troubled Teen Industry Experience
-- 20.65× · 3356 views · ep 197 · 197. Life After The Program feat. Netflix Director & TTI Survivor Katherine Kubler
-- 19.63× · 3190 views · ep 254 · 254. how to help someone who doesn’t want help (without making it worse)
+- 55.03× · 8943 views · ep 228 · 228. dr. angela duckworth on how to be gritty + set yourself up for SUCCESS!
+- 34.44× · 5596 views · ep 261 · 261. what if part of you doesn’t want to get better? (feat. dr. blaise aguirre)
+- 30.94× · 5027 views · ep 220 · 220. how to succeed as a psychology major (& what we wish we knew sooner)
+- 23.22× · 3773 views · ep 96 · 96. Eileen Kelly on DBT at McLean, Her Treatment Takeaways, + the Day-to-Day of Living in a Mental Hosptial
+- 22.67× · 3684 views · ep 198 · 198. Chrysalis School Montana: My Troubled Teen Industry Experience
+- 20.68× · 3360 views · ep 197 · 197. Life After The Program feat. Netflix Director & TTI Survivor Katherine Kubler
+- 19.71× · 3203 views · ep 254 · 254. how to help someone who doesn’t want help (without making it worse)
 - 7.79× · 1266 views · ep 77 · 77. Dr. Kojo Sarfo on ADHD in Women: Presentations, Diagnosis, and Treatment
 - 7.61× · 1236 views · ep 211 · 211. grit (I took angela duckworth's class at upenn)
 - 6.87× · 1116 views · ep 86 · 86. The Teenage Girl's Guide to Increasing Confidence, Self-Esteem, and Self-Love feat. The Teen Life Coach, Sami Halvorsen
