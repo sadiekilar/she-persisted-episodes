@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T22:23:21.701Z",
+ "generatedAt": "2026-12-20T01:52:12.216Z",
  "note": "lift = views / median views of settled posts (14+ days old) of the same platform and kind. Values are medians of lift across posts with that feature; n is the number of posts. Read patterns only where n is 8 or more.",
  "baselines": {
   "youtube:episode": {
@@ -691,12 +691,12 @@
      },
      "high school": {
       "n": 1,
-      "median_lift": 3.39,
+      "median_lift": 3.4,
       "share_above_1": 100
      },
      "therapy": {
       "n": 1,
-      "median_lift": 3.39,
+      "median_lift": 3.4,
       "share_above_1": 100
      },
      "adhd": {
@@ -829,7 +829,7 @@
      "episode": 228,
      "hook": "228. dr. angela duckworth on how to be gritty + set yourself up for SUCCESS!",
      "lift": 55,
-     "views": 8937,
+     "views": 8938,
      "published": "2025-08-17",
      "hook_type": "statement"
     },
@@ -855,8 +855,8 @@
      "id": "yt:2QpD5ZiqxpM",
      "episode": 96,
      "hook": "96. Eileen Kelly on DBT at McLean, Her Treatment Takeaways, + the Day-to-Day of Living in a Mental Hosptial",
-     "lift": 23.19,
-     "views": 3769,
+     "lift": 23.2,
+     "views": 3770,
      "published": "2022-04-21",
      "hook_type": "statement"
     },
@@ -882,8 +882,8 @@
      "id": "yt:_oLo33Ndc7Q",
      "episode": 254,
      "hook": "254. how to help someone who doesn’t want help (without making it worse)",
-     "lift": 19.61,
-     "views": 3187,
+     "lift": 19.63,
+     "views": 3190,
      "published": "2026-04-04",
      "hook_type": "statement"
     },

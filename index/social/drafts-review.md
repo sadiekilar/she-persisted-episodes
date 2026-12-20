@@ -5685,3 +5685,117 @@ why: it's a direct tip on choosing activities, and it gives a different answer f
 - [youtube] stop joining clubs for your RESUME #highschool #collegeprep
 - [instagram] a club you love will say more to colleges than one you tolerate for the resume
 - [tiktok] pick the club that gives you ENERGY
+
+## ep 66 · 66. Alexis Haines on Teenage Addiction, Childhood Trauma, and Taking Radical Accountability Over Your Healing
+
+### moment 1 · 2:16
+why: a clean reframe that works cold: the substance was never the root problem, and it names the pain underneath in under a minute.
+- [youtube] This is Why Drugs Were NEVER the Problem #addiction #healing
+- [instagram] before the drugs, there was already a problem, and most people skip that part
+- [tiktok] the drugs were never the PROBLEM
+
+### moment 2 · 6:45
+why: a personal line that flips the usual "drugs ruined your life" story into "pain came first, then a temporary fix."
+- [youtube] This is How Pain Comes BEFORE Addiction #addiction #trauma
+- [instagram] my life was bad, and THEN i found drugs. here's why that order matters
+- [tiktok] pain came first, not the drugs
+
+### moment 3 · 10:32
+why: a plain claim about willpower that takes shame off anyone who has tried to quit and couldn't.
+- [youtube] Addiction is Not a Matter of WILLPOWER #addiction #recovery
+- [instagram] i had the will. i wanted to stop. i just couldn't, and that's not a character flaw
+- [tiktok] it was never about willpower
+
+### moment 4 · 18:57
+why: a concrete reframe for parents and anyone who has been "the problem kid." it asks why someone's pain bothers us so much, and it travels without any context.
+- [youtube] Why Does Someone Else's Pain Bother You SO Much? #family #healing
+- [instagram] why is this person's behavior bothering us so much? ask yourself that first
+- [tiktok] why does their pain bother YOU?
+
+### moment 5 · 20:41
+why: a direct, quotable line on conditional love and what actually makes someone feel safe enough to open up.
+- [youtube] This is the Most Powerful Motivator to Heal #love #trauma
+- [instagram] there is no greater motivator than feeling unconditionally loved
+- [tiktok] this is the strongest motivator to heal
+
+### moment 6 · 34:36
+why: the ace score explained simply, with the hopeful twist that resilience offsets it. a strong save-and-share moment.
+- [youtube] How Childhood Trauma Affects Your Health: RESILIENCE #aces #trauma
+- [instagram] my ace score is a 9 out of 10. here's what actually changed the outcome
+- [tiktok] high ace score? resilience MATTERS
+
+## ep 65 · 65. Therapy 101: Your Guide to Teen Treatment feat. Lindsay Fleming LPC
+
+### moment 1 · 33:09
+why: it takes away the fear of a first session in one line. "the first session is very boring" is a reassuring claim that works with no context.
+- [youtube] The First Therapy Session Is BORING (Good News) #therapy #teens
+- [instagram] the first therapy session is BORING, and that's a good thing
+- [tiktok] the first session is BORING
+
+### moment 2 · 18:11
+why: it reframes how to choose a therapist. fit matters more than the letters after their name, which clears up a confusing and overwhelming step.
+- [youtube] How to Find a THERAPIST (Ignore the Letters) #therapy #teenmentalhealth
+- [instagram] worry less about the letters after a therapist's name. look for fit
+- [tiktok] ignore the letters after their name
+
+### moment 3 · 48:05
+why: it's a concrete, usable tip with a time frame (3–5 sessions) plus the red flags that mean it's time to move on.
+- [youtube] Red Flags Your Therapist Isn't a Good FIT #therapy #redflags
+- [instagram] red flags your therapist isn't a good fit, and when to move on
+- [tiktok] when to leave a therapist
+
+### moment 4 · 49:39
+why: a script for the thing everyone dreads. it makes breaking up with a therapist feel small and doable.
+- [youtube] How to Break Up With Your THERAPIST (Exact Words) #therapy #boundaries
+- [instagram] how to break up with your therapist, in a few kind sentences
+- [tiktok] the email to quit your therapist
+
+### moment 5 · 43:49
+why: it answers the biggest fear teens have about privacy, whether parents will find out what they say in session, and gives a practical plan for it.
+- [youtube] A Therapist's Advice on PRIVACY From Your Parents #therapy #privacy
+- [instagram] will your therapist tell your parents? here's what the rules really say
+- [tiktok] what your therapist can tell parents
+
+### moment 6 · 29:09
+why: it's a personal line from sadie that directly calms the school-and-treatment fear. she took a semester off for residential treatment and is still headed to penn.
+- [youtube] I Took a Semester Off for TREATMENT and Still Got Into Penn #mentalhealth #teens
+- [instagram] i took a semester off for treatment. i'm still going to penn
+- [tiktok] treatment did NOT ruin my future
+
+## ep 63 · 63. Overcoming Stagefright, Finding Your Voice, and Networking 101 feat. Rae Fung
+
+### moment 1 · 14:37
+why: one tip anyone can try today, and it works as a full idea in under 40 seconds. it turns passive scrolling into finding your own opinions.
+- [youtube] Find Your Own OPINION | Ep. 63 Rae Fung #publicspeaking #findyourvoice
+- [instagram] ask yourself one question about everything you scroll, watch, or read
+- [tiktok] the question that builds your VOICE
+
+### moment 2 · 22:59
+why: it reframes fear as a story we've dramatized, then gives the exact questions to ask. the tip works without the episode.
+- [youtube] Your Fear Is a Dramatic STORY | Ep. 63 Rae Fung #stagefright #anxiety
+- [instagram] the fear in your head is a 10x dramatic hollywood movie that won't happen
+- [tiktok] your fear is a MOVIE, not facts
+
+### moment 3 · 7:08
+why: a vulnerable personal story about comparison and body image, and it leads straight into the idea that there's only one of you.
+- [youtube] Stop Comparing Yourself to OTHERS | Ep. 63 Rae Fung #selfesteem #findyourvoice
+- [instagram] i hated how i looked so much that i avoided the mirror. here's what changed
+- [tiktok] there's only ONE of you
+
+### moment 4 · 41:57
+why: it solves the "i have nothing to offer" fear that makes networking feel awful, with a simple method you can use right away.
+- [youtube] Networking 101 for People Who Feel STUCK | Ep. 63 Rae Fung #networking #career
+- [instagram] you feel like you have nothing to offer in networking. here's how to find out
+- [tiktok] you DO have something to give
+
+### moment 5 · 28:42
+why: these are concrete tips for calming down before a presentation, and they apply to any class or work situation.
+- [youtube] This is How to Calm Presentation NERVES | Ep. 63 Rae Fung #publicspeaking #stagefright
+- [instagram] research the room, move your body, skip the script. 4 ways to calm presentation nerves
+- [tiktok] do this before you PRESENT
+
+### moment 6 · 4:41
+why: a funny, relatable story about failing a drama club audition three times, with a reframe that rejection redirected her path.
+- [youtube] I Failed the Audition THREE Times | Ep. 63 Rae Fung #rejection #selfimprovement
+- [instagram] i auditioned for drama club three times and failed. it's why i became a speaker
+- [tiktok] rejection REDIRECTED my whole path

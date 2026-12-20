@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-19T22:23:21.672Z",
- "snapshots": 44,
+ "generatedAt": "2026-12-20T01:52:12.190Z",
+ "snapshots": 45,
  "posts": 829,
  "with_stats": 829,
  "baselines": {
@@ -32,8 +32,8 @@
    "source": "youtube-api",
    "first_seen": "2026-12-19",
    "stats": {
-    "as_of": "2026-12-19",
-    "views": 7,
+    "as_of": "2026-12-20",
+    "views": 23,
     "likes": 1,
     "comments": 0,
     "views_7d": null,
@@ -58,7 +58,7 @@
     "weekday": "sat"
    },
    "age_days": 1,
-   "views_per_day": 7,
+   "views_per_day": 23,
    "lift": null
   },
   {
@@ -78,7 +78,7 @@
    "source": "youtube-api",
    "first_seen": "2026-12-16",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1083,
     "likes": 22,
     "comments": 0,
@@ -127,7 +127,7 @@
    "source": "youtube-api",
    "first_seen": "2026-12-14",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1249,
     "likes": 36,
     "comments": 1,
@@ -176,7 +176,7 @@
    "source": "youtube-api",
    "first_seen": "2026-12-14",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1324,
     "likes": 36,
     "comments": 0,
@@ -225,7 +225,7 @@
    "source": "youtube-api",
    "first_seen": "2026-12-02",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 706,
     "likes": 18,
     "comments": 1,
@@ -274,7 +274,7 @@
    "source": "youtube-api",
    "first_seen": "2026-11-30",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 306,
     "likes": 3,
     "comments": 0,
@@ -323,7 +323,7 @@
    "source": "youtube-api",
    "first_seen": "2026-11-29",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1357,
     "likes": 16,
     "comments": 0,
@@ -372,7 +372,7 @@
    "source": "youtube-api",
    "first_seen": "2026-11-28",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 647,
     "likes": 4,
     "comments": 1,
@@ -421,7 +421,7 @@
    "source": "youtube-api",
    "first_seen": "2026-11-27",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 91,
     "likes": 3,
     "comments": 0,
@@ -470,7 +470,7 @@
    "source": "youtube-api",
    "first_seen": "2026-11-26",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 486,
     "likes": 11,
     "comments": 0,
@@ -519,7 +519,7 @@
    "source": "youtube-api",
    "first_seen": "2026-11-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 182,
     "likes": 3,
     "comments": 0,
@@ -568,7 +568,7 @@
    "source": "youtube-api",
    "first_seen": "2026-11-24",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 124,
     "likes": 4,
     "comments": 0,
@@ -614,11 +614,11 @@
    "source": "youtube-api",
    "first_seen": "2026-11-21",
    "stats": {
-    "as_of": "2026-12-19",
-    "views": 551,
+    "as_of": "2026-12-20",
+    "views": 552,
     "likes": 10,
     "comments": 0,
-    "views_7d": 126,
+    "views_7d": 127,
     "views_30d": null
    },
    "features": {
@@ -644,7 +644,7 @@
    },
    "age_days": 29,
    "views_per_day": 19,
-   "lift": 3.39
+   "lift": 3.4
   },
   {
    "id": "yt:YkRgBy_GL5Y",
@@ -663,7 +663,7 @@
    "source": "youtube-api",
    "first_seen": "2026-11-23",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 46,
     "likes": 0,
     "comments": 0,
@@ -707,7 +707,7 @@
    "source": "youtube-api",
    "first_seen": "2026-11-22",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 122,
     "likes": 2,
     "comments": 0,
@@ -751,7 +751,7 @@
    "source": "youtube-api",
    "first_seen": "2026-11-21",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 192,
     "likes": 1,
     "comments": 0,
@@ -795,12 +795,12 @@
    "source": "youtube-api",
    "first_seen": "2026-11-20",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 74,
     "likes": 0,
     "comments": 1,
     "views_7d": 2,
-    "views_30d": null
+    "views_30d": 18
    },
    "features": {
     "hook_type": "i wish i knew",
@@ -839,12 +839,12 @@
    "source": "youtube-api",
    "first_seen": "2026-11-19",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 116,
     "likes": 0,
     "comments": 0,
     "views_7d": 4,
-    "views_30d": 25
+    "views_30d": 10
    },
    "features": {
     "hook_type": "question",
@@ -883,12 +883,12 @@
    "source": "youtube-api",
    "first_seen": "2026-11-18",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 61,
     "likes": 0,
     "comments": 0,
     "views_7d": 1,
-    "views_30d": 12
+    "views_30d": 2
    },
    "features": {
     "hook_type": "statement",
@@ -927,12 +927,12 @@
    "source": "youtube-api",
    "first_seen": "2026-11-17",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 274,
     "likes": 4,
     "comments": 0,
     "views_7d": 6,
-    "views_30d": 22
+    "views_30d": 13
    },
    "features": {
     "hook_type": "why",
@@ -971,7 +971,7 @@
    "source": "youtube-api",
    "first_seen": "2026-11-16",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 237,
     "likes": 9,
     "comments": 0,
@@ -1015,12 +1015,12 @@
    "source": "youtube-api",
    "first_seen": "2026-11-15",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 60,
     "likes": 0,
     "comments": 0,
     "views_7d": 1,
-    "views_30d": 4
+    "views_30d": 2
    },
    "features": {
     "hook_type": "you / your",
@@ -1056,12 +1056,12 @@
    "source": "youtube-api",
    "first_seen": "2026-11-08",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 304,
     "likes": 5,
     "comments": 2,
     "views_7d": 23,
-    "views_30d": 85
+    "views_30d": 72
    },
    "features": {
     "hook_type": "i wish i knew",
@@ -1100,12 +1100,12 @@
    "source": "youtube-api",
    "first_seen": "2026-11-03",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 294,
     "likes": 0,
     "comments": 0,
     "views_7d": 1,
-    "views_30d": 4
+    "views_30d": 2
    },
    "features": {
     "hook_type": "statement",
@@ -1145,12 +1145,12 @@
    "source": "youtube-api",
    "first_seen": "2026-11-02",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1289,
     "likes": 17,
     "comments": 0,
     "views_7d": 1,
-    "views_30d": 7
+    "views_30d": 5
    },
    "features": {
     "hook_type": "statement",
@@ -1190,12 +1190,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-31",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 316,
     "likes": 15,
     "comments": 1,
     "views_7d": 1,
-    "views_30d": 4
+    "views_30d": 2
    },
    "features": {
     "hook_type": "statement",
@@ -1235,7 +1235,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-30",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1852,
     "likes": 55,
     "comments": 0,
@@ -1280,12 +1280,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-29",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1251,
     "likes": 33,
     "comments": 0,
     "views_7d": 2,
-    "views_30d": 5
+    "views_30d": 3
    },
    "features": {
     "hook_type": "statement",
@@ -1325,12 +1325,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-28",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1152,
     "likes": 30,
     "comments": 1,
     "views_7d": 0,
-    "views_30d": 4
+    "views_30d": 2
    },
    "features": {
     "hook_type": "how to",
@@ -1370,12 +1370,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-27",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1447,
     "likes": 27,
     "comments": 0,
     "views_7d": 5,
-    "views_30d": 9
+    "views_30d": 8
    },
    "features": {
     "hook_type": "statement",
@@ -1415,12 +1415,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-26",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 688,
     "likes": 10,
     "comments": 1,
     "views_7d": 0,
-    "views_30d": 1
+    "views_30d": 0
    },
    "features": {
     "hook_type": "statement",
@@ -1457,12 +1457,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 165,
     "likes": 5,
     "comments": 1,
     "views_7d": 14,
-    "views_30d": 30
+    "views_30d": 26
    },
    "features": {
     "hook_type": "question",
@@ -1502,12 +1502,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1218,
     "likes": 26,
     "comments": 0,
     "views_7d": 1,
-    "views_30d": 2
+    "views_30d": 1
    },
    "features": {
     "hook_type": "question",
@@ -1546,12 +1546,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 857,
     "likes": 6,
     "comments": 0,
     "views_7d": 1,
-    "views_30d": 2
+    "views_30d": 1
    },
    "features": {
     "hook_type": "statement",
@@ -1590,12 +1590,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1164,
     "likes": 24,
     "comments": 0,
     "views_7d": 5,
-    "views_30d": 7
+    "views_30d": 6
    },
    "features": {
     "hook_type": "statement",
@@ -1634,12 +1634,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1042,
     "likes": 9,
     "comments": 0,
     "views_7d": 0,
-    "views_30d": 2
+    "views_30d": 0
    },
    "features": {
     "hook_type": "question",
@@ -1678,12 +1678,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1679,
     "likes": 30,
     "comments": 0,
     "views_7d": 0,
-    "views_30d": 3
+    "views_30d": 2
    },
    "features": {
     "hook_type": "statement",
@@ -1722,12 +1722,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1515,
     "likes": 31,
     "comments": 2,
     "views_7d": 2,
-    "views_30d": 3
+    "views_30d": 2
    },
    "features": {
     "hook_type": "you / your",
@@ -1766,12 +1766,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1285,
     "likes": 15,
     "comments": 0,
     "views_7d": 1,
-    "views_30d": 2
+    "views_30d": 1
    },
    "features": {
     "hook_type": "why",
@@ -1810,12 +1810,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1260,
     "likes": 6,
     "comments": 1,
     "views_7d": 0,
-    "views_30d": 2
+    "views_30d": 0
    },
    "features": {
     "hook_type": "question",
@@ -1854,12 +1854,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 434,
     "likes": 6,
     "comments": 0,
     "views_7d": 1,
-    "views_30d": 2
+    "views_30d": 1
    },
    "features": {
     "hook_type": "you / your",
@@ -1898,12 +1898,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 316,
     "likes": 2,
     "comments": 0,
     "views_7d": 0,
-    "views_30d": 1
+    "views_30d": 0
    },
    "features": {
     "hook_type": "you / your",
@@ -1939,12 +1939,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 362,
     "likes": 11,
     "comments": 1,
     "views_7d": 28,
-    "views_30d": 43
+    "views_30d": 41
    },
    "features": {
     "hook_type": "you / your",
@@ -1983,12 +1983,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 305,
     "likes": 4,
     "comments": 1,
     "views_7d": 0,
-    "views_30d": 2
+    "views_30d": 0
    },
    "features": {
     "hook_type": "watch this if",
@@ -2027,12 +2027,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 393,
     "likes": 2,
     "comments": 0,
     "views_7d": 0,
-    "views_30d": 2
+    "views_30d": 0
    },
    "features": {
     "hook_type": "the truth / secret",
@@ -2071,12 +2071,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 373,
     "likes": 3,
     "comments": 0,
     "views_7d": 0,
-    "views_30d": 1
+    "views_30d": 0
    },
    "features": {
     "hook_type": "what if",
@@ -2115,12 +2115,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 374,
     "likes": 9,
     "comments": 0,
     "views_7d": 0,
-    "views_30d": 1
+    "views_30d": 0
    },
    "features": {
     "hook_type": "why",
@@ -2159,12 +2159,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1052,
     "likes": 12,
     "comments": 1,
     "views_7d": 0,
-    "views_30d": 2
+    "views_30d": 0
    },
    "features": {
     "hook_type": "i wish i knew",
@@ -2203,7 +2203,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1547,
     "likes": 23,
     "comments": 1,
@@ -2247,7 +2247,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 313,
     "likes": 2,
     "comments": 1,
@@ -2288,12 +2288,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 492,
     "likes": 12,
     "comments": 2,
     "views_7d": 91,
-    "views_30d": 150
+    "views_30d": 143
    },
    "features": {
     "hook_type": "i wish i knew",
@@ -2332,12 +2332,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 734,
     "likes": 8,
     "comments": 0,
     "views_7d": 0,
-    "views_30d": 2
+    "views_30d": 0
    },
    "features": {
     "hook_type": "you / your",
@@ -2376,12 +2376,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1304,
     "likes": 15,
     "comments": 0,
     "views_7d": 0,
-    "views_30d": 1
+    "views_30d": 0
    },
    "features": {
     "hook_type": "statement",
@@ -2420,12 +2420,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1007,
     "likes": 6,
     "comments": 0,
     "views_7d": 0,
-    "views_30d": 2
+    "views_30d": 0
    },
    "features": {
     "hook_type": "statement",
@@ -2464,12 +2464,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 668,
     "likes": 7,
     "comments": 0,
     "views_7d": 0,
-    "views_30d": 2
+    "views_30d": 0
    },
    "features": {
     "hook_type": "statement",
@@ -2508,12 +2508,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 953,
     "likes": 6,
     "comments": 0,
     "views_7d": 0,
-    "views_30d": 1
+    "views_30d": 0
    },
    "features": {
     "hook_type": "question",
@@ -2552,12 +2552,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1061,
     "likes": 7,
     "comments": 0,
     "views_7d": 0,
-    "views_30d": 1
+    "views_30d": 0
    },
    "features": {
     "hook_type": "statement",
@@ -2596,12 +2596,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1112,
     "likes": 15,
     "comments": 1,
     "views_7d": 1,
-    "views_30d": 2
+    "views_30d": 1
    },
    "features": {
     "hook_type": "question",
@@ -2640,12 +2640,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 673,
     "likes": 8,
     "comments": 0,
     "views_7d": 0,
-    "views_30d": 1
+    "views_30d": 0
    },
    "features": {
     "hook_type": "statement",
@@ -2681,12 +2681,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 485,
     "likes": 7,
     "comments": 0,
     "views_7d": 15,
-    "views_30d": 24
+    "views_30d": 23
    },
    "features": {
     "hook_type": "you / your",
@@ -2725,12 +2725,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1394,
     "likes": 38,
     "comments": 0,
     "views_7d": 1,
-    "views_30d": 6
+    "views_30d": 4
    },
    "features": {
     "hook_type": "statement",
@@ -2770,12 +2770,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 992,
     "likes": 7,
     "comments": 0,
     "views_7d": 1,
-    "views_30d": 2
+    "views_30d": 1
    },
    "features": {
     "hook_type": "statement",
@@ -2815,12 +2815,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1200,
     "likes": 15,
     "comments": 0,
     "views_7d": 2,
-    "views_30d": 3
+    "views_30d": 2
    },
    "features": {
     "hook_type": "statement",
@@ -2860,12 +2860,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 934,
     "likes": 10,
     "comments": 0,
     "views_7d": 0,
-    "views_30d": 1
+    "views_30d": 0
    },
    "features": {
     "hook_type": "you / your",
@@ -2905,12 +2905,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 904,
     "likes": 6,
     "comments": 0,
     "views_7d": 0,
-    "views_30d": 1
+    "views_30d": 0
    },
    "features": {
     "hook_type": "statement",
@@ -2950,12 +2950,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1027,
     "likes": 6,
     "comments": 0,
     "views_7d": 0,
-    "views_30d": 1
+    "views_30d": 0
    },
    "features": {
     "hook_type": "the truth / secret",
@@ -2995,12 +2995,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 754,
     "likes": 6,
     "comments": 0,
     "views_7d": 0,
-    "views_30d": 1
+    "views_30d": 0
    },
    "features": {
     "hook_type": "statement",
@@ -3040,12 +3040,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1216,
     "likes": 19,
     "comments": 0,
     "views_7d": 0,
-    "views_30d": 1
+    "views_30d": 0
    },
    "features": {
     "hook_type": "statement",
@@ -3082,12 +3082,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 5591,
     "likes": 27,
     "comments": 3,
     "views_7d": 50,
-    "views_30d": 89
+    "views_30d": 83
    },
    "features": {
     "hook_type": "question",
@@ -3127,12 +3127,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 79,
     "likes": 1,
     "comments": 0,
     "views_7d": 0,
-    "views_30d": 1
+    "views_30d": 0
    },
    "features": {
     "hook_type": "question",
@@ -3170,12 +3170,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1340,
     "likes": 12,
     "comments": 2,
     "views_7d": 0,
-    "views_30d": 1
+    "views_30d": 0
    },
    "features": {
     "hook_type": "statement",
@@ -3213,12 +3213,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 463,
     "likes": 5,
     "comments": 0,
     "views_7d": 0,
-    "views_30d": 1
+    "views_30d": 0
    },
    "features": {
     "hook_type": "why",
@@ -3256,12 +3256,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1266,
     "likes": 7,
     "comments": 1,
     "views_7d": 0,
-    "views_30d": 1
+    "views_30d": 0
    },
    "features": {
     "hook_type": "you / your",
@@ -3299,12 +3299,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1220,
     "likes": 11,
     "comments": 0,
     "views_7d": 0,
-    "views_30d": 1
+    "views_30d": 0
    },
    "features": {
     "hook_type": "why",
@@ -3339,12 +3339,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 142,
     "likes": 2,
     "comments": 0,
     "views_7d": 1,
-    "views_30d": 6
+    "views_30d": 4
    },
    "features": {
     "hook_type": "you / your",
@@ -3382,12 +3382,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 369,
     "likes": 2,
     "comments": 0,
     "views_7d": 0,
-    "views_30d": 3
+    "views_30d": 0
    },
    "features": {
     "hook_type": "you / your",
@@ -3426,12 +3426,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 83,
     "likes": 4,
     "comments": 0,
     "views_7d": 1,
-    "views_30d": 2
+    "views_30d": 1
    },
    "features": {
     "hook_type": "how to",
@@ -3470,7 +3470,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1473,
     "likes": 12,
     "comments": 0,
@@ -3514,7 +3514,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1768,
     "likes": 14,
     "comments": 0,
@@ -3558,7 +3558,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 345,
     "likes": 3,
     "comments": 0,
@@ -3602,7 +3602,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1433,
     "likes": 9,
     "comments": 3,
@@ -3643,7 +3643,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 109,
     "likes": 5,
     "comments": 0,
@@ -3687,12 +3687,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1099,
     "likes": 19,
     "comments": 0,
     "views_7d": 0,
-    "views_30d": 1
+    "views_30d": 0
    },
    "features": {
     "hook_type": "statement",
@@ -3731,7 +3731,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 2593,
     "likes": 47,
     "comments": 0,
@@ -3772,12 +3772,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 189,
     "likes": 2,
     "comments": 0,
     "views_7d": 10,
-    "views_30d": 22
+    "views_30d": 20
    },
    "features": {
     "hook_type": "you / your",
@@ -3816,7 +3816,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 809,
     "likes": 16,
     "comments": 0,
@@ -3860,7 +3860,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1130,
     "likes": 28,
     "comments": 0,
@@ -3904,7 +3904,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1274,
     "likes": 25,
     "comments": 0,
@@ -3948,7 +3948,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1524,
     "likes": 20,
     "comments": 0,
@@ -3992,7 +3992,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1282,
     "likes": 40,
     "comments": 1,
@@ -4033,7 +4033,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1267,
     "likes": 31,
     "comments": 0,
@@ -4074,7 +4074,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 261,
     "likes": 5,
     "comments": 2,
@@ -4118,7 +4118,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1281,
     "likes": 20,
     "comments": 0,
@@ -4163,7 +4163,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1655,
     "likes": 28,
     "comments": 1,
@@ -4208,7 +4208,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1000,
     "likes": 10,
     "comments": 0,
@@ -4253,7 +4253,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 808,
     "likes": 9,
     "comments": 0,
@@ -4298,7 +4298,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 986,
     "likes": 11,
     "comments": 0,
@@ -4343,7 +4343,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 580,
     "likes": 4,
     "comments": 0,
@@ -4385,12 +4385,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 295,
     "likes": 11,
     "comments": 1,
     "views_7d": 16,
-    "views_30d": 40
+    "views_30d": 34
    },
    "features": {
     "hook_type": "i wish i knew",
@@ -4430,7 +4430,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 756,
     "likes": 10,
     "comments": 0,
@@ -4473,7 +4473,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1244,
     "likes": 20,
     "comments": 0,
@@ -4516,7 +4516,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1339,
     "likes": 30,
     "comments": 0,
@@ -4559,7 +4559,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1316,
     "likes": 18,
     "comments": 0,
@@ -4599,12 +4599,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 228,
     "likes": 4,
     "comments": 1,
     "views_7d": 40,
-    "views_30d": 60
+    "views_30d": 59
    },
    "features": {
     "hook_type": "statement",
@@ -4642,7 +4642,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1734,
     "likes": 30,
     "comments": 1,
@@ -4686,7 +4686,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1634,
     "likes": 30,
     "comments": 0,
@@ -4730,7 +4730,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1583,
     "likes": 26,
     "comments": 0,
@@ -4774,7 +4774,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1465,
     "likes": 15,
     "comments": 0,
@@ -4815,12 +4815,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
-    "views": 3187,
+    "as_of": "2026-12-20",
+    "views": 3190,
     "likes": 96,
     "comments": 7,
-    "views_7d": 876,
-    "views_30d": 1445
+    "views_7d": 879,
+    "views_30d": 1376
    },
    "features": {
     "hook_type": "statement",
@@ -4840,7 +4840,7 @@
    },
    "age_days": 260,
    "views_per_day": 12.3,
-   "lift": 19.61
+   "lift": 19.63
   },
   {
    "id": "yt:8cyDR3t5vDg",
@@ -4859,7 +4859,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1377,
     "likes": 15,
     "comments": 0,
@@ -4904,7 +4904,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 725,
     "likes": 8,
     "comments": 0,
@@ -4949,7 +4949,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1215,
     "likes": 21,
     "comments": 0,
@@ -4994,7 +4994,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1210,
     "likes": 35,
     "comments": 3,
@@ -5039,7 +5039,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1865,
     "likes": 28,
     "comments": 0,
@@ -5081,7 +5081,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 160,
     "likes": 6,
     "comments": 0,
@@ -5126,7 +5126,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 316,
     "likes": 5,
     "comments": 0,
@@ -5172,7 +5172,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 413,
     "likes": 6,
     "comments": 0,
@@ -5218,7 +5218,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 72,
     "likes": 0,
     "comments": 0,
@@ -5264,7 +5264,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 180,
     "likes": 0,
     "comments": 0,
@@ -5307,7 +5307,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 119,
     "likes": 5,
     "comments": 0,
@@ -5353,7 +5353,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 899,
     "likes": 7,
     "comments": 0,
@@ -5396,7 +5396,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 724,
     "likes": 20,
     "comments": 0,
@@ -5439,7 +5439,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 857,
     "likes": 8,
     "comments": 0,
@@ -5482,7 +5482,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 651,
     "likes": 13,
     "comments": 1,
@@ -5522,7 +5522,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 196,
     "likes": 7,
     "comments": 0,
@@ -5565,7 +5565,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 237,
     "likes": 7,
     "comments": 0,
@@ -5610,7 +5610,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 354,
     "likes": 10,
     "comments": 0,
@@ -5655,7 +5655,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 360,
     "likes": 11,
     "comments": 0,
@@ -5700,7 +5700,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 230,
     "likes": 8,
     "comments": 1,
@@ -5745,7 +5745,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 166,
     "likes": 4,
     "comments": 0,
@@ -5787,12 +5787,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 166,
     "likes": 6,
     "comments": 2,
     "views_7d": 3,
-    "views_30d": 12
+    "views_30d": 11
    },
    "features": {
     "hook_type": "statement",
@@ -5832,7 +5832,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 405,
     "likes": 10,
     "comments": 0,
@@ -5876,12 +5876,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 889,
     "likes": 21,
     "comments": 0,
     "views_7d": 0,
-    "views_30d": 1
+    "views_30d": 0
    },
    "features": {
     "hook_type": "you / your",
@@ -5920,7 +5920,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 351,
     "likes": 7,
     "comments": 0,
@@ -5964,7 +5964,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 626,
     "likes": 12,
     "comments": 5,
@@ -6005,7 +6005,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 95,
     "likes": 1,
     "comments": 2,
@@ -6049,7 +6049,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 842,
     "likes": 16,
     "comments": 1,
@@ -6092,7 +6092,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 507,
     "likes": 17,
     "comments": 1,
@@ -6135,7 +6135,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 100,
     "likes": 6,
     "comments": 0,
@@ -6178,7 +6178,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 169,
     "likes": 5,
     "comments": 0,
@@ -6221,7 +6221,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 788,
     "likes": 5,
     "comments": 1,
@@ -6261,7 +6261,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 52,
     "likes": 1,
     "comments": 0,
@@ -6304,7 +6304,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1124,
     "likes": 32,
     "comments": 0,
@@ -6348,7 +6348,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1953,
     "likes": 22,
     "comments": 0,
@@ -6392,7 +6392,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1081,
     "likes": 5,
     "comments": 0,
@@ -6436,7 +6436,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 24,
     "likes": 1,
     "comments": 0,
@@ -6480,7 +6480,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 819,
     "likes": 9,
     "comments": 0,
@@ -6524,7 +6524,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 116,
     "likes": 3,
     "comments": 0,
@@ -6568,7 +6568,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 819,
     "likes": 11,
     "comments": 0,
@@ -6609,7 +6609,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 170,
     "likes": 4,
     "comments": 0,
@@ -6653,7 +6653,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 941,
     "likes": 8,
     "comments": 0,
@@ -6698,7 +6698,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 577,
     "likes": 3,
     "comments": 0,
@@ -6743,7 +6743,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 776,
     "likes": 12,
     "comments": 1,
@@ -6785,7 +6785,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 222,
     "likes": 4,
     "comments": 0,
@@ -6830,7 +6830,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 256,
     "likes": 2,
     "comments": 0,
@@ -6874,7 +6874,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 348,
     "likes": 6,
     "comments": 0,
@@ -6918,7 +6918,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1057,
     "likes": 17,
     "comments": 1,
@@ -6962,7 +6962,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 728,
     "likes": 14,
     "comments": 0,
@@ -7006,7 +7006,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 588,
     "likes": 21,
     "comments": 1,
@@ -7050,7 +7050,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 415,
     "likes": 5,
     "comments": 0,
@@ -7091,12 +7091,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 67,
     "likes": 1,
     "comments": 0,
     "views_7d": 0,
-    "views_30d": 2
+    "views_30d": 1
    },
    "features": {
     "hook_type": "you / your",
@@ -7135,7 +7135,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 536,
     "likes": 8,
     "comments": 0,
@@ -7181,7 +7181,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1048,
     "likes": 19,
     "comments": 0,
@@ -7224,7 +7224,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 44,
     "likes": 1,
     "comments": 0,
@@ -7270,7 +7270,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1411,
     "likes": 24,
     "comments": 1,
@@ -7315,7 +7315,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 705,
     "likes": 16,
     "comments": 1,
@@ -7360,7 +7360,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1488,
     "likes": 22,
     "comments": 0,
@@ -7405,7 +7405,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1232,
     "likes": 25,
     "comments": 0,
@@ -7447,7 +7447,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 100,
     "likes": 1,
     "comments": 0,
@@ -7492,7 +7492,7 @@
    "source": "youtube-api",
    "first_seen": "2026-12-14",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1435,
     "likes": 33,
     "comments": 1,
@@ -7539,7 +7539,7 @@
    "source": "youtube-api",
    "first_seen": "2026-12-14",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1243,
     "likes": 27,
     "comments": 0,
@@ -7586,8 +7586,8 @@
    "source": "youtube-api",
    "first_seen": "2026-12-14",
    "stats": {
-    "as_of": "2026-12-19",
-    "views": 2408,
+    "as_of": "2026-12-20",
+    "views": 2407,
     "likes": 60,
     "comments": 0,
     "views_7d": null,
@@ -7613,7 +7613,7 @@
     "weekday": "fri"
    },
    "age_days": 9,
-   "views_per_day": 267.6,
+   "views_per_day": 267.4,
    "lift": null
   },
   {
@@ -7633,7 +7633,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1168,
     "likes": 26,
     "comments": 0,
@@ -7680,7 +7680,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 991,
     "likes": 16,
     "comments": 0,
@@ -7727,7 +7727,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1063,
     "likes": 3,
     "comments": 0,
@@ -7774,7 +7774,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 983,
     "likes": 9,
     "comments": 0,
@@ -7821,7 +7821,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1247,
     "likes": 32,
     "comments": 0,
@@ -7868,7 +7868,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 780,
     "likes": 14,
     "comments": 0,
@@ -7915,7 +7915,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 441,
     "likes": 12,
     "comments": 1,
@@ -7962,7 +7962,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 658,
     "likes": 10,
     "comments": 0,
@@ -8009,7 +8009,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1161,
     "likes": 11,
     "comments": 0,
@@ -8056,7 +8056,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1322,
     "likes": 7,
     "comments": 1,
@@ -8103,7 +8103,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1082,
     "likes": 26,
     "comments": 0,
@@ -8150,7 +8150,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1059,
     "likes": 36,
     "comments": 0,
@@ -8197,7 +8197,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1045,
     "likes": 22,
     "comments": 0,
@@ -8244,7 +8244,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 990,
     "likes": 18,
     "comments": 0,
@@ -8291,7 +8291,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1209,
     "likes": 32,
     "comments": 0,
@@ -8338,7 +8338,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1109,
     "likes": 23,
     "comments": 0,
@@ -8382,7 +8382,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 203,
     "likes": 7,
     "comments": 1,
@@ -8429,7 +8429,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1096,
     "likes": 34,
     "comments": 0,
@@ -8473,7 +8473,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1309,
     "likes": 7,
     "comments": 0,
@@ -8517,7 +8517,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 432,
     "likes": 11,
     "comments": 0,
@@ -8561,7 +8561,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1302,
     "likes": 46,
     "comments": 0,
@@ -8605,7 +8605,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1208,
     "likes": 27,
     "comments": 1,
@@ -8649,7 +8649,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1126,
     "likes": 9,
     "comments": 0,
@@ -8693,7 +8693,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1390,
     "likes": 20,
     "comments": 1,
@@ -8737,7 +8737,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 512,
     "likes": 10,
     "comments": 0,
@@ -8781,7 +8781,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1225,
     "likes": 22,
     "comments": 1,
@@ -8825,7 +8825,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1120,
     "likes": 39,
     "comments": 1,
@@ -8869,7 +8869,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1387,
     "likes": 23,
     "comments": 0,
@@ -8913,7 +8913,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1324,
     "likes": 19,
     "comments": 0,
@@ -8957,7 +8957,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 937,
     "likes": 21,
     "comments": 0,
@@ -9001,7 +9001,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1204,
     "likes": 16,
     "comments": 0,
@@ -9042,7 +9042,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 52,
     "likes": 4,
     "comments": 2,
@@ -9086,7 +9086,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1291,
     "likes": 17,
     "comments": 1,
@@ -9130,7 +9130,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 119,
     "likes": 2,
     "comments": 0,
@@ -9174,7 +9174,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 694,
     "likes": 9,
     "comments": 0,
@@ -9218,7 +9218,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 967,
     "likes": 19,
     "comments": 2,
@@ -9262,7 +9262,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 935,
     "likes": 1,
     "comments": 0,
@@ -9306,7 +9306,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1103,
     "likes": 14,
     "comments": 0,
@@ -9350,7 +9350,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 978,
     "likes": 20,
     "comments": 0,
@@ -9394,7 +9394,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1178,
     "likes": 21,
     "comments": 0,
@@ -9438,7 +9438,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 848,
     "likes": 8,
     "comments": 2,
@@ -9482,7 +9482,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 991,
     "likes": 19,
     "comments": 0,
@@ -9526,7 +9526,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1114,
     "likes": 13,
     "comments": 0,
@@ -9570,7 +9570,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1244,
     "likes": 11,
     "comments": 0,
@@ -9614,7 +9614,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1028,
     "likes": 31,
     "comments": 1,
@@ -9658,7 +9658,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1061,
     "likes": 6,
     "comments": 0,
@@ -9699,7 +9699,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 85,
     "likes": 2,
     "comments": 0,
@@ -9743,7 +9743,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1390,
     "likes": 10,
     "comments": 0,
@@ -9787,7 +9787,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 747,
     "likes": 9,
     "comments": 1,
@@ -9831,7 +9831,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 257,
     "likes": 3,
     "comments": 0,
@@ -9875,7 +9875,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 759,
     "likes": 16,
     "comments": 0,
@@ -9919,7 +9919,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 505,
     "likes": 14,
     "comments": 0,
@@ -9963,12 +9963,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 509,
     "likes": 19,
     "comments": 0,
     "views_7d": 0,
-    "views_30d": 3
+    "views_30d": 2
    },
    "features": {
     "hook_type": "why",
@@ -10007,7 +10007,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1268,
     "likes": 12,
     "comments": 0,
@@ -10051,7 +10051,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 893,
     "likes": 8,
     "comments": 0,
@@ -10095,7 +10095,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1070,
     "likes": 10,
     "comments": 1,
@@ -10139,7 +10139,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1106,
     "likes": 11,
     "comments": 1,
@@ -10183,7 +10183,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1081,
     "likes": 29,
     "comments": 0,
@@ -10227,7 +10227,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 983,
     "likes": 13,
     "comments": 1,
@@ -10271,7 +10271,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1116,
     "likes": 21,
     "comments": 0,
@@ -10315,7 +10315,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1310,
     "likes": 16,
     "comments": 1,
@@ -10356,12 +10356,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 227,
     "likes": 6,
     "comments": 5,
     "views_7d": 16,
-    "views_30d": 29
+    "views_30d": 25
    },
    "features": {
     "hook_type": "statement",
@@ -10397,7 +10397,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 46,
     "likes": 2,
     "comments": 0,
@@ -10437,7 +10437,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 75,
     "likes": 0,
     "comments": 0,
@@ -10480,7 +10480,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1033,
     "likes": 23,
     "comments": 0,
@@ -10525,7 +10525,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1383,
     "likes": 5,
     "comments": 0,
@@ -10570,7 +10570,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1225,
     "likes": 11,
     "comments": 0,
@@ -10615,7 +10615,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 780,
     "likes": 11,
     "comments": 0,
@@ -10660,7 +10660,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1174,
     "likes": 29,
     "comments": 1,
@@ -10705,7 +10705,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1266,
     "likes": 7,
     "comments": 0,
@@ -10750,7 +10750,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1194,
     "likes": 15,
     "comments": 0,
@@ -10795,7 +10795,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 671,
     "likes": 4,
     "comments": 0,
@@ -10840,7 +10840,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1186,
     "likes": 12,
     "comments": 0,
@@ -10885,7 +10885,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 755,
     "likes": 10,
     "comments": 0,
@@ -10930,7 +10930,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1339,
     "likes": 19,
     "comments": 0,
@@ -10975,7 +10975,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 8,
     "likes": 1,
     "comments": 0,
@@ -11020,7 +11020,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 280,
     "likes": 4,
     "comments": 0,
@@ -11062,12 +11062,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 86,
     "likes": 0,
     "comments": 0,
     "views_7d": 1,
-    "views_30d": 2
+    "views_30d": 1
    },
    "features": {
     "hook_type": "question",
@@ -11104,7 +11104,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 65,
     "likes": 2,
     "comments": 0,
@@ -11145,7 +11145,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 259,
     "likes": 5,
     "comments": 0,
@@ -11190,12 +11190,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 184,
     "likes": 8,
     "comments": 1,
     "views_7d": 29,
-    "views_30d": 41
+    "views_30d": 40
    },
    "features": {
     "hook_type": "question",
@@ -11231,12 +11231,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 61,
     "likes": 1,
     "comments": 0,
     "views_7d": 0,
-    "views_30d": 1
+    "views_30d": 0
    },
    "features": {
     "hook_type": "you / your",
@@ -11273,7 +11273,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 139,
     "likes": 3,
     "comments": 0,
@@ -11313,7 +11313,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 98,
     "likes": 3,
     "comments": 0,
@@ -11355,12 +11355,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 466,
     "likes": 8,
     "comments": 0,
     "views_7d": 10,
-    "views_30d": 21
+    "views_30d": 20
    },
    "features": {
     "hook_type": "you / your",
@@ -11398,7 +11398,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 630,
     "likes": 7,
     "comments": 0,
@@ -11444,7 +11444,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1291,
     "likes": 18,
     "comments": 0,
@@ -11490,7 +11490,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1593,
     "likes": 46,
     "comments": 2,
@@ -11533,12 +11533,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
-    "views": 8937,
+    "as_of": "2026-12-20",
+    "views": 8938,
     "likes": 183,
     "comments": 7,
-    "views_7d": 248,
-    "views_30d": 386
+    "views_7d": 249,
+    "views_30d": 376
    },
    "features": {
     "hook_type": "statement",
@@ -11576,7 +11576,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 110,
     "likes": 4,
     "comments": 1,
@@ -11616,7 +11616,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 77,
     "likes": 4,
     "comments": 0,
@@ -11658,7 +11658,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 107,
     "likes": 1,
     "comments": 0,
@@ -11698,7 +11698,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 53,
     "likes": 4,
     "comments": 0,
@@ -11740,7 +11740,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 49,
     "likes": 1,
     "comments": 1,
@@ -11781,12 +11781,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 87,
     "likes": 3,
     "comments": 0,
     "views_7d": 1,
-    "views_30d": 4
+    "views_30d": 1
    },
    "features": {
     "hook_type": "you / your",
@@ -11824,12 +11824,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 843,
     "likes": 19,
     "comments": 4,
     "views_7d": 137,
-    "views_30d": 266
+    "views_30d": 258
    },
    "features": {
     "hook_type": "statement",
@@ -11865,12 +11865,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 5016,
     "likes": 133,
     "comments": 3,
     "views_7d": 741,
-    "views_30d": 1159
+    "views_30d": 1115
    },
    "features": {
     "hook_type": "statement",
@@ -11906,7 +11906,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 78,
     "likes": 3,
     "comments": 0,
@@ -11947,7 +11947,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 57,
     "likes": 0,
     "comments": 1,
@@ -11988,7 +11988,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 114,
     "likes": 4,
     "comments": 2,
@@ -12028,7 +12028,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 76,
     "likes": 0,
     "comments": 0,
@@ -12069,7 +12069,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 562,
     "likes": 15,
     "comments": 1,
@@ -12110,7 +12110,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 161,
     "likes": 2,
     "comments": 1,
@@ -12150,7 +12150,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 51,
     "likes": 1,
     "comments": 1,
@@ -12192,12 +12192,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 210,
     "likes": 8,
     "comments": 3,
     "views_7d": 7,
-    "views_30d": 17
+    "views_30d": 15
    },
    "features": {
     "hook_type": "statement",
@@ -12233,7 +12233,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1236,
     "likes": 31,
     "comments": 3,
@@ -12274,7 +12274,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 366,
     "likes": 6,
     "comments": 1,
@@ -12314,7 +12314,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 157,
     "likes": 4,
     "comments": 0,
@@ -12354,7 +12354,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 152,
     "likes": 5,
     "comments": 0,
@@ -12394,7 +12394,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 75,
     "likes": 2,
     "comments": 0,
@@ -12434,7 +12434,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 99,
     "likes": 1,
     "comments": 0,
@@ -12474,7 +12474,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 134,
     "likes": 3,
     "comments": 0,
@@ -12515,7 +12515,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 80,
     "likes": 6,
     "comments": 0,
@@ -12556,7 +12556,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 102,
     "likes": 4,
     "comments": 2,
@@ -12597,7 +12597,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 398,
     "likes": 5,
     "comments": 1,
@@ -12637,7 +12637,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 748,
     "likes": 20,
     "comments": 2,
@@ -12677,7 +12677,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 186,
     "likes": 6,
     "comments": 0,
@@ -12718,7 +12718,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 63,
     "likes": 4,
     "comments": 1,
@@ -12759,7 +12759,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 163,
     "likes": 2,
     "comments": 0,
@@ -12799,12 +12799,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 3683,
     "likes": 66,
     "comments": 12,
     "views_7d": 141,
-    "views_30d": 209
+    "views_30d": 208
    },
    "features": {
     "hook_type": "statement",
@@ -12839,12 +12839,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 3356,
     "likes": 70,
     "comments": 16,
     "views_7d": 121,
-    "views_30d": 222
+    "views_30d": 214
    },
    "features": {
     "hook_type": "statement",
@@ -12879,12 +12879,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 742,
     "likes": 24,
     "comments": 3,
     "views_7d": 9,
-    "views_30d": 17
+    "views_30d": 15
    },
    "features": {
     "hook_type": "statement",
@@ -12919,7 +12919,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 121,
     "likes": 2,
     "comments": 2,
@@ -12959,7 +12959,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 133,
     "likes": 1,
     "comments": 1,
@@ -12999,7 +12999,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 46,
     "likes": 1,
     "comments": 0,
@@ -13041,7 +13041,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 69,
     "likes": 2,
     "comments": 0,
@@ -13081,7 +13081,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 121,
     "likes": 3,
     "comments": 2,
@@ -13121,7 +13121,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 183,
     "likes": 5,
     "comments": 1,
@@ -13165,7 +13165,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 440,
     "likes": 8,
     "comments": 2,
@@ -13208,7 +13208,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 914,
     "likes": 17,
     "comments": 1,
@@ -13248,12 +13248,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 842,
     "likes": 11,
     "comments": 3,
     "views_7d": 0,
-    "views_30d": 2
+    "views_30d": 1
    },
    "features": {
     "hook_type": "statement",
@@ -13288,7 +13288,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 265,
     "likes": 2,
     "comments": 0,
@@ -13328,7 +13328,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 706,
     "likes": 13,
     "comments": 0,
@@ -13369,7 +13369,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 90,
     "likes": 3,
     "comments": 0,
@@ -13410,7 +13410,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 44,
     "likes": 2,
     "comments": 0,
@@ -13451,7 +13451,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 109,
     "likes": 2,
     "comments": 0,
@@ -13492,7 +13492,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 119,
     "likes": 2,
     "comments": 2,
@@ -13534,7 +13534,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 79,
     "likes": 1,
     "comments": 1,
@@ -13574,12 +13574,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 91,
     "likes": 2,
     "comments": 0,
     "views_7d": 1,
-    "views_30d": 2
+    "views_30d": 1
    },
    "features": {
     "hook_type": "question",
@@ -13614,7 +13614,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 299,
     "likes": 8,
     "comments": 0,
@@ -13654,7 +13654,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 82,
     "likes": 1,
     "comments": 0,
@@ -13695,7 +13695,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 68,
     "likes": 4,
     "comments": 0,
@@ -13737,7 +13737,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 67,
     "likes": 1,
     "comments": 0,
@@ -13777,7 +13777,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 27,
     "likes": 1,
     "comments": 0,
@@ -13817,7 +13817,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 30,
     "likes": 0,
     "comments": 0,
@@ -13857,7 +13857,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 44,
     "likes": 2,
     "comments": 0,
@@ -13897,7 +13897,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 564,
     "likes": 8,
     "comments": 0,
@@ -13937,7 +13937,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 254,
     "likes": 7,
     "comments": 0,
@@ -13977,12 +13977,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 340,
     "likes": 6,
     "comments": 0,
     "views_7d": 4,
-    "views_30d": 8
+    "views_30d": 7
    },
    "features": {
     "hook_type": "question",
@@ -14018,7 +14018,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 27,
     "likes": 2,
     "comments": 0,
@@ -14059,7 +14059,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 46,
     "likes": 1,
     "comments": 0,
@@ -14100,7 +14100,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 168,
     "likes": 3,
     "comments": 0,
@@ -14141,12 +14141,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 205,
     "likes": 7,
     "comments": 0,
     "views_7d": 0,
-    "views_30d": 1
+    "views_30d": 0
    },
    "features": {
     "hook_type": "how to",
@@ -14182,7 +14182,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 154,
     "likes": 3,
     "comments": 0,
@@ -14223,7 +14223,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 119,
     "likes": 4,
     "comments": 0,
@@ -14264,7 +14264,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 79,
     "likes": 1,
     "comments": 0,
@@ -14305,7 +14305,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 23,
     "likes": 2,
     "comments": 0,
@@ -14346,7 +14346,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 116,
     "likes": 3,
     "comments": 0,
@@ -14387,7 +14387,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 140,
     "likes": 2,
     "comments": 0,
@@ -14428,7 +14428,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 74,
     "likes": 2,
     "comments": 0,
@@ -14468,7 +14468,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 165,
     "likes": 5,
     "comments": 0,
@@ -14508,7 +14508,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 129,
     "likes": 3,
     "comments": 0,
@@ -14548,7 +14548,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 2514,
     "likes": 26,
     "comments": 0,
@@ -14588,7 +14588,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 56,
     "likes": 5,
     "comments": 0,
@@ -14628,7 +14628,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 2529,
     "likes": 49,
     "comments": 0,
@@ -14670,7 +14670,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 2797,
     "likes": 39,
     "comments": 0,
@@ -14710,7 +14710,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 80,
     "likes": 3,
     "comments": 0,
@@ -14750,7 +14750,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 74,
     "likes": 1,
     "comments": 0,
@@ -14790,7 +14790,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 120,
     "likes": 4,
     "comments": 0,
@@ -14830,7 +14830,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 82,
     "likes": 1,
     "comments": 0,
@@ -14871,7 +14871,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 30,
     "likes": 0,
     "comments": 0,
@@ -14912,7 +14912,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 433,
     "likes": 6,
     "comments": 1,
@@ -14954,7 +14954,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 84,
     "likes": 3,
     "comments": 0,
@@ -14996,7 +14996,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 219,
     "likes": 2,
     "comments": 0,
@@ -15038,7 +15038,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 14,
     "likes": 0,
     "comments": 0,
@@ -15080,7 +15080,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 167,
     "likes": 4,
     "comments": 0,
@@ -15122,7 +15122,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 226,
     "likes": 2,
     "comments": 0,
@@ -15164,7 +15164,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 111,
     "likes": 3,
     "comments": 1,
@@ -15207,7 +15207,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1436,
     "likes": 16,
     "comments": 0,
@@ -15248,7 +15248,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 111,
     "likes": 1,
     "comments": 0,
@@ -15289,7 +15289,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 91,
     "likes": 3,
     "comments": 0,
@@ -15329,7 +15329,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 934,
     "likes": 20,
     "comments": 0,
@@ -15369,7 +15369,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 69,
     "likes": 1,
     "comments": 0,
@@ -15409,7 +15409,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 109,
     "likes": 1,
     "comments": 0,
@@ -15450,7 +15450,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 65,
     "likes": 3,
     "comments": 0,
@@ -15491,7 +15491,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 75,
     "likes": 4,
     "comments": 0,
@@ -15532,7 +15532,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 77,
     "likes": 3,
     "comments": 0,
@@ -15573,7 +15573,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 70,
     "likes": 2,
     "comments": 1,
@@ -15613,7 +15613,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 211,
     "likes": 4,
     "comments": 0,
@@ -15653,7 +15653,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 101,
     "likes": 3,
     "comments": 0,
@@ -15693,7 +15693,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 115,
     "likes": 3,
     "comments": 1,
@@ -15733,7 +15733,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 223,
     "likes": 5,
     "comments": 0,
@@ -15773,7 +15773,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 209,
     "likes": 3,
     "comments": 0,
@@ -15813,7 +15813,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 28,
     "likes": 0,
     "comments": 0,
@@ -15853,7 +15853,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 114,
     "likes": 3,
     "comments": 0,
@@ -15893,7 +15893,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 90,
     "likes": 1,
     "comments": 0,
@@ -15933,7 +15933,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 28,
     "likes": 0,
     "comments": 0,
@@ -15973,7 +15973,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 89,
     "likes": 2,
     "comments": 0,
@@ -16013,7 +16013,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 244,
     "likes": 6,
     "comments": 1,
@@ -16053,7 +16053,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 77,
     "likes": 1,
     "comments": 0,
@@ -16093,7 +16093,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 90,
     "likes": 0,
     "comments": 0,
@@ -16133,7 +16133,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 46,
     "likes": 0,
     "comments": 0,
@@ -16173,7 +16173,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 125,
     "likes": 9,
     "comments": 1,
@@ -16213,7 +16213,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 74,
     "likes": 0,
     "comments": 0,
@@ -16253,7 +16253,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 46,
     "likes": 2,
     "comments": 0,
@@ -16296,7 +16296,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 335,
     "likes": 4,
     "comments": 0,
@@ -16336,7 +16336,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 60,
     "likes": 0,
     "comments": 0,
@@ -16376,12 +16376,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 373,
     "likes": 4,
     "comments": 0,
     "views_7d": 6,
-    "views_30d": 25
+    "views_30d": 21
    },
    "features": {
     "hook_type": "statement",
@@ -16416,7 +16416,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 140,
     "likes": 5,
     "comments": 0,
@@ -16456,7 +16456,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 76,
     "likes": 2,
     "comments": 0,
@@ -16496,7 +16496,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 61,
     "likes": 1,
     "comments": 0,
@@ -16536,7 +16536,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 78,
     "likes": 0,
     "comments": 0,
@@ -16577,7 +16577,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 106,
     "likes": 2,
     "comments": 0,
@@ -16618,7 +16618,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 204,
     "likes": 10,
     "comments": 0,
@@ -16659,12 +16659,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 497,
     "likes": 6,
     "comments": 1,
     "views_7d": 7,
-    "views_30d": 11
+    "views_30d": 9
    },
    "features": {
     "hook_type": "statement",
@@ -16700,7 +16700,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 37,
     "likes": 2,
     "comments": 0,
@@ -16740,7 +16740,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 35,
     "likes": 1,
     "comments": 0,
@@ -16780,7 +16780,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 153,
     "likes": 3,
     "comments": 0,
@@ -16820,7 +16820,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 140,
     "likes": 4,
     "comments": 0,
@@ -16861,7 +16861,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 92,
     "likes": 0,
     "comments": 0,
@@ -16902,12 +16902,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 2569,
     "likes": 31,
     "comments": 0,
     "views_7d": 16,
-    "views_30d": 24
+    "views_30d": 26
    },
    "features": {
     "hook_type": "statement",
@@ -16942,7 +16942,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 34,
     "likes": 1,
     "comments": 0,
@@ -16982,7 +16982,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 118,
     "likes": 3,
     "comments": 0,
@@ -17022,7 +17022,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 147,
     "likes": 2,
     "comments": 0,
@@ -17062,7 +17062,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 117,
     "likes": 2,
     "comments": 0,
@@ -17102,7 +17102,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 55,
     "likes": 0,
     "comments": 0,
@@ -17144,7 +17144,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 147,
     "likes": 4,
     "comments": 0,
@@ -17186,7 +17186,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 267,
     "likes": 3,
     "comments": 0,
@@ -17228,7 +17228,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 41,
     "likes": 1,
     "comments": 0,
@@ -17270,7 +17270,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 140,
     "likes": 2,
     "comments": 0,
@@ -17310,7 +17310,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 82,
     "likes": 1,
     "comments": 0,
@@ -17350,7 +17350,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 161,
     "likes": 2,
     "comments": 0,
@@ -17390,7 +17390,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 90,
     "likes": 0,
     "comments": 0,
@@ -17430,7 +17430,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 35,
     "likes": 2,
     "comments": 0,
@@ -17470,7 +17470,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 167,
     "likes": 4,
     "comments": 0,
@@ -17510,7 +17510,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 100,
     "likes": 3,
     "comments": 0,
@@ -17550,7 +17550,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 59,
     "likes": 0,
     "comments": 0,
@@ -17590,7 +17590,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 85,
     "likes": 3,
     "comments": 0,
@@ -17630,7 +17630,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 146,
     "likes": 2,
     "comments": 0,
@@ -17671,7 +17671,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 137,
     "likes": 2,
     "comments": 0,
@@ -17712,7 +17712,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 30,
     "likes": 1,
     "comments": 0,
@@ -17753,7 +17753,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1929,
     "likes": 23,
     "comments": 3,
@@ -17794,7 +17794,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 101,
     "likes": 1,
     "comments": 0,
@@ -17835,7 +17835,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 600,
     "likes": 3,
     "comments": 0,
@@ -17876,7 +17876,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1957,
     "likes": 40,
     "comments": 0,
@@ -17917,7 +17917,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 379,
     "likes": 2,
     "comments": 0,
@@ -17958,7 +17958,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 54,
     "likes": 1,
     "comments": 0,
@@ -17999,7 +17999,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1728,
     "likes": 41,
     "comments": 2,
@@ -18039,7 +18039,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 193,
     "likes": 5,
     "comments": 1,
@@ -18079,7 +18079,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 397,
     "likes": 4,
     "comments": 0,
@@ -18119,7 +18119,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 16,
     "likes": 1,
     "comments": 0,
@@ -18159,7 +18159,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 78,
     "likes": 1,
     "comments": 0,
@@ -18199,12 +18199,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 93,
     "likes": 0,
     "comments": 0,
     "views_7d": 1,
-    "views_30d": 3
+    "views_30d": 1
    },
    "features": {
     "hook_type": "you / your",
@@ -18241,7 +18241,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 635,
     "likes": 24,
     "comments": 0,
@@ -18281,12 +18281,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 210,
     "likes": 7,
     "comments": 0,
     "views_7d": 0,
-    "views_30d": 2
+    "views_30d": 1
    },
    "features": {
     "hook_type": "how to",
@@ -18321,7 +18321,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 302,
     "likes": 6,
     "comments": 0,
@@ -18361,7 +18361,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 28,
     "likes": 3,
     "comments": 0,
@@ -18401,7 +18401,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 58,
     "likes": 4,
     "comments": 1,
@@ -18441,7 +18441,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 69,
     "likes": 3,
     "comments": 0,
@@ -18484,7 +18484,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1459,
     "likes": 45,
     "comments": 2,
@@ -18527,7 +18527,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 309,
     "likes": 11,
     "comments": 1,
@@ -18570,7 +18570,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 255,
     "likes": 8,
     "comments": 0,
@@ -18613,12 +18613,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1951,
     "likes": 66,
     "comments": 0,
     "views_7d": 4,
-    "views_30d": 14
+    "views_30d": 13
    },
    "features": {
     "hook_type": "question",
@@ -18656,7 +18656,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 179,
     "likes": 3,
     "comments": 0,
@@ -18699,7 +18699,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 423,
     "likes": 11,
     "comments": 0,
@@ -18739,7 +18739,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 95,
     "likes": 3,
     "comments": 0,
@@ -18779,7 +18779,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 124,
     "likes": 3,
     "comments": 0,
@@ -18819,7 +18819,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 153,
     "likes": 3,
     "comments": 0,
@@ -18859,7 +18859,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 73,
     "likes": 3,
     "comments": 0,
@@ -18899,7 +18899,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1258,
     "likes": 47,
     "comments": 0,
@@ -18939,7 +18939,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 148,
     "likes": 6,
     "comments": 0,
@@ -18979,7 +18979,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1619,
     "likes": 51,
     "comments": 1,
@@ -19019,7 +19019,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 614,
     "likes": 14,
     "comments": 0,
@@ -19059,7 +19059,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 796,
     "likes": 16,
     "comments": 0,
@@ -19099,7 +19099,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 407,
     "likes": 9,
     "comments": 0,
@@ -19139,7 +19139,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 2088,
     "likes": 60,
     "comments": 0,
@@ -19179,7 +19179,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 102,
     "likes": 1,
     "comments": 0,
@@ -19219,7 +19219,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 443,
     "likes": 12,
     "comments": 0,
@@ -19259,7 +19259,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 178,
     "likes": 2,
     "comments": 0,
@@ -19299,7 +19299,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 285,
     "likes": 3,
     "comments": 0,
@@ -19339,7 +19339,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1447,
     "likes": 100,
     "comments": 2,
@@ -19379,7 +19379,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 745,
     "likes": 27,
     "comments": 0,
@@ -19419,7 +19419,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 117,
     "likes": 1,
     "comments": 0,
@@ -19459,7 +19459,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 137,
     "likes": 2,
     "comments": 0,
@@ -19500,7 +19500,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 98,
     "likes": 2,
     "comments": 0,
@@ -19541,7 +19541,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 190,
     "likes": 2,
     "comments": 0,
@@ -19582,7 +19582,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 177,
     "likes": 3,
     "comments": 0,
@@ -19623,7 +19623,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 23,
     "likes": 0,
     "comments": 0,
@@ -19664,7 +19664,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1576,
     "likes": 68,
     "comments": 0,
@@ -19704,7 +19704,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 442,
     "likes": 5,
     "comments": 0,
@@ -19744,7 +19744,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1211,
     "likes": 48,
     "comments": 2,
@@ -19784,7 +19784,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 416,
     "likes": 12,
     "comments": 0,
@@ -19824,7 +19824,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 40,
     "likes": 1,
     "comments": 0,
@@ -19864,12 +19864,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
-    "views": 646,
+    "as_of": "2026-12-20",
+    "views": 647,
     "likes": 21,
     "comments": 0,
-    "views_7d": 1,
-    "views_30d": 4
+    "views_7d": 2,
+    "views_30d": 5
    },
    "features": {
     "hook_type": "statement",
@@ -19904,7 +19904,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 28,
     "likes": 2,
     "comments": 0,
@@ -19944,7 +19944,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 51,
     "likes": 0,
     "comments": 0,
@@ -19984,7 +19984,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 73,
     "likes": 2,
     "comments": 0,
@@ -20024,7 +20024,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 593,
     "likes": 18,
     "comments": 0,
@@ -20064,7 +20064,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 619,
     "likes": 9,
     "comments": 0,
@@ -20104,7 +20104,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 426,
     "likes": 6,
     "comments": 0,
@@ -20144,7 +20144,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 176,
     "likes": 1,
     "comments": 0,
@@ -20184,7 +20184,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 150,
     "likes": 1,
     "comments": 0,
@@ -20225,7 +20225,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 387,
     "likes": 3,
     "comments": 2,
@@ -20266,7 +20266,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 571,
     "likes": 8,
     "comments": 0,
@@ -20307,7 +20307,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 282,
     "likes": 6,
     "comments": 0,
@@ -20348,7 +20348,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 721,
     "likes": 24,
     "comments": 0,
@@ -20389,7 +20389,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 200,
     "likes": 7,
     "comments": 0,
@@ -20430,7 +20430,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 195,
     "likes": 5,
     "comments": 0,
@@ -20471,7 +20471,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 244,
     "likes": 7,
     "comments": 1,
@@ -20512,7 +20512,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 58,
     "likes": 0,
     "comments": 0,
@@ -20553,12 +20553,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 48,
     "likes": 1,
     "comments": 0,
     "views_7d": 0,
-    "views_30d": 1
+    "views_30d": 0
    },
    "features": {
     "hook_type": "statement",
@@ -20594,7 +20594,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 229,
     "likes": 4,
     "comments": 0,
@@ -20635,7 +20635,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 171,
     "likes": 4,
     "comments": 0,
@@ -20676,7 +20676,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1835,
     "likes": 19,
     "comments": 1,
@@ -20717,7 +20717,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 801,
     "likes": 11,
     "comments": 1,
@@ -20758,7 +20758,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 400,
     "likes": 0,
     "comments": 0,
@@ -20799,7 +20799,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 421,
     "likes": 4,
     "comments": 0,
@@ -20840,7 +20840,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1418,
     "likes": 16,
     "comments": 3,
@@ -20881,7 +20881,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1593,
     "likes": 17,
     "comments": 5,
@@ -20922,7 +20922,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 312,
     "likes": 1,
     "comments": 0,
@@ -20963,7 +20963,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 119,
     "likes": 3,
     "comments": 0,
@@ -21004,7 +21004,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1605,
     "likes": 63,
     "comments": 1,
@@ -21045,7 +21045,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 15,
     "likes": 1,
     "comments": 0,
@@ -21086,7 +21086,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 37,
     "likes": 0,
     "comments": 0,
@@ -21127,7 +21127,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 35,
     "likes": 0,
     "comments": 0,
@@ -21168,7 +21168,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 48,
     "likes": 0,
     "comments": 0,
@@ -21209,7 +21209,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 711,
     "likes": 5,
     "comments": 0,
@@ -21250,7 +21250,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 84,
     "likes": 4,
     "comments": 0,
@@ -21291,7 +21291,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 139,
     "likes": 1,
     "comments": 0,
@@ -21332,7 +21332,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 90,
     "likes": 1,
     "comments": 0,
@@ -21373,7 +21373,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 663,
     "likes": 3,
     "comments": 0,
@@ -21411,7 +21411,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1314,
     "likes": 40,
     "comments": 2,
@@ -21449,7 +21449,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 391,
     "likes": 4,
     "comments": 1,
@@ -21487,7 +21487,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 35,
     "likes": 1,
     "comments": 1,
@@ -21525,7 +21525,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 2016,
     "likes": 26,
     "comments": 2,
@@ -21566,7 +21566,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1702,
     "likes": 27,
     "comments": 1,
@@ -21607,7 +21607,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 176,
     "likes": 2,
     "comments": 0,
@@ -21648,7 +21648,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 476,
     "likes": 9,
     "comments": 0,
@@ -21689,7 +21689,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 907,
     "likes": 25,
     "comments": 0,
@@ -21730,12 +21730,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 2327,
     "likes": 42,
     "comments": 1,
     "views_7d": 7,
-    "views_30d": 10
+    "views_30d": 8
    },
    "features": {
     "hook_type": "statement",
@@ -21771,7 +21771,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 572,
     "likes": 7,
     "comments": 0,
@@ -21812,7 +21812,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1237,
     "likes": 17,
     "comments": 0,
@@ -21853,7 +21853,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 2091,
     "likes": 42,
     "comments": 0,
@@ -21894,7 +21894,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 2405,
     "likes": 39,
     "comments": 0,
@@ -21935,7 +21935,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 315,
     "likes": 6,
     "comments": 0,
@@ -21976,7 +21976,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 428,
     "likes": 6,
     "comments": 0,
@@ -22016,7 +22016,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 305,
     "likes": 6,
     "comments": 0,
@@ -22056,7 +22056,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 227,
     "likes": 1,
     "comments": 0,
@@ -22096,7 +22096,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 171,
     "likes": 2,
     "comments": 0,
@@ -22136,7 +22136,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 177,
     "likes": 1,
     "comments": 0,
@@ -22176,7 +22176,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 38,
     "likes": 1,
     "comments": 0,
@@ -22216,7 +22216,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 363,
     "likes": 6,
     "comments": 0,
@@ -22256,7 +22256,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 147,
     "likes": 2,
     "comments": 0,
@@ -22296,7 +22296,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 114,
     "likes": 0,
     "comments": 0,
@@ -22337,7 +22337,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 43,
     "likes": 2,
     "comments": 0,
@@ -22378,7 +22378,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 73,
     "likes": 3,
     "comments": 0,
@@ -22419,7 +22419,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 912,
     "likes": 32,
     "comments": 1,
@@ -22460,7 +22460,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 105,
     "likes": 4,
     "comments": 0,
@@ -22501,7 +22501,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 82,
     "likes": 2,
     "comments": 0,
@@ -22542,7 +22542,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 83,
     "likes": 4,
     "comments": 0,
@@ -22583,7 +22583,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 55,
     "likes": 4,
     "comments": 0,
@@ -22627,7 +22627,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1397,
     "likes": 32,
     "comments": 0,
@@ -22667,7 +22667,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1542,
     "likes": 16,
     "comments": 0,
@@ -22707,7 +22707,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 41,
     "likes": 3,
     "comments": 0,
@@ -22747,7 +22747,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 2410,
     "likes": 65,
     "comments": 1,
@@ -22787,7 +22787,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1613,
     "likes": 38,
     "comments": 0,
@@ -22827,7 +22827,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 136,
     "likes": 1,
     "comments": 0,
@@ -22867,7 +22867,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 603,
     "likes": 12,
     "comments": 0,
@@ -22907,7 +22907,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 421,
     "likes": 11,
     "comments": 1,
@@ -22947,7 +22947,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 25,
     "likes": 1,
     "comments": 0,
@@ -22987,7 +22987,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 256,
     "likes": 2,
     "comments": 1,
@@ -23027,7 +23027,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 103,
     "likes": 7,
     "comments": 0,
@@ -23067,7 +23067,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 344,
     "likes": 9,
     "comments": 0,
@@ -23107,7 +23107,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 27,
     "likes": 1,
     "comments": 0,
@@ -23147,7 +23147,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 199,
     "likes": 3,
     "comments": 0,
@@ -23192,7 +23192,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1763,
     "likes": 29,
     "comments": 0,
@@ -23233,7 +23233,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 31,
     "likes": 0,
     "comments": 0,
@@ -23274,7 +23274,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 37,
     "likes": 0,
     "comments": 0,
@@ -23315,7 +23315,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1265,
     "likes": 14,
     "comments": 0,
@@ -23356,7 +23356,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1455,
     "likes": 36,
     "comments": 1,
@@ -23397,7 +23397,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 72,
     "likes": 3,
     "comments": 0,
@@ -23438,7 +23438,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 346,
     "likes": 1,
     "comments": 1,
@@ -23479,7 +23479,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 52,
     "likes": 2,
     "comments": 0,
@@ -23520,7 +23520,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1307,
     "likes": 17,
     "comments": 0,
@@ -23561,7 +23561,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 71,
     "likes": 1,
     "comments": 0,
@@ -23602,7 +23602,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 407,
     "likes": 2,
     "comments": 2,
@@ -23644,7 +23644,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 950,
     "likes": 18,
     "comments": 0,
@@ -23686,7 +23686,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 162,
     "likes": 6,
     "comments": 0,
@@ -23728,7 +23728,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 34,
     "likes": 0,
     "comments": 0,
@@ -23770,7 +23770,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 610,
     "likes": 8,
     "comments": 0,
@@ -23812,7 +23812,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 117,
     "likes": 1,
     "comments": 0,
@@ -23854,7 +23854,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 294,
     "likes": 3,
     "comments": 0,
@@ -23896,7 +23896,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 247,
     "likes": 3,
     "comments": 0,
@@ -23938,12 +23938,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 208,
     "likes": 1,
     "comments": 0,
     "views_7d": 0,
-    "views_30d": 2
+    "views_30d": 1
    },
    "features": {
     "hook_type": "statement",
@@ -23980,7 +23980,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 341,
     "likes": 5,
     "comments": 0,
@@ -24022,12 +24022,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 30,
     "likes": 1,
     "comments": 0,
     "views_7d": 0,
-    "views_30d": 2
+    "views_30d": 0
    },
    "features": {
     "hook_type": "you / your",
@@ -24064,7 +24064,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 762,
     "likes": 9,
     "comments": 2,
@@ -24107,7 +24107,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 770,
     "likes": 4,
     "comments": 0,
@@ -24150,7 +24150,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1489,
     "likes": 11,
     "comments": 2,
@@ -24193,7 +24193,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 2849,
     "likes": 31,
     "comments": 1,
@@ -24236,7 +24236,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 2206,
     "likes": 22,
     "comments": 0,
@@ -24279,7 +24279,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 24,
     "likes": 0,
     "comments": 0,
@@ -24322,7 +24322,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 2692,
     "likes": 24,
     "comments": 1,
@@ -24365,7 +24365,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 60,
     "likes": 2,
     "comments": 0,
@@ -24408,7 +24408,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 730,
     "likes": 3,
     "comments": 0,
@@ -24449,7 +24449,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 139,
     "likes": 3,
     "comments": 0,
@@ -24490,7 +24490,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 39,
     "likes": 1,
     "comments": 0,
@@ -24531,7 +24531,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 7,
     "likes": 0,
     "comments": 0,
@@ -24572,7 +24572,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 16,
     "likes": 0,
     "comments": 0,
@@ -24613,7 +24613,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 287,
     "likes": 2,
     "comments": 0,
@@ -24654,7 +24654,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1231,
     "likes": 18,
     "comments": 0,
@@ -24695,7 +24695,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 36,
     "likes": 1,
     "comments": 0,
@@ -24736,7 +24736,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 132,
     "likes": 2,
     "comments": 0,
@@ -24777,7 +24777,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 58,
     "likes": 2,
     "comments": 0,
@@ -24818,12 +24818,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 17,
     "likes": 1,
     "comments": 0,
     "views_7d": 0,
-    "views_30d": 1
+    "views_30d": 0
    },
    "features": {
     "hook_type": "statement",
@@ -24858,7 +24858,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 276,
     "likes": 7,
     "comments": 4,
@@ -24898,7 +24898,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 312,
     "likes": 4,
     "comments": 0,
@@ -24938,7 +24938,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1884,
     "likes": 11,
     "comments": 0,
@@ -24978,7 +24978,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1125,
     "likes": 18,
     "comments": 1,
@@ -25018,7 +25018,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1706,
     "likes": 13,
     "comments": 0,
@@ -25058,7 +25058,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 255,
     "likes": 3,
     "comments": 1,
@@ -25098,7 +25098,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1498,
     "likes": 25,
     "comments": 0,
@@ -25138,7 +25138,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 80,
     "likes": 1,
     "comments": 0,
@@ -25178,7 +25178,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 2916,
     "likes": 35,
     "comments": 3,
@@ -25218,7 +25218,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 201,
     "likes": 3,
     "comments": 1,
@@ -25258,7 +25258,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 180,
     "likes": 2,
     "comments": 0,
@@ -25298,7 +25298,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 125,
     "likes": 2,
     "comments": 0,
@@ -25338,7 +25338,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 243,
     "likes": 4,
     "comments": 0,
@@ -25378,7 +25378,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 29,
     "likes": 1,
     "comments": 0,
@@ -25418,7 +25418,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 81,
     "likes": 3,
     "comments": 0,
@@ -25458,7 +25458,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 193,
     "likes": 1,
     "comments": 0,
@@ -25499,7 +25499,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 337,
     "likes": 7,
     "comments": 0,
@@ -25540,7 +25540,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 189,
     "likes": 1,
     "comments": 0,
@@ -25581,7 +25581,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 55,
     "likes": 1,
     "comments": 0,
@@ -25622,7 +25622,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 555,
     "likes": 13,
     "comments": 0,
@@ -25663,7 +25663,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 2451,
     "likes": 37,
     "comments": 0,
@@ -25704,7 +25704,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1107,
     "likes": 34,
     "comments": 1,
@@ -25745,7 +25745,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 414,
     "likes": 13,
     "comments": 0,
@@ -25786,7 +25786,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 633,
     "likes": 6,
     "comments": 2,
@@ -25827,7 +25827,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 7,
     "likes": 0,
     "comments": 0,
@@ -25868,7 +25868,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 7,
     "likes": 0,
     "comments": 0,
@@ -25909,7 +25909,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 13,
     "likes": 0,
     "comments": 0,
@@ -25950,7 +25950,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 38,
     "likes": 1,
     "comments": 0,
@@ -25991,12 +25991,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 110,
     "likes": 2,
     "comments": 0,
     "views_7d": 0,
-    "views_30d": 2
+    "views_30d": 1
    },
    "features": {
     "hook_type": "statement",
@@ -26031,7 +26031,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 24,
     "likes": 1,
     "comments": 0,
@@ -26071,7 +26071,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 90,
     "likes": 2,
     "comments": 0,
@@ -26111,7 +26111,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 58,
     "likes": 0,
     "comments": 0,
@@ -26151,7 +26151,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 47,
     "likes": 0,
     "comments": 0,
@@ -26191,7 +26191,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 136,
     "likes": 1,
     "comments": 0,
@@ -26231,7 +26231,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 55,
     "likes": 1,
     "comments": 0,
@@ -26271,7 +26271,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 57,
     "likes": 1,
     "comments": 0,
@@ -26311,7 +26311,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 59,
     "likes": 1,
     "comments": 0,
@@ -26351,7 +26351,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 119,
     "likes": 3,
     "comments": 0,
@@ -26391,7 +26391,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 159,
     "likes": 4,
     "comments": 0,
@@ -26431,7 +26431,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 28,
     "likes": 0,
     "comments": 0,
@@ -26471,7 +26471,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 229,
     "likes": 5,
     "comments": 0,
@@ -26511,7 +26511,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 349,
     "likes": 3,
     "comments": 0,
@@ -26551,7 +26551,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 6,
     "likes": 0,
     "comments": 0,
@@ -26591,7 +26591,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 10,
     "likes": 1,
     "comments": 0,
@@ -26631,7 +26631,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 55,
     "likes": 1,
     "comments": 0,
@@ -26671,7 +26671,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 274,
     "likes": 8,
     "comments": 0,
@@ -26711,7 +26711,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 133,
     "likes": 2,
     "comments": 0,
@@ -26751,7 +26751,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 146,
     "likes": 3,
     "comments": 0,
@@ -26791,7 +26791,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 14,
     "likes": 0,
     "comments": 0,
@@ -26831,12 +26831,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 40,
     "likes": 2,
     "comments": 0,
     "views_7d": 0,
-    "views_30d": 1
+    "views_30d": 0
    },
    "features": {
     "hook_type": "statement",
@@ -26871,7 +26871,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 219,
     "likes": 3,
     "comments": 0,
@@ -26913,7 +26913,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 124,
     "likes": 1,
     "comments": 0,
@@ -26955,7 +26955,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 83,
     "likes": 2,
     "comments": 0,
@@ -26997,7 +26997,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 138,
     "likes": 6,
     "comments": 1,
@@ -27037,7 +27037,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 144,
     "likes": 1,
     "comments": 0,
@@ -27077,7 +27077,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 126,
     "likes": 3,
     "comments": 0,
@@ -27117,7 +27117,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 387,
     "likes": 7,
     "comments": 1,
@@ -27157,12 +27157,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 118,
     "likes": 6,
     "comments": 1,
     "views_7d": 2,
-    "views_30d": 3
+    "views_30d": 2
    },
    "features": {
     "hook_type": "statement",
@@ -27197,7 +27197,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 147,
     "likes": 2,
     "comments": 0,
@@ -27237,7 +27237,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 106,
     "likes": 3,
     "comments": 0,
@@ -27277,7 +27277,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 68,
     "likes": 2,
     "comments": 0,
@@ -27317,7 +27317,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 53,
     "likes": 0,
     "comments": 0,
@@ -27357,7 +27357,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 61,
     "likes": 2,
     "comments": 0,
@@ -27397,7 +27397,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 46,
     "likes": 1,
     "comments": 0,
@@ -27437,7 +27437,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 70,
     "likes": 6,
     "comments": 0,
@@ -27477,7 +27477,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 429,
     "likes": 17,
     "comments": 0,
@@ -27517,7 +27517,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 205,
     "likes": 3,
     "comments": 0,
@@ -27557,7 +27557,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 439,
     "likes": 6,
     "comments": 0,
@@ -27597,7 +27597,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 77,
     "likes": 3,
     "comments": 0,
@@ -27637,7 +27637,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 14,
     "likes": 0,
     "comments": 0,
@@ -27678,7 +27678,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 16,
     "likes": 1,
     "comments": 0,
@@ -27719,7 +27719,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 16,
     "likes": 0,
     "comments": 0,
@@ -27760,7 +27760,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1172,
     "likes": 15,
     "comments": 1,
@@ -27801,7 +27801,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 3,
     "likes": 0,
     "comments": 0,
@@ -27842,7 +27842,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 484,
     "likes": 8,
     "comments": 0,
@@ -27883,7 +27883,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1598,
     "likes": 33,
     "comments": 3,
@@ -27924,7 +27924,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 59,
     "likes": 3,
     "comments": 0,
@@ -27965,7 +27965,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1666,
     "likes": 25,
     "comments": 6,
@@ -28006,7 +28006,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1310,
     "likes": 16,
     "comments": 2,
@@ -28047,7 +28047,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 872,
     "likes": 11,
     "comments": 1,
@@ -28088,7 +28088,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 637,
     "likes": 14,
     "comments": 0,
@@ -28129,7 +28129,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 77,
     "likes": 3,
     "comments": 0,
@@ -28170,7 +28170,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 358,
     "likes": 6,
     "comments": 0,
@@ -28210,7 +28210,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 339,
     "likes": 1,
     "comments": 0,
@@ -28250,7 +28250,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 138,
     "likes": 1,
     "comments": 0,
@@ -28290,7 +28290,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 33,
     "likes": 0,
     "comments": 0,
@@ -28330,7 +28330,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 253,
     "likes": 7,
     "comments": 0,
@@ -28370,7 +28370,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1172,
     "likes": 24,
     "comments": 0,
@@ -28410,7 +28410,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 442,
     "likes": 5,
     "comments": 0,
@@ -28450,7 +28450,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 25,
     "likes": 2,
     "comments": 0,
@@ -28490,7 +28490,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 130,
     "likes": 1,
     "comments": 0,
@@ -28530,7 +28530,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1357,
     "likes": 8,
     "comments": 0,
@@ -28570,7 +28570,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 87,
     "likes": 2,
     "comments": 0,
@@ -28610,7 +28610,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 98,
     "likes": 5,
     "comments": 0,
@@ -28650,7 +28650,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 520,
     "likes": 15,
     "comments": 0,
@@ -28691,7 +28691,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1062,
     "likes": 9,
     "comments": 0,
@@ -28732,7 +28732,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1202,
     "likes": 11,
     "comments": 0,
@@ -28773,7 +28773,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 955,
     "likes": 17,
     "comments": 1,
@@ -28814,7 +28814,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 539,
     "likes": 4,
     "comments": 0,
@@ -28855,7 +28855,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 132,
     "likes": 3,
     "comments": 0,
@@ -28896,7 +28896,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 64,
     "likes": 1,
     "comments": 0,
@@ -28937,7 +28937,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1860,
     "likes": 48,
     "comments": 2,
@@ -28977,7 +28977,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 47,
     "likes": 0,
     "comments": 0,
@@ -29017,7 +29017,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 880,
     "likes": 12,
     "comments": 2,
@@ -29057,7 +29057,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 96,
     "likes": 2,
     "comments": 1,
@@ -29097,7 +29097,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 70,
     "likes": 0,
     "comments": 0,
@@ -29137,7 +29137,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 111,
     "likes": 0,
     "comments": 0,
@@ -29177,7 +29177,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 119,
     "likes": 1,
     "comments": 0,
@@ -29217,7 +29217,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1334,
     "likes": 6,
     "comments": 0,
@@ -29257,7 +29257,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 70,
     "likes": 1,
     "comments": 0,
@@ -29297,7 +29297,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 210,
     "likes": 4,
     "comments": 0,
@@ -29337,7 +29337,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 2618,
     "likes": 151,
     "comments": 8,
@@ -29377,7 +29377,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 363,
     "likes": 4,
     "comments": 1,
@@ -29417,7 +29417,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 13,
     "likes": 0,
     "comments": 0,
@@ -29457,7 +29457,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 190,
     "likes": 1,
     "comments": 2,
@@ -29497,7 +29497,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 329,
     "likes": 4,
     "comments": 0,
@@ -29537,7 +29537,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1764,
     "likes": 53,
     "comments": 0,
@@ -29577,7 +29577,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 184,
     "likes": 6,
     "comments": 0,
@@ -29617,7 +29617,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 25,
     "likes": 0,
     "comments": 0,
@@ -29657,7 +29657,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 10,
     "likes": 0,
     "comments": 0,
@@ -29697,7 +29697,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 488,
     "likes": 2,
     "comments": 1,
@@ -29737,7 +29737,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 45,
     "likes": 1,
     "comments": 0,
@@ -29777,7 +29777,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 91,
     "likes": 2,
     "comments": 0,
@@ -29818,7 +29818,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 504,
     "likes": 15,
     "comments": 0,
@@ -29859,7 +29859,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 635,
     "likes": 22,
     "comments": 0,
@@ -29900,12 +29900,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 366,
     "likes": 7,
     "comments": 0,
     "views_7d": 3,
-    "views_30d": 12
+    "views_30d": 11
    },
    "features": {
     "hook_type": "statement",
@@ -29941,7 +29941,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 19,
     "likes": 0,
     "comments": 0,
@@ -29984,7 +29984,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 29,
     "likes": 0,
     "comments": 0,
@@ -30027,7 +30027,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 5,
     "likes": 0,
     "comments": 0,
@@ -30070,7 +30070,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 32,
     "likes": 2,
     "comments": 0,
@@ -30113,7 +30113,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 11,
     "likes": 1,
     "comments": 0,
@@ -30156,7 +30156,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 132,
     "likes": 2,
     "comments": 0,
@@ -30199,7 +30199,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 326,
     "likes": 3,
     "comments": 0,
@@ -30237,7 +30237,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 2095,
     "likes": 92,
     "comments": 21,
@@ -30277,7 +30277,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 473,
     "likes": 12,
     "comments": 0,
@@ -30317,7 +30317,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 113,
     "likes": 2,
     "comments": 0,
@@ -30357,7 +30357,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 78,
     "likes": 0,
     "comments": 0,
@@ -30397,7 +30397,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 102,
     "likes": 5,
     "comments": 0,
@@ -30437,12 +30437,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 287,
     "likes": 8,
     "comments": 0,
     "views_7d": 12,
-    "views_30d": 23
+    "views_30d": 20
    },
    "features": {
     "hook_type": "statement",
@@ -30477,7 +30477,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 178,
     "likes": 6,
     "comments": 0,
@@ -30517,7 +30517,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 91,
     "likes": 1,
     "comments": 0,
@@ -30557,7 +30557,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 71,
     "likes": 0,
     "comments": 0,
@@ -30597,7 +30597,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 89,
     "likes": 2,
     "comments": 0,
@@ -30637,7 +30637,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 317,
     "likes": 2,
     "comments": 0,
@@ -30678,12 +30678,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 489,
     "likes": 4,
     "comments": 0,
     "views_7d": 5,
-    "views_30d": 7
+    "views_30d": 6
    },
    "features": {
     "hook_type": "statement",
@@ -30719,12 +30719,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 2329,
     "likes": 25,
     "comments": 1,
     "views_7d": 62,
-    "views_30d": 91
+    "views_30d": 86
    },
    "features": {
     "hook_type": "statement",
@@ -30760,12 +30760,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
-    "views": 3769,
+    "as_of": "2026-12-20",
+    "views": 3770,
     "likes": 47,
     "comments": 3,
-    "views_7d": 102,
-    "views_30d": 168
+    "views_7d": 103,
+    "views_30d": 158
    },
    "features": {
     "hook_type": "statement",
@@ -30785,7 +30785,7 @@
    },
    "age_days": 1704,
    "views_per_day": 2.2,
-   "lift": 23.19
+   "lift": 23.2
   },
   {
    "id": "yt:nC-PDhLC2XA",
@@ -30801,7 +30801,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 82,
     "likes": 3,
     "comments": 0,
@@ -30842,7 +30842,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 63,
     "likes": 2,
     "comments": 0,
@@ -30883,7 +30883,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 31,
     "likes": 0,
     "comments": 1,
@@ -30924,7 +30924,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 32,
     "likes": 0,
     "comments": 0,
@@ -30965,7 +30965,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 45,
     "likes": 2,
     "comments": 0,
@@ -31006,7 +31006,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 212,
     "likes": 7,
     "comments": 1,
@@ -31046,7 +31046,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 35,
     "likes": 0,
     "comments": 0,
@@ -31086,7 +31086,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 18,
     "likes": 1,
     "comments": 0,
@@ -31128,7 +31128,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 2244,
     "likes": 74,
     "comments": 3,
@@ -31170,7 +31170,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 66,
     "likes": 3,
     "comments": 0,
@@ -31212,7 +31212,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 56,
     "likes": 2,
     "comments": 0,
@@ -31254,7 +31254,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 32,
     "likes": 0,
     "comments": 0,
@@ -31294,7 +31294,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 57,
     "likes": 0,
     "comments": 0,
@@ -31334,7 +31334,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 82,
     "likes": 2,
     "comments": 0,
@@ -31374,7 +31374,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 47,
     "likes": 4,
     "comments": 0,
@@ -31414,7 +31414,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 44,
     "likes": 1,
     "comments": 0,
@@ -31454,7 +31454,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 13,
     "likes": 3,
     "comments": 0,
@@ -31495,7 +31495,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 9,
     "likes": 2,
     "comments": 0,
@@ -31536,7 +31536,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 24,
     "likes": 2,
     "comments": 0,
@@ -31577,7 +31577,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 57,
     "likes": 2,
     "comments": 0,
@@ -31618,7 +31618,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 18,
     "likes": 3,
     "comments": 0,
@@ -31659,7 +31659,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1116,
     "likes": 9,
     "comments": 0,
@@ -31700,12 +31700,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1091,
     "likes": 21,
     "comments": 0,
     "views_7d": 2,
-    "views_30d": 7
+    "views_30d": 6
    },
    "features": {
     "hook_type": "you / your",
@@ -31740,7 +31740,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 260,
     "likes": 9,
     "comments": 0,
@@ -31780,7 +31780,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 70,
     "likes": 2,
     "comments": 0,
@@ -31820,7 +31820,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 165,
     "likes": 2,
     "comments": 0,
@@ -31860,7 +31860,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 150,
     "likes": 3,
     "comments": 0,
@@ -31900,7 +31900,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 13,
     "likes": 1,
     "comments": 0,
@@ -31940,7 +31940,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 44,
     "likes": 0,
     "comments": 0,
@@ -31980,7 +31980,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 190,
     "likes": 2,
     "comments": 0,
@@ -32020,7 +32020,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 18,
     "likes": 1,
     "comments": 0,
@@ -32061,7 +32061,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 46,
     "likes": 2,
     "comments": 0,
@@ -32102,7 +32102,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 291,
     "likes": 2,
     "comments": 0,
@@ -32143,7 +32143,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 123,
     "likes": 6,
     "comments": 0,
@@ -32186,7 +32186,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 56,
     "likes": 3,
     "comments": 1,
@@ -32226,7 +32226,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 217,
     "likes": 4,
     "comments": 0,
@@ -32268,7 +32268,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1266,
     "likes": 14,
     "comments": 3,
@@ -32308,7 +32308,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 160,
     "likes": 0,
     "comments": 0,
@@ -32349,7 +32349,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 89,
     "likes": 2,
     "comments": 0,
@@ -32389,7 +32389,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 89,
     "likes": 1,
     "comments": 0,
@@ -32431,7 +32431,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 172,
     "likes": 0,
     "comments": 0,
@@ -32472,7 +32472,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 237,
     "likes": 2,
     "comments": 1,
@@ -32514,7 +32514,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 12,
     "likes": 0,
     "comments": 0,
@@ -32554,7 +32554,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 93,
     "likes": 1,
     "comments": 0,
@@ -32595,7 +32595,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 93,
     "likes": 0,
     "comments": 0,
@@ -32636,7 +32636,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 15,
     "likes": 1,
     "comments": 0,
@@ -32676,7 +32676,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 527,
     "likes": 8,
     "comments": 1,
@@ -32716,7 +32716,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 385,
     "likes": 5,
     "comments": 0,
@@ -32758,7 +32758,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 943,
     "likes": 16,
     "comments": 3,
@@ -32796,7 +32796,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 162,
     "likes": 5,
     "comments": 1,
@@ -32834,7 +32834,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 62,
     "likes": 2,
     "comments": 0,
@@ -32872,7 +32872,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 198,
     "likes": 3,
     "comments": 0,
@@ -32910,7 +32910,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 768,
     "likes": 5,
     "comments": 0,
@@ -32948,7 +32948,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 2011,
     "likes": 9,
     "comments": 1,
@@ -32986,7 +32986,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 82,
     "likes": 2,
     "comments": 0,
@@ -33024,7 +33024,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 336,
     "likes": 3,
     "comments": 11,
@@ -33062,7 +33062,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 57,
     "likes": 7,
     "comments": 0,
@@ -33104,7 +33104,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 108,
     "likes": 3,
     "comments": 0,
@@ -33142,7 +33142,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 42,
     "likes": 2,
     "comments": 0,
@@ -33183,12 +33183,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 961,
     "likes": 18,
     "comments": 1,
     "views_7d": 25,
-    "views_30d": 53
+    "views_30d": 52
    },
    "features": {
     "hook_type": "statement",
@@ -33224,7 +33224,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 284,
     "likes": 3,
     "comments": 0,
@@ -33262,7 +33262,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 335,
     "likes": 3,
     "comments": 0,
@@ -33300,7 +33300,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 532,
     "likes": 4,
     "comments": 0,
@@ -33338,7 +33338,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 671,
     "likes": 27,
     "comments": 0,
@@ -33376,7 +33376,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 295,
     "likes": 3,
     "comments": 0,
@@ -33414,7 +33414,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 374,
     "likes": 7,
     "comments": 0,
@@ -33452,7 +33452,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 141,
     "likes": 0,
     "comments": 0,
@@ -33491,7 +33491,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 86,
     "likes": 5,
     "comments": 0,
@@ -33535,12 +33535,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 173,
     "likes": 6,
     "comments": 1,
     "views_7d": 7,
-    "views_30d": 12
+    "views_30d": 10
    },
    "features": {
     "hook_type": "you / your",
@@ -33578,7 +33578,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 101,
     "likes": 0,
     "comments": 0,
@@ -33620,7 +33620,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 35,
     "likes": 3,
     "comments": 0,
@@ -33661,7 +33661,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 38,
     "likes": 3,
     "comments": 0,
@@ -33702,7 +33702,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 40,
     "likes": 1,
     "comments": 0,
@@ -33743,7 +33743,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 32,
     "likes": 2,
     "comments": 0,
@@ -33784,7 +33784,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 31,
     "likes": 0,
     "comments": 0,
@@ -33826,7 +33826,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 16,
     "likes": 1,
     "comments": 0,
@@ -33868,12 +33868,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 43,
     "likes": 0,
     "comments": 1,
     "views_7d": 0,
-    "views_30d": 1
+    "views_30d": 0
    },
    "features": {
     "hook_type": "statement",
@@ -33909,7 +33909,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 41,
     "likes": 1,
     "comments": 1,
@@ -33950,7 +33950,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 169,
     "likes": 5,
     "comments": 0,
@@ -33992,7 +33992,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 91,
     "likes": 4,
     "comments": 1,
@@ -34036,7 +34036,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 622,
     "likes": 12,
     "comments": 2,
@@ -34077,7 +34077,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 55,
     "likes": 1,
     "comments": 0,
@@ -34118,7 +34118,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 27,
     "likes": 0,
     "comments": 0,
@@ -34159,7 +34159,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 95,
     "likes": 4,
     "comments": 0,
@@ -34201,7 +34201,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 55,
     "likes": 1,
     "comments": 0,
@@ -34242,7 +34242,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 92,
     "likes": 3,
     "comments": 1,
@@ -34283,7 +34283,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 30,
     "likes": 0,
     "comments": 0,
@@ -34325,7 +34325,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 31,
     "likes": 1,
     "comments": 0,
@@ -34367,12 +34367,12 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 1573,
     "likes": 51,
     "comments": 3,
     "views_7d": 2,
-    "views_30d": 3
+    "views_30d": 2
    },
    "features": {
     "hook_type": "statement",
@@ -34409,7 +34409,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 32,
     "likes": 1,
     "comments": 1,
@@ -34450,7 +34450,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 47,
     "likes": 3,
     "comments": 0,
@@ -34492,7 +34492,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 17,
     "likes": 2,
     "comments": 0,
@@ -34534,7 +34534,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 20,
     "likes": 0,
     "comments": 0,
@@ -34575,7 +34575,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 21,
     "likes": 0,
     "comments": 0,
@@ -34616,7 +34616,7 @@
    "source": "youtube-api",
    "first_seen": "2026-10-25",
    "stats": {
-    "as_of": "2026-12-19",
+    "as_of": "2026-12-20",
     "views": 468,
     "likes": 18,
     "comments": 1,

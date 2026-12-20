@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-19T22:23:21.111Z",
+ "generatedAt": "2026-12-20T01:52:11.712Z",
  "rule": "youtube.views counts only videos in the podcast playlist; clips (shorts) are reported separately and are never plays or downloads",
  "playlist": "PLGLC3-iJIHRQBUXr2D4FfHv7tCyn6wqyu",
- "snapshots": 44,
+ "snapshots": 45,
  "first": "2026-10-25",
- "latest": "2026-12-19",
+ "latest": "2026-12-20",
  "episodes": [
   {
    "number": 268,
@@ -923,7 +923,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 19,
-    "views": 21394
+    "views": 21393
    },
    "minis": {
     "count": 0,
@@ -4837,7 +4837,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 12,
-    "views": 6121
+    "views": 6122
    },
    "minis": {
     "count": 0,

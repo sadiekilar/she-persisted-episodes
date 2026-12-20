@@ -1,41 +1,44 @@
 # social insights
 
-Generated 2026-12-19 from index/social/posts.json. lift = views / median views of settled posts (14+ days old) of the same platform and kind. Values are medians of lift across posts with that feature; n is the number of posts. Read patterns only where n is 8 or more.
+Generated 2026-12-20 from index/social/posts.json. lift = views / median views of settled posts (14+ days old) of the same platform and kind. Values are medians of lift across posts with that feature; n is the number of posts. Read patterns only where n is 8 or more.
 
 ## playbook (Claude's read of the numbers)
 
-## what travels
-all data is youtube; shorts are the only format with real sample sizes.
-- **one CAPS word, not more.** n=210, lift 0.80, vs 0.29 with none and 0.19 with two. 3+ caps drops to about 0.25. e.g. "how our CHILDHOOD affects our current emotions" (2.62).
-- **short hooks.** ≤6 words: n=67, lift 0.94, vs 0.44 at 7–11 and 0.15 at 12+. e.g. "ANXIETY 101" (2.47).
-- **no digits in the hook.** n=217, lift 1.0, vs 0.18 with a number. e.g. "TEEN SLEEP NEEDS" (2.64).
-- **1–2 hashtags.** n=222, lift 1.0, vs 0.17 with none. this may overlap with the other features, and no top post quotes a hashtag.
-- **"this is" openers.** n=14, lift 1.29, 79% above baseline. no top post uses it, so I have no real hook to quote.
-- **topics.** social media (n=34, 1.10), troubled teen industry (n=28, 1.0), depression (n=122, 0.83), relationships (n=133, 0.82). e.g. "Red Flags That You Don't Have Enough BOUNDARIES" (2.55).
+**what travels**
 
-## what sinks
-- **long hooks (12+ words).** n=107, lift 0.15, only 8% above baseline.
-- **numbers and "10 things" lists.** n=372, lift 0.18. e.g. "10 Coping Skills You NEED to Know" (0.01).
-- **trauma, body image and anxiety shorts.** trauma n=29 (0.08), body image n=34 (0.19), anxiety n=47 (0.22).
-- **caveat:** most bottom posts are old 2022 uploads with under 15 views, so some of this is age, not wording.
+- **short hooks (≤6 words).** n=67, lift 0.94 vs 0.44 for medium and 0.15 for long (n=107). shorts of 12+ words are the clearest drag. example: "THIS is Your Number One Goal in College Apps" is long, so aim for the short end.
+- **exactly one CAPS word.** n=210, lift 0.80, against 0.19–0.29 for zero, two, three or more. one word of emphasis works, a pile of them doesn't. example: "how our CHILDHOOD affects our current emotions" (2.62).
+- **no number in a short hook.** n=217, lift 1.00 vs 0.18 with a number (n=372). "this is" openers are the best hook type at n=14, lift 1.29, with 79% above baseline.
+- **1–2 hashtags on shorts.** n=222, lift 1.00 vs 0.17 with none (n=367).
+- **topics on shorts.** social media (n=34, 1.10), troubled teen industry (n=28, 1.00), depression (n=122, 0.83), relationships (n=133, 0.82), dbt (n=127, 0.79). example: "A Therapist's Advice on BOUNDARIES" (2.54).
+- **episodes: topic and curiosity titles.** troubled teen industry (n=11, 1.25) beats the baseline. example: "198. Chrysalis School Montana: My Troubled Teen Industry Experience" (22.66). "i wish i knew" and numbered lists look strong but n=4 each, so that's thin.
+- **minis with a number.** n=7, lift 4.45, though this is under 8 and thin. example: "MINI: 5 Ways to Form a SECURE ATTACHMENT in 5 Mins!" (16.37).
 
-## phrasings to reuse
+**what sinks**
+
+- **long shorts (12+ words).** n=107, lift 0.15, only 8% above 1.
+- **numbers and no hashtags on shorts.** lift 0.18 and 0.17.
+- **"watch this if", "stop / never", "how to".** "how to" is n=33 at 0.28. the other two are n=7 and n=6, so thin.
+- **anxiety, trauma, body image, college shorts.** n=29–68, lifts 0.08–0.27. example: "EXTERNAL FACTORS IMPACTING SLEEP?" (0.01).
+
+**phrasings to reuse**
+
 - this is ___
-- what ___ actually looks like
-- the truth about ___
-- why ___ feels so hard
-- how ___ affects our emotions
-- red flags for ___
 - a therapist's advice on ___
+- how our ___ affects our emotions
+- red flags that you don't have enough ___
 - ___ 101
+- what if part of you doesn't want ___?
+- how to help someone who ___ (without making it worse)
+- why your ___ can be so lonely
+- ___ is more common than you think
 
-the "this is" and "truth" templates come from hook-type lifts (1.29 and 0.82), not from quoted winners. keep each to one CAPS word and under 7 words.
+**how sadie edits**
 
-## how sadie edits
-- **she cuts hashtags and rewrites drafts heavily.** all 41 logged edits changed the draft (similarity about 0.45–0.7). the posted titles have no hashtags, which runs against the 1–2 hashtag lift above.
-- **she swaps "this is..." drafts for plain topic titles.** these usually add the guest, episode number or "She Persisted" tag, e.g. "What Does Self-Invalidation Sound Like?! | She Persisted Podcast Ep. 175". the data shows "this is" doing well, so that's worth testing.
-- **she turns abstract lines into direct questions or labels, with "?!" or "!!" and one or two CAPS words.** e.g. "Are You Consistently in BAD Relationships?!"
-- **the posted titles run long, which conflicts with the short-hook lift.** the edits log has no performance data, so I can't say whether her edits help.
+- **she drops the hashtags from the hook text.** nearly every draft had two hashtags, and none of the posted titles do.
+- **she lengthens and labels.** drafts are short and punchy, while posted titles are often longer with "| She Persisted Ep. ___" and the guest name. this runs against the short-hook lift, so test it.
+- **she uses topic-forward framings.** "this is why…" drafts became "Are You Consistently in BAD Relationships?!" and "what your procrastination REALLY means about you".
+- **she keeps CAPS on one word** and adds "?!" or "!!" often, and uses "MINI:" with "5 mins" on minis.
 
 ## youtube:short (589 posts with a lift; baseline 991 views)
 
@@ -285,13 +288,13 @@ the "this is" and "truth" templates come from hook-type lifts (1.29 and 0.82), n
 
 **top posts**
 
-- 55× · 8937 views · ep 228 · 228. dr. angela duckworth on how to be gritty + set yourself up for SUCCESS!
+- 55× · 8938 views · ep 228 · 228. dr. angela duckworth on how to be gritty + set yourself up for SUCCESS!
 - 34.41× · 5591 views · ep 261 · 261. what if part of you doesn’t want to get better? (feat. dr. blaise aguirre)
 - 30.87× · 5016 views · ep 220 · 220. how to succeed as a psychology major (& what we wish we knew sooner)
-- 23.19× · 3769 views · ep 96 · 96. Eileen Kelly on DBT at McLean, Her Treatment Takeaways, + the Day-to-Day of Living in a Mental Hosptial
+- 23.2× · 3770 views · ep 96 · 96. Eileen Kelly on DBT at McLean, Her Treatment Takeaways, + the Day-to-Day of Living in a Mental Hosptial
 - 22.66× · 3683 views · ep 198 · 198. Chrysalis School Montana: My Troubled Teen Industry Experience
 - 20.65× · 3356 views · ep 197 · 197. Life After The Program feat. Netflix Director & TTI Survivor Katherine Kubler
-- 19.61× · 3187 views · ep 254 · 254. how to help someone who doesn’t want help (without making it worse)
+- 19.63× · 3190 views · ep 254 · 254. how to help someone who doesn’t want help (without making it worse)
 - 7.79× · 1266 views · ep 77 · 77. Dr. Kojo Sarfo on ADHD in Women: Presentations, Diagnosis, and Treatment
 - 7.61× · 1236 views · ep 211 · 211. grit (I took angela duckworth's class at upenn)
 - 6.87× · 1116 views · ep 86 · 86. The Teenage Girl's Guide to Increasing Confidence, Self-Esteem, and Self-Love feat. The Teen Life Coach, Sami Halvorsen
