@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T11:26:30.717Z",
+ "generatedAt": "2026-12-21T13:55:37.805Z",
  "note": "lift = views / median views of settled posts (14+ days old) of the same platform and kind. Values are medians of lift across posts with that feature; n is the number of posts. Read patterns only where n is 8 or more.",
  "baselines": {
   "youtube:episode": {
@@ -57,7 +57,7 @@
      },
      "question": {
       "n": 58,
-      "median_lift": 0.35,
+      "median_lift": 0.36,
       "share_above_1": 31
      },
      "you / your": {
@@ -691,12 +691,12 @@
      },
      "high school": {
       "n": 1,
-      "median_lift": 3.4,
+      "median_lift": 3.42,
       "share_above_1": 100
      },
      "therapy": {
       "n": 1,
-      "median_lift": 3.4,
+      "median_lift": 3.42,
       "share_above_1": 100
      },
      "adhd": {
@@ -711,7 +711,7 @@
      },
      "trauma": {
       "n": 17,
-      "median_lift": 1.1,
+      "median_lift": 1.11,
       "share_above_1": 53
      },
      "career": {
@@ -828,8 +828,8 @@
      "id": "yt:CWCjSR8_f20",
      "episode": 228,
      "hook": "228. dr. angela duckworth on how to be gritty + set yourself up for SUCCESS!",
-     "lift": 55.03,
-     "views": 8943,
+     "lift": 55.1,
+     "views": 8954,
      "published": "2025-08-17",
      "hook_type": "statement"
     },
@@ -846,8 +846,8 @@
      "id": "yt:I1sqLxG8BTQ",
      "episode": 220,
      "hook": "220. how to succeed as a psychology major (& what we wish we knew sooner)",
-     "lift": 30.94,
-     "views": 5027,
+     "lift": 31.16,
+     "views": 5064,
      "published": "2025-05-13",
      "hook_type": "statement"
     },
@@ -864,8 +864,8 @@
      "id": "yt:d9ffkCTrPpE",
      "episode": 198,
      "hook": "198. Chrysalis School Montana: My Troubled Teen Industry Experience",
-     "lift": 22.67,
-     "views": 3684,
+     "lift": 22.72,
+     "views": 3692,
      "published": "2024-08-18",
      "hook_type": "statement"
     },
@@ -873,8 +873,8 @@
      "id": "yt:YnrQOydrUpU",
      "episode": 197,
      "hook": "197. Life After The Program feat. Netflix Director & TTI Survivor Katherine Kubler",
-     "lift": 20.68,
-     "views": 3360,
+     "lift": 20.81,
+     "views": 3381,
      "published": "2024-08-02",
      "hook_type": "statement"
     },
@@ -882,8 +882,8 @@
      "id": "yt:_oLo33Ndc7Q",
      "episode": 254,
      "hook": "254. how to help someone who doesn’t want help (without making it worse)",
-     "lift": 19.71,
-     "views": 3203,
+     "lift": 20.11,
+     "views": 3268,
      "published": "2026-04-04",
      "hook_type": "statement"
     },

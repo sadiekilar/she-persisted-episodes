@@ -5913,3 +5913,117 @@ why: a vulnerable personal line about why the first ask for help is hardest: it 
 - [youtube] the hardest thing i ever did was ask for help #anxiety #depression
 - [instagram] asking for help meant it was real. it also meant i had people in my corner.
 - [tiktok] asking for help is not WEAK
+
+## ep 59 · 59. How to Discuss Your Mental Health in Your College Application According to a Former USC Admissions Counselor
+
+### moment 1 · 1:11
+why: sadie's own line that you don't have to share your mental health story in an application. it's a clear permission-giving claim that stands alone.
+- [youtube] you don't have to share your MENTAL HEALTH in college apps #collegeapps #mentalhealth
+- [instagram] you do not have to write about your mental health in your college application
+- [tiktok] you don't HAVE to share it
+
+### moment 2 · 7:39
+why: a former admissions reader reframes the fear. showing growth and coping tools makes you a stronger applicant, not a weaker one.
+- [youtube] why mental health makes you a STRONGER applicant #collegeapps #admissions
+- [instagram] a former USC admissions counselor on why talking about mental health helps you
+- [tiktok] what admissions actually thinks
+
+### moment 3 · 8:29
+why: the surprising reframe on the biggest fear. the worry that readers will say "this is too much" is described as "the opposite," with the point that every college student struggles at some point.
+- [youtube] the truth about admissions and MENTAL HEALTH #collegeapps #mentalhealth
+- [instagram] the fear that admissions will see your struggle as "too much" is the opposite of the truth
+- [tiktok] the truth about the "too much" fear
+
+### moment 4 · 8:39
+why: a personal, memorable line from sadie's dad about how to frame the essay. it gives a concrete structure: the ashes, then the growth.
+- [youtube] write the ASHES, focus on the growth #collegeessay #mentalhealth
+- [instagram] my dad's advice for writing about mental health: a phoenix rising from the ashes
+- [tiktok] the phoenix rule for essays
+
+### moment 5 · 9:50
+why: a concrete tip for explaining a bad semester or an outlier grade without sharing details. it lowers the pressure for anyone who isn't ready to say everything.
+- [youtube] how to explain a bad GRADE without oversharing #collegeapps #grades
+- [instagram] a bad semester doesn't need a full explanation. here's what to say instead
+- [tiktok] explain a bad grade in one line
+
+### moment 6 · 6:01
+why: the student-led point. if you're still in the middle of it, you don't have to write about it, and a counselor shouldn't push. it's reassuring and works alone.
+- [youtube] if you're not ready, this is your sign to WAIT #collegeapps #mentalhealth
+- [instagram] if you're still in the middle of it, your essay doesn't have to be about it
+- [tiktok] this is YOUR story to tell
+
+## ep 58 · 58. Maintaining Your Mental Health Throughout The College Application Process (Navigating Rejection, Deferral, and Acceptance)
+
+### moment 1 · 17:36
+why: a clear reframe that takes the personal sting out of rejection: the decision is random and depends on things outside your application, like the reader's mood and time crunch.
+- [youtube] why a college decision is RANDOM #collegeapps #rejection
+- [instagram] it's not about you: what the person reading your application is dealing with
+- [tiktok] this is not about YOU
+
+### moment 2 · 33:45
+why: the "buckets" explanation is concrete and easy to picture, and it names the factors nobody can control, like legacy status and donations. It's validating without being fluffy.
+- [youtube] the BUCKET theory of college admissions #collegeapps #rejection
+- [instagram] two applicants, same stats, one is a legacy kid. that's the whole system.
+- [tiktok] the truth about REJECTION
+
+### moment 3 · 28:18
+why: the "marriage proposal" analogy for deferral is funny and relatable, and the reframe lands right after it: a deferral is not a no.
+- [youtube] a DEFERRAL is not a rejection #collegeapps #deferred
+- [instagram] you asked your dream school to marry you and they said "maybe"
+- [tiktok] this is what a DEFERRAL feels like
+
+### moment 4 · 36:52
+why: it gives a ready-to-use text for setting a boundary on decision day, and it's useful for anyone dreading the "so did you get in??" messages.
+- [youtube] the text to send when it's "not meant to be" #collegeapps #boundaries
+- [instagram] a friend's reply to "how did it go?": "it's not meant to be." that's a boundary.
+- [tiktok] a BOUNDARY text for decision day
+
+### moment 5 · 38:37
+why: a concrete plan for the night decisions come out, with tips like clearing your schedule and lining up distractions. It works for any rejection, not only college.
+- [youtube] your plan for the night you get REJECTED #collegeapps #selfcare
+- [instagram] clear your schedule, pick your show, run the bath. decision night plan:
+- [tiktok] this is your decision night PLAN
+
+### moment 6 · 6:27
+why: it names a real problem, that a school's local scores feel normal when they're far from average. A scroll-stopping reframe for anyone comparing test scores.
+- [youtube] why your SAT score feels bad but isn't #sat #collegeapps
+- [instagram] someone has to weigh down the other end of the scale, and it's okay if it's you
+- [tiktok] why your score feels so HEAVY
+
+## ep 57 · 57. How I Got Into the University of Pennsylvania (My Test Scores, Personal Statement, Supplementals, Activities, Recommendation Advice, Etc)
+
+### moment 1 · 4:34
+why: a personal, relatable line about expecting rejection with thin grades, with a payoff that works for anyone who feels behind on paper.
+- [youtube] i was SURE i'd get rejected #collegeapps #ivyleague
+- [instagram] i had a year and a half of grades and fully expected a no.
+- [tiktok] i was SURE i'd get rejected
+
+### moment 2 · 10:11
+why: a concrete reframe that test scores can move a lot, and that the SAT is a game you can learn.
+- [youtube] this is why the SAT is a GAME #sat #testprep
+- [instagram] people said a hundred points was a lot. i needed way more than that.
+- [tiktok] the SAT is a GAME
+
+### moment 3 · 11:22
+why: names why she shares her exact stats: vague answers about grades and scores make everyone feel more insecure.
+- [youtube] the truth about SECRET stats #collegeapps #comparison
+- [instagram] when nobody shared their scores, i just felt more insecure about mine.
+- [tiktok] the truth about SECRET stats
+
+### moment 4 · 17:16
+why: a clear, usable claim about adding the reach school to your list.
+- [youtube] this is why you apply ANYWAY #collegeapps #reachschools
+- [instagram] if you never apply, the answer is 100% no. so add the school.
+- [tiktok] this is why you apply ANYWAY
+
+### moment 5 · 22:32
+why: the personal essay line about recovery with no miracle cure, only a decision, which speaks to anyone in treatment or healing.
+- [youtube] there was no miracle CURE #mentalhealth #recovery
+- [instagram] there was no happy pill. the miracle was deciding i wanted my life to be different.
+- [tiktok] there was no miracle CURE
+
+### moment 6 · 32:00
+why: a story with concrete steps for helping someone through a panic attack, and a reminder that your compassion shows who you are.
+- [youtube] what to say during a PANIC attack #panicattack #anxiety
+- [instagram] a girl was panicking at a meet, so i took her to the bathroom. here's what i said.
+- [tiktok] helping a stranger through PANIC
