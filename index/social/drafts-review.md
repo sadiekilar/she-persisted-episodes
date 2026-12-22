@@ -6027,3 +6027,117 @@ why: a story with concrete steps for helping someone through a panic attack, and
 - [youtube] what to say during a PANIC attack #panicattack #anxiety
 - [instagram] a girl was panicking at a meet, so i took her to the bathroom. here's what i said.
 - [tiktok] helping a stranger through PANIC
+
+## ep 55 · 55. Mental Health Advice for High School Students
+
+### moment 1 · 5:34
+why: a clear, slightly rebellious claim (you can't give 110% to everything) that works as a standalone idea for anyone burnt out, and the parents-hate-it detail makes it personal.
+- [youtube] the problem with giving 110% to EVERYTHING #burnout #highschool
+- [instagram] my parents hate this philosophy, but you can't give 110% to everything
+- [tiktok] you can't give 110% to everything
+
+### moment 2 · 15:42
+why: a concrete reframe for the late-night panic over unfinished homework, plus a script for what to say to a teacher.
+- [youtube] the assignment will still be there TOMORROW #sleep #school
+- [instagram] the assignment will still be there tomorrow. your sleep won't be.
+- [tiktok] it will still be there tomorrow
+
+### moment 3 · 13:33
+why: a practical tip many students don't know exists, with a clear ask: get the 504 even if you never use it.
+- [youtube] a therapist-approved school hack: get a 504 #504plan #anxiety
+- [instagram] if you have a diagnosis, get a 504, even if you never use it
+- [tiktok] get a 504 even if you don't use it
+
+### moment 4 · 21:35
+why: a personal line about the cost of being a friend's whole support system, which many girls this age have lived. It gives a clear reason to bring in an adult.
+- [youtube] why your friends can't be your THERAPIST #friendship #mentalhealth
+- [instagram] i thought i was everyone's treatment coordinator. here's what it cost me.
+- [tiktok] you are not your friend's therapist
+
+### moment 5 · 23:48
+why: a compassionate reframe on parents who can't meet your needs, with radical acceptance and a next step (build support elsewhere).
+- [youtube] this is what radical ACCEPTANCE with your parents looks like #parents #dbt
+- [instagram] your parents will never be the parents you wish you had. here's what helps.
+- [tiktok] your parents aren't who you wished for
+
+### moment 6 · 30:17
+why: a personal story about a fresh start and choosing friends who aren't built around shared struggle, which gives the advice real stakes. It closes on the point that your own energy counts too.
+- [youtube] how the people around you SHAPE your mental health #friends #highschool
+- [instagram] my friendships changed when nobody knew i'd been in treatment
+- [tiktok] you become who you surround yourself with
+
+## ep 54 · 54. RELATIONSHIPS + Attachment Styles feat. Kirstie Taylor
+
+### moment 1 · 29:39
+why: a concrete, weirdly specific tip for getting over an ex. the breakup list, with the romanticizing explanation, works fully on its own.
+- [youtube] the breakup list that actually WORKS #breakups #relationships
+- [instagram] the breakup list kirstie swears by: write down everything you didn't like
+- [tiktok] the breakup list, explained
+
+### moment 2 · 31:21
+why: a short, quotable reframe on mixed signals that anyone stuck in a situationship can use right away.
+- [youtube] mixed signals are a CLEAR signal #dating #relationships
+- [instagram] mixed signals are a clear signal. someone who wants you will show it.
+- [tiktok] mixed signals are a clear signal
+
+### moment 3 · 11:56
+why: a plain-language walkthrough of the three attachment styles, using the pre-k drop-off example. it's the most shareable explainer in the episode.
+- [youtube] ATTACHMENT styles 101 #attachmentstyles #relationships
+- [instagram] what did you do when your parents left you at pre-k? it says a lot.
+- [tiktok] attachment styles 101
+
+### moment 4 · 17:00
+why: a reframe on boundaries (they keep you safe, not people out) plus the beach and stick metaphor. it's visual and easy to remember.
+- [youtube] the problem with how we think about BOUNDARIES #boundaries #healing
+- [instagram] boundaries aren't meant to keep people out. they're meant to keep you safe.
+- [tiktok] boundaries aren't walls
+
+### moment 5 · 32:59
+why: a direct answer to "how do i end it without ghosting," with a simple text that works. it also reframes ghosting as hurting someone more.
+- [youtube] why GHOSTING hurts more than the honest text #ghosting #dating
+- [instagram] ghosting someone doesn't spare their feelings. here's what to say instead.
+- [tiktok] how to end it without ghosting
+
+### moment 6 · 26:12
+why: a clear, three-part breakup plan that opens with a blunt, doable step (unfollow your ex), and the no-contact window gives it a concrete timeframe.
+- [youtube] how to help yourself get over an EX #breakups #healing
+- [instagram] unfollow your ex. give it three to four months. you're not doing yourself any favors.
+- [tiktok] unfollow your ex. seriously.
+
+## ep 53 · 53. How to Write Pitch Emails, Building Influencer Relationships, Using Social Media to Improve Body Confidence, + Podcast Tips feat. Camila Vola
+
+### moment 1 · 8:45
+why: a concrete, honest answer to a question lots of small creators have: why long, gushing dms get ignored and how to engage first.
+- [youtube] How to Pitch a BIGGER Creator #pitching #podcasting
+- [instagram] the problem with the long, gushing dm (and what to do first)
+- [tiktok] why NO ONE reads your long dm
+
+### moment 2 · 11:28
+why: she reads her actual pitch template out loud, so it's a tip people can copy today.
+- [youtube] A Pitch DM Template That WORKS #pitching #podcasting
+- [instagram] this is the exact dm template that got big creators to say yes
+- [tiktok] the short dm that gets a YES
+
+### moment 3 · 12:00
+why: a surprising reframe of outreach as a spider web of connected people, and the logic is easy to follow in under a minute.
+- [youtube] The Spider Web Trick for GUESTS #podcasting #growth
+- [instagram] how one yes turns into five: the spider web way to pitch guests
+- [tiktok] the spider web pitch strategy
+
+### moment 4 · 20:00
+why: the strongest mental health tip in the episode. you can't control social media, but you can control your feed, and it names a real comparison trap.
+- [youtube] Your FEED Should Look Like You #bodyimage #socialmedia
+- [instagram] i followed victoria's secret models until i asked why my body didn't look like theirs
+- [tiktok] fix your feed, fix your comparison
+
+### moment 5 · 29:16
+why: a vulnerable personal story about the moment she asked for help, and it carries the line "this is bigger than me."
+- [youtube] THIS is Bigger Than Me #mentalhealth #therapy
+- [instagram] i sat in the car and cried, and said i can't handle this myself
+- [tiktok] the day i said "i need help"
+
+### moment 6 · 27:54
+why: a short, warm permission slip that stands alone and ties back to the gap between how people look on instagram and how they feel.
+- [youtube] It's Okay NOT to Be Okay #mentalhealth #selfcare
+- [instagram] no one is happy and 100% okay all the time, even if their instagram says so
+- [tiktok] nobody is okay 100% of the time
