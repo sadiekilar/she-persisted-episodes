@@ -46,7 +46,7 @@
 - 227: when we're SUFFERING and struggling, it's actually HARDEST to do the things that would HELP us MOST.
 - 226: we don't rise to our GOALS, we fall to the level of our SYSTEMS.
 - 225: your PERSONALITY traits are almost like TOOLS that help you achieve your GOALS in life.
-- 224: GUILT is i did something wrong. SHAME is i am wrong.
+- 224: GUILT is i DID something wrong. SHAME is i AM wrong.
 - 223: there's VALUE in the problems that you can help OTHER PEOPLE solve, and value in having problems that other people can help YOU solve too.
 - 222: emotional fitness isn't about a LACK of problems. it's about having an ONGOING PRACTICE that BOLSTERS you against the DIFFICULT THINGS you're going to face in life.
 - 221: NO ONE knows your application like YOU do.

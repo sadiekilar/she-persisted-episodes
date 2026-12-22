@@ -19,20 +19,37 @@ const clip = (s, n) => {
 // Final tags: Squarespace tags (or the repo override when the post has none) plus site-only
 // additions (tags_extra), minus tags hidden on the site. See scripts/tags.js.
 // Corrections kept in the repo (they survive a re-import, which only refreshes Squarespace's fields):
+//   title_override              replaces the post title everywhere the index uses it
 //   excerpt_override            replaces the Squarespace excerpt everywhere the index uses it
 //   description_override_html   replaces the post description on the episode page
 //   mentioned_override_html     replaces the post's "mentioned" links on the episode page
 //   note_html                   a note shown under the description (e.g. a correction)
 // Remove an override once the post itself has been fixed in Squarespace.
+// House style is lowercase from 216 on. Posts 216–221 were written in sentence case before the switch, so
+// their description, "mentioned" links and excerpt are shown lowercased (text only, never markup or links),
+// and a lone "I" is lowercased in lowercase-era titles (213 on). CAPS emphasis elsewhere is deliberate.
+const SENTENCE_CASE_POSTS = [216, 221];
+const eachText = (h, fn) => String(h || '').replace(/(^|>)([^<]*)/g, (m, a, t) => a + fn(t));
+// (the dash gets the lowercase era's space after it too: `uchima— a`)
+const lowerAll = (h) => eachText(h, (t) => t.toLowerCase().replace(/—(?=[a-z])/g, '— '));
+const lowerI = (s) => String(s || '').replace(/\bI(?=[\s’'.,!?]|$)/g, 'i');
 const HIDDEN_TAGS = ['teen mental health', 'sleep'];
 const episodes = readEpisodes().map((e) => {
   const sq = (e.meta.tags || []).filter((t) => !HIDDEN_TAGS.includes(t));
   const base = sq.length ? sq : (e.meta.tags_override || []);
   const tags = [...new Set([...base, ...(e.meta.tags_extra || [])])].filter((t) => !HIDDEN_TAGS.includes(t));
   e.meta = { ...e.meta, tags };
+  if (e.meta.title_override) e.meta.title = e.meta.title_override;
   if (e.meta.excerpt_override) e.meta.excerpt = e.meta.excerpt_override;
   if (e.meta.description_override_html) e.meta.description_html = e.meta.description_override_html;
   if (e.meta.mentioned_override_html) e.meta.mentioned_html = e.meta.mentioned_override_html;
+  const n = e.meta.number;
+  if (n >= 213) e.meta.title = lowerI(e.meta.title);
+  if (n >= SENTENCE_CASE_POSTS[0] && n <= SENTENCE_CASE_POSTS[1]) {
+    e.meta.description_html = lowerAll(e.meta.description_html);
+    e.meta.mentioned_html = lowerAll(e.meta.mentioned_html);
+    e.meta.excerpt = lowerAll(e.meta.excerpt);
+  }
   return e;
 });
 
@@ -98,8 +115,9 @@ for (const ep of episodes) {
   const paragraphs = transcriptParagraphs(ep.body).map((p) => (formatOf(m) === 'solo' ? { ...p, speaker: null } : p));
   const name = `ep-${String(m.number).padStart(3, '0')}.json`;
   keep.add(name);
-  // chapter titles come from bullet lists and AI: drop a leading "and"/ellipsis, lowercase the first letter on the lowercase-era posts
-  const tidy = (c) => ({ ...c, title: String(c.title || '').replace(/^[\s….]+/, '').replace(/^(and|&|\+)\s+/i, '').replace(/^\w/, (ch) => m.number >= 222 ? ch.toLowerCase() : ch).trim() });
+  // chapter titles come from bullet lists and AI: drop a leading "and"/ellipsis; lowercase-era posts (216 on) are all
+  // lowercase, acronyms included (dbt, fomo, gen z), since their bullets never use CAPS for emphasis
+  const tidy = (c) => { const t = String(c.title || '').replace(/^[\s….]+/, '').replace(/^(and|&|\+)\s+/i, '').trim(); return { ...c, title: m.number >= 216 ? t.toLowerCase() : t }; };
   const data = {
     number: m.number, title: m.title, slug: m.slug, url: m.original_url, date: m.date, tags: m.tags || [], image: m.image_url || '',
     format: formatOf(m), series: seriesOf(m) || null,
