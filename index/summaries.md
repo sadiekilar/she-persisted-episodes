@@ -19,7 +19,7 @@ sadie talks about the small, easy-to-explain-away changes that show up in her ha
 ## 267. why you procrastinate (even when you really care)
 
 - date: 2026-11-21
-- tags: college, high school, 20s, therapy & treatment, emotions, career, adhd
+- tags: college, high school, 20s, emotions, career, adhd, therapy & treatment
 - guests: dr. sarah olivo, dr. liz seidler
 - url: https://shepersistedpodcast.com/episodes/267
 - transcript: episodes/ep-267.md (full)
@@ -3080,7 +3080,7 @@ sadie breaks down dbt's tipp skill—a crisis survival tool that uses temperatur
 > emotions and urges and humans themselves were impermanent. this impermanence, as blaise said when i had him on the podcast, it's on our side.
 > you are not experiencing the same urge and the same emotion at a consistent pace. whether you like it or not, it's coming in waves.
 
-## 46. Bootstrapping a Buisiness feat. Evonna Kuehner of ANOVÉ Beauty
+## 46. Bootstrapping a Business feat. Evonna Kuehner of ANOVÉ Beauty
 
 - date: 2020-10-09
 - tags: career, self-improvement

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T18:15:28.085Z",
+ "generatedAt": "2026-12-22T19:04:06.247Z",
  "note": "lift = views / median views of settled posts (14+ days old) of the same platform and kind. Values are medians of lift across posts with that feature; n is the number of posts. Read patterns only where n is 8 or more.",
  "baselines": {
   "youtube:episode": {
@@ -788,7 +788,7 @@
     "weekday": {
      "wed": {
       "n": 12,
-      "median_lift": 0.79,
+      "median_lift": 0.8,
       "share_above_1": 42
      },
      "mon": {
@@ -865,7 +865,7 @@
      "episode": 198,
      "hook": "198. Chrysalis School Montana: My Troubled Teen Industry Experience",
      "lift": 22.78,
-     "views": 3701,
+     "views": 3702,
      "published": "2024-08-18",
      "hook_type": "statement"
     },

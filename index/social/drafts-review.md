@@ -6255,3 +6255,117 @@ why: it names something many people experience (craving sugar when stressed) and
 - [youtube] why stress makes you crave SUGAR #stress #cravings
 - [instagram] when you're stressed you crave sugar. here's a gentler swap that actually works
 - [tiktok] why stress makes you crave sweets
+
+## ep 49 · 49. Authenticity + Storytelling with Sage Lally
+
+### moment 1 · 21:22
+why: a clear reframe of why advice fails in a crisis (you can't problem solve while distressed), and it works with no context.
+- [youtube] this is why you can't THINK when distressed #dbt #distresstolerance
+- [instagram] you can't problem solve when you're in distress. lower it first, then think.
+- [tiktok] you can't problem solve like this
+
+### moment 2 · 26:06
+why: names the uncomfortable truth that distress can feel like it serves us (validation, support), which is a surprising and honest reframe.
+- [youtube] this is what distress GIVES us #mentalhealth #dbt
+- [instagram] it's easier to sit in distress, because that's what feels comfortable.
+- [tiktok] why you stay in distress
+
+### moment 3 · 24:00
+why: a concrete, usable tip with three coping skills (4-7-8 breathing, counting, ice in your hands) that a viewer can try right away.
+- [youtube] DBT skills that actually work #dbt #copingskills
+- [instagram] 4-7-8 breathing, counting ceiling tiles, ice in your hands. the skills that work for me.
+- [tiktok] coping skills for high distress
+
+### moment 4 · 39:33
+why: a practical tip to build a crisis survival guide when you're calm and teach people around you how to help.
+- [youtube] a crisis survival guide for YOURSELF #mentalhealth #dbt
+- [instagram] when you're calm, teach the people around you how to help you when you're not.
+- [tiktok] make a crisis plan before you need it
+
+### moment 5 · 10:55
+why: it counters the belief that you're stuck with your first therapist, which is relatable and works for any listener who has doubted a fit.
+- [youtube] a therapist's advice on switching THERAPISTS #therapy #mentalhealth
+- [instagram] you're not stuck with the first therapist you pick. a bad fit is okay.
+- [tiktok] you can switch therapists
+
+### moment 6 · 41:13
+why: a short, concrete guide to making space for others to be vulnerable, which is useful for friendships and for anyone who wants to understand someone else better.
+- [youtube] this is how to make space for AUTHENTICITY #authenticity #relationships
+- [instagram] ask more questions than you talk, and share only what the other person can handle.
+- [tiktok] how to make people feel safe opening up
+
+## ep 48 · 48. How I Recovered From Teenage Depression
+
+### moment 1 · 7:07
+why: a clear reframe that tells anyone who thinks they're "not sick enough" that they don't need a diagnosis to deserve support, which is a claim people share.
+- [youtube] you don't need to be SICK ENOUGH #depression #mentalhealth
+- [instagram] you don't have to be "bad enough" to deserve support or want to feel better
+- [tiktok] not sick ENOUGH for help?
+
+### moment 2 · 17:35
+why: a concrete personal story with a surprising payoff: three days of sleeping through the night and she woke up not depressed for the first time in six months.
+- [youtube] this is what SLEEP did for my depression #sleep #depression
+- [instagram] three days after i fixed my sleep, i woke up not depressed for the first time in months
+- [tiktok] sleep changed my depression
+
+### moment 3 · 18:43
+why: a relatable personal line about bottling emotions, with a clear explanation of why suppressing feelings makes them come back stronger.
+- [youtube] why BOTTLING emotions backfires #emotions #depression
+- [instagram] i bottled everything up, and it only made the feelings bigger. here's what changed
+- [tiktok] bottling up makes it WORSE
+
+### moment 4 · 19:54
+why: it shows how self-validation cuts out the second layer of suffering, where you beat yourself up for feeling bad. the "valid, not justified" distinction is easy to take away.
+- [youtube] this is how to stop being your own ENEMY #selfcompassion #healing
+- [instagram] an emotion can be valid without making logical sense, and that idea helped me recover
+- [tiktok] valid doesn't mean logical
+
+### moment 5 · 26:28
+why: a concrete tip with a real example (the friend who doesn't wave back) that shows how to rewire a shame spiral in the moment.
+- [youtube] this is how i stopped the SPIRAL #negativethoughts #depression
+- [instagram] they didn't wave back and my brain said "they hate me." here's what i did instead
+- [tiktok] how i rewired my thoughts
+
+### moment 6 · 29:38
+why: opposite action is a clear, usable DBT skill, and the honest line that it's hard keeps it from sounding like a quick fix.
+- [youtube] OPPOSITE ACTION 101 #dbt #depression
+- [instagram] opposite action is my favorite dbt skill for depression, and it's not easy
+- [tiktok] do the opposite of depression
+
+## ep 47 · 47. DBT Education: TIPP, Crisis Survival Skills, + Riding the WAVE (Distress Tolerance)
+
+### moment 1 · 12:52
+why: a surprising, concrete tip. cold water on your face slows your heart rate because of the mammalian diving reflex, and it works as a standalone clip for anyone in a panic.
+- [youtube] This Is the DBT Skill That Calms PANIC Fast #dbt #panicattacks
+- [instagram] this is the skill i bring up when someone asks what dbt actually is
+- [tiktok] THIS is why cold water calms panic
+
+### moment 2 · 15:35
+why: a personal line about not buying into mindfulness until a skill worked on her body. it's relatable for skeptics and shows why the skill sticks.
+- [youtube] Why This DBT Skill Finally Made SENSE #dbt #therapy
+- [instagram] i didn't buy into any of it until i tried a skill my body couldn't argue with
+- [tiktok] the DBT skill that won over a skeptic
+
+### moment 3 · 17:05
+why: a practical tip for people who can't plunge their face in ice water, covering paper towels, cold packs and first aid kits. it can also help a friend in the bathroom during a panic attack.
+- [youtube] A Panic Attack Skill You Can Do ANYWHERE #dbt #copingskills
+- [instagram] no ice bowl? here's how to use the cold water skill in a school bathroom
+- [tiktok] a panic attack skill for school bathrooms
+
+### moment 4 · 19:48
+why: it's a clear reframe of exercise as a way to bring the body down, not a workout, and it gives concrete moves and the "not a sun salutation" line.
+- [youtube] Why Intense EXERCISE Calms Big Emotions #dbt #distresstolerance
+- [instagram] when you're in crisis, the goal isn't a nice stretch. it's to max out your heart rate
+- [tiktok] the weird reason burpees calm anger
+
+### moment 5 · 22:05
+why: a simple breathing tip anyone can use right away. the exhale should be longer than the inhale, and the rectangle visual makes it easy to follow.
+- [youtube] This Is How Paced BREATHING Actually Works #dbt #breathing
+- [instagram] this is why your exhale should be longer than your inhale
+- [tiktok] try RECTANGLE breathing, not square
+
+### moment 6 · 27:28
+why: a personal story and a reframe in one. her therapist had her watch an urge come and go, and the lesson is that feelings are impermanent and that works in your favor.
+- [youtube] Why Your Worst Feelings Come in WAVES #dbt #emotions
+- [instagram] my therapist told me to lie on my bed and watch the urge come and go
+- [tiktok] your distress is not permanent. it's WAVES

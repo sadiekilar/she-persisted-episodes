@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T18:15:28.056Z",
+ "generatedAt": "2026-12-22T19:04:06.219Z",
  "snapshots": 47,
  "posts": 829,
  "with_stats": 829,
@@ -33,7 +33,7 @@
    "first_seen": "2026-12-19",
    "stats": {
     "as_of": "2026-12-22",
-    "views": 99,
+    "views": 102,
     "likes": 2,
     "comments": 1,
     "views_7d": null,
@@ -58,7 +58,7 @@
     "weekday": "sat"
    },
    "age_days": 4,
-   "views_per_day": 24.8,
+   "views_per_day": 25.5,
    "lift": null
   },
   {
@@ -99,10 +99,10 @@
      "college",
      "high school",
      "20s",
-     "therapy & treatment",
      "emotions",
      "career",
-     "adhd"
+     "adhd",
+     "therapy & treatment"
     ],
     "weekday": "tue"
    },
@@ -148,10 +148,10 @@
      "college",
      "high school",
      "20s",
-     "therapy & treatment",
      "emotions",
      "career",
-     "adhd"
+     "adhd",
+     "therapy & treatment"
     ],
     "weekday": "mon"
    },
@@ -197,10 +197,10 @@
      "college",
      "high school",
      "20s",
-     "therapy & treatment",
      "emotions",
      "career",
-     "adhd"
+     "adhd",
+     "therapy & treatment"
     ],
     "weekday": "wed"
    },
@@ -246,10 +246,10 @@
      "college",
      "high school",
      "20s",
-     "therapy & treatment",
      "emotions",
      "career",
-     "adhd"
+     "adhd",
+     "therapy & treatment"
     ],
     "weekday": "tue"
    },
@@ -295,10 +295,10 @@
      "college",
      "high school",
      "20s",
-     "therapy & treatment",
      "emotions",
      "career",
-     "adhd"
+     "adhd",
+     "therapy & treatment"
     ],
     "weekday": "mon"
    },
@@ -344,10 +344,10 @@
      "college",
      "high school",
      "20s",
-     "therapy & treatment",
      "emotions",
      "career",
-     "adhd"
+     "adhd",
+     "therapy & treatment"
     ],
     "weekday": "sun"
    },
@@ -393,10 +393,10 @@
      "college",
      "high school",
      "20s",
-     "therapy & treatment",
      "emotions",
      "career",
-     "adhd"
+     "adhd",
+     "therapy & treatment"
     ],
     "weekday": "sat"
    },
@@ -442,10 +442,10 @@
      "college",
      "high school",
      "20s",
-     "therapy & treatment",
      "emotions",
      "career",
-     "adhd"
+     "adhd",
+     "therapy & treatment"
     ],
     "weekday": "fri"
    },
@@ -491,10 +491,10 @@
      "college",
      "high school",
      "20s",
-     "therapy & treatment",
      "emotions",
      "career",
-     "adhd"
+     "adhd",
+     "therapy & treatment"
     ],
     "weekday": "thu"
    },
@@ -540,10 +540,10 @@
      "college",
      "high school",
      "20s",
-     "therapy & treatment",
      "emotions",
      "career",
-     "adhd"
+     "adhd",
+     "therapy & treatment"
     ],
     "weekday": "wed"
    },
@@ -589,10 +589,10 @@
      "college",
      "high school",
      "20s",
-     "therapy & treatment",
      "emotions",
      "career",
-     "adhd"
+     "adhd",
+     "therapy & treatment"
     ],
     "weekday": "tue"
    },
@@ -635,10 +635,10 @@
      "college",
      "high school",
      "20s",
-     "therapy & treatment",
      "emotions",
      "career",
-     "adhd"
+     "adhd",
+     "therapy & treatment"
     ],
     "weekday": "sat"
    },
@@ -5523,11 +5523,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-22",
-    "views": 196,
+    "views": 197,
     "likes": 7,
     "comments": 0,
-    "views_7d": 3,
-    "views_30d": 33
+    "views_7d": 4,
+    "views_30d": 34
    },
    "features": {
     "hook_type": "statement",
@@ -6006,11 +6006,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-22",
-    "views": 96,
+    "views": 97,
     "likes": 1,
     "comments": 2,
-    "views_7d": 2,
-    "views_30d": 18
+    "views_7d": 3,
+    "views_30d": 19
    },
    "features": {
     "hook_type": "statement",
@@ -6030,7 +6030,7 @@
    },
    "age_days": 315,
    "views_per_day": 0.3,
-   "lift": 0.59
+   "lift": 0.6
   },
   {
    "id": "yt:n1824_TNGqs",
@@ -12800,11 +12800,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-22",
-    "views": 3701,
+    "views": 3702,
     "likes": 66,
     "comments": 12,
-    "views_7d": 71,
-    "views_30d": 219
+    "views_7d": 72,
+    "views_30d": 220
    },
    "features": {
     "hook_type": "statement",

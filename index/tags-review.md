@@ -155,7 +155,7 @@ Squarespace's own tags always win when a post has any. Available tags: 20s, adhd
 - 49. Authenticity + Storytelling with Sage Lally → dbt, college, emotions
 - 48. How I Recovered From Teenage Depression → depression, teen mental health, dbt
 - 47. DBT Education: TIPP, Crisis Survival Skills, + Riding the WAVE (Distre → dbt, emotions, anxiety
-- 46. Bootstrapping a Buisiness feat. Evonna Kuehner of ANOVÉ Beauty → career, self-improvement
+- 46. Bootstrapping a Business feat. Evonna Kuehner of ANOVÉ Beauty → career, self-improvement
 - 45. Balancing Your Life feat. Abbie Stasior → self-improvement, career, anxiety
 - 44. Your Insecurity is Not Unique feat. Kelsey Jones → self-improvement, body image, career
 - 42. Q+A #2: Personal Growth, Applying to College, Radical Acceptance (DBT  → dbt, self-improvement, college
