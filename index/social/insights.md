@@ -6,42 +6,43 @@ Generated 2026-12-22 from index/social/posts.json. lift = views / median views o
 
 **what travels**
 
-- **one caps word.** youtube shorts with exactly 1 caps word: n=210, lift 0.80, vs 0.29 for zero caps (n=193). 2+ caps all fall back to 0.19–0.26. "how our CHILDHOOD affects our current emotions" (2.62).
-- **short hooks.** shorts at 6 words or fewer: n=67, lift 0.94, vs 0.15 for 12+ words (n=107). "ANXIETY 101" is a good example (2.47).
-- **no number in the hook.** shorts without one: n=217, lift 1.00, vs 0.18 with one (n=372). caution: the "ep. 121" style titles may be muddying this.
+only youtube data exists here, and it's mostly shorts (n=589). baseline short median is 991 views.
+
+- **one CAPS word.** n=210, lift 0.80, vs 0.29 with none (n=193). two or more drops back to 0.19–0.26. "how our CHILDHOOD affects our current emotions" (2.62).
+- **short hooks, 6 words or fewer.** n=67, lift 0.94, vs 0.15 for 12+ words (n=107). "ANXIETY 101" (2.47).
+- **no number in the hook.** n=217, lift 1.00, vs 0.18 with a number (n=372). big gap, but it may partly reflect how titles get formatted (ep numbers).
 - **1–2 hashtags.** n=222, lift 1.00, vs 0.17 with none (n=367).
-- **"this is" openers.** n=14, lift 1.29, 79% above baseline. it's a thin sample, so treat it as a lean.
-- **topics.** social media (n=34, 1.10), sadie recommends (n=27, 1.07), troubled teen industry (n=28, 1.00), depression (n=122, 0.83), relationships (n=133, 0.82). "RE-FEEDING in ED Treatment" (2.60) is a nice example of a specific topic.
-- **long episodes: guest-led and plain.** guest episodes: n=139, lift 0.74, vs solo 0.53 (n=65). top: "261. what if part of you doesn't want to get better?" (34.45).
+- **"this is" openers.** n=14, lift 1.29, 79% above baseline. a small sample, so treat it as a lean.
+- **topics:** social media (n=34, 1.10), troubled teen industry (n=28, 1.00), depression (n=122, 0.83), relationships (n=133, 0.82), dbt (n=127, 0.79). "A Therapist's Advice on BOUNDARIES" (2.54).
 
 **what sinks**
 
-- **long shorts hooks.** 12+ words: n=107, lift 0.15, only 8% above baseline.
-- **numbers in short hooks.** lift 0.18, n=372.
-- **anxiety, trauma, body image, college, self-improvement on shorts.** lifts of 0.08–0.27, n of 29–110. "10 Coping Skills You NEED to Know" got 13 views.
-- **stacked caps.** 3+ caps words: n=94, lift about 0.25. "THIS 1 THING PREDICTS YOUR THERAPY SUCCESS?!" got 10 views.
+- **long hooks.** 12+ words, n=107, lift 0.15, only 8% above baseline.
+- **trauma, body image, anxiety, college shorts.** trauma n=29, 0.08; body image n=34, 0.19; anxiety n=47, 0.22; college n=68, 0.27.
+- **"how to" and "you / your" hooks.** how to n=33, 0.28; you/your n=89, 0.34.
+- **caps overload.** 3+ caps words sits at 0.25 or lower (n=94 combined).
 
-thin data: mini (n=28 total), "i wish i knew" and numbered lists (n=4 each), and the sadie recommends episode lift (n=3).
+thin data: "watch this if" (n=7), "stop / never" (n=6), and all mini and long-episode feature reads are too small to call. episodes and minis have mostly n<8 per feature, so i'm not claiming patterns there.
 
 **phrasings to reuse**
 
 - this is ___
-- this is what ___ really looks like
 - ___ 101
-- what if part of you ___?
-- how our ___ affects our ___
 - a therapist's advice on ___
-- the problem with ___
-- why ___ is so common
-- how to help someone who ___
-- what we wish we knew about ___
+- red flags that you don't have enough ___
+- how our ___ affects our current emotions
+- the truth about ___
+- why ___ is so hard
+- what nobody tells you about ___
+
+(keep each to about 6 words, one CAPS word, one or two hashtags.)
 
 **how sadie edits**
 
-- she drops the draft hashtags from the title in nearly every case (n=40, all edited). the posted titles carry no hashtags, which is worth checking against the hashtag lift above.
-- she swaps "this is…" drafts for a direct topic or question hook, often with a caps word ("Are You Experiencing SELF-INVALIDATION?"). note "this is" is one of the better shorts openers, so that's worth a second look.
-- she adds the episode number, guest name or "MINI:" label, and moves to a more searchable phrasing like "How to…" or "What is…".
-- her edits are heavy: similarity mostly sits around 0.45–0.65.
+- she swaps the "this is..." drafts for descriptive, searchable titles, often with a guest name and episode tag (e.g. "Are You Experiencing SELF-INVALIDATION? | She Persisted Podcast Ep. 175").
+- she often adds the "MINI:" prefix and a "5 mins" or "5 ways" frame on minis.
+- she turns statements into questions or "?!" endings, and drops the hashtags from the title.
+- edits run long, with similarity mostly 0.45–0.65. that cuts against the data above, where short, hashtagged, number-free hooks do best on shorts. worth testing a few of her drafts as-is.
 
 ## youtube:short (589 posts with a lift; baseline 991 views)
 
@@ -138,7 +139,7 @@ thin data: mini (n=28 total), "i wish i knew" and numbered lists (n=4 each), and
 | adhd | 17 | 0.62 | 29% |
 | teen mental health | 158 | 0.62 | 37% |
 | high school | 9 | 0.49 | 22% |
-| therapy | 9 | 0.49 | 22% |
+| therapy & treatment | 9 | 0.49 | 22% |
 | emotions | 99 | 0.44 | 30% |
 | college | 68 | 0.27 | 13% |
 | self-improvement | 110 | 0.24 | 22% |
@@ -281,7 +282,7 @@ thin data: mini (n=28 total), "i wish i knew" and numbered lists (n=4 each), and
 
 | value | n | median lift | above baseline |
 | --- | ---: | ---: | ---: |
-| wed | 12 | 0.78 | 42% |
+| wed | 12 | 0.79 | 42% |
 | mon | 22 | 0.75 | 36% |
 | sat | 39 | 0.74 | 44% |
 | fri | 37 | 0.68 | 38% |
@@ -291,17 +292,17 @@ thin data: mini (n=28 total), "i wish i knew" and numbered lists (n=4 each), and
 
 **top posts**
 
-- 55.14× · 8961 views · ep 228 · 228. dr. angela duckworth on how to be gritty + set yourself up for SUCCESS!
+- 55.17× · 8965 views · ep 228 · 228. dr. angela duckworth on how to be gritty + set yourself up for SUCCESS!
 - 34.45× · 5598 views · ep 261 · 261. what if part of you doesn’t want to get better? (feat. dr. blaise aguirre)
-- 31.34× · 5093 views · ep 220 · 220. how to succeed as a psychology major (& what we wish we knew sooner)
+- 31.37× · 5097 views · ep 220 · 220. how to succeed as a psychology major (& what we wish we knew sooner)
 - 23.26× · 3780 views · ep 96 · 96. Eileen Kelly on DBT at McLean, Her Treatment Takeaways, + the Day-to-Day of Living in a Mental Hosptial
 - 22.78× · 3701 views · ep 198 · 198. Chrysalis School Montana: My Troubled Teen Industry Experience
 - 20.86× · 3390 views · ep 197 · 197. Life After The Program feat. Netflix Director & TTI Survivor Katherine Kubler
-- 20.38× · 3312 views · ep 254 · 254. how to help someone who doesn’t want help (without making it worse)
+- 20.49× · 3329 views · ep 254 · 254. how to help someone who doesn’t want help (without making it worse)
 - 7.79× · 1266 views · ep 77 · 77. Dr. Kojo Sarfo on ADHD in Women: Presentations, Diagnosis, and Treatment
 - 7.61× · 1236 views · ep 211 · 211. grit (I took angela duckworth's class at upenn)
 - 6.87× · 1117 views · ep 86 · 86. The Teenage Girl's Guide to Increasing Confidence, Self-Esteem, and Self-Love feat. The Teen Life Coach, Sami Halvorsen
-- 5.91× · 961 views · ep 60 · 60. Vulnerability, Relatability, and Empowerment feat. Zachery Dereniowski
+- 5.92× · 962 views · ep 60 · 60. Vulnerability, Relatability, and Empowerment feat. Zachery Dereniowski
 - 5.42× · 880 views · ep 106 · 106. Dr. Judy Ho on Why We Self-Sabotage + How to Stop
 
 **bottom posts**
@@ -407,7 +408,7 @@ thin data: mini (n=28 total), "i wish i knew" and numbered lists (n=4 each), and
 - 41.39× · 1573 views · ep 132 · MINI: Learn 5 DBT Skills in 5 Mins!
 - 16.37× · 622 views · ep 202 · MINI: 5 Ways to Form a SECURE ATTACHMENT in 5 Mins!
 - 12.32× · 468 views · ep 172 · MINI: How do I set boundaries?
-- 4.55× · 173 views · ep 146 · MINI: a dbt crash course– everything you need to know about this therapy in 5 mins!
+- 4.58× · 174 views · ep 146 · MINI: a dbt crash course– everything you need to know about this therapy in 5 mins!
 - 4.45× · 169 views · ep 187 · MINI: why your 20s can be so lonely
 - 2.66× · 101 views · ep 96 · MINI: a day in the life in mental health residential treatment?!!
 - 2.5× · 95 views · ep 86 · MINI: Fix Your Self-Confidence in Five Minutes!

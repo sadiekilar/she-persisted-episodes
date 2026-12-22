@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T13:16:26.572Z",
+ "generatedAt": "2026-12-22T18:15:26.862Z",
  "rule": "youtube.views counts only videos in the podcast playlist; clips (shorts) are reported separately and are never plays or downloads",
  "playlist": "PLGLC3-iJIHRQBUXr2D4FfHv7tCyn6wqyu",
  "snapshots": 47,
@@ -4575,7 +4575,7 @@
    },
    "minis": {
     "count": 1,
-    "views": 173
+    "views": 174
    },
    "spotify": {
     "note": "Spotify-only plays since publish; overlaps RSS downloads and Flightcast, never summed",
@@ -4723,7 +4723,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 8,
-    "views": 7033
+    "views": 7034
    },
    "minis": {
     "count": 1,
@@ -5939,7 +5939,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 4,
-    "views": 4485
+    "views": 4486
    },
    "minis": {
     "count": 0,

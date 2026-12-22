@@ -6141,3 +6141,117 @@ why: a short, warm permission slip that stands alone and ties back to the gap be
 - [youtube] It's Okay NOT to Be Okay #mentalhealth #selfcare
 - [instagram] no one is happy and 100% okay all the time, even if their instagram says so
 - [tiktok] nobody is okay 100% of the time
+
+## ep 52 · 52. Q+A: Why I started She Persisted, misconceptions about treatment, increasing productivity, podcast growth tips, + more!
+
+### moment 1 · 1:36
+why: a clear, relatable definition of emotional vulnerability (the hangry, under-slept short fuse) that anyone can recognize in themselves without needing the episode.
+- [youtube] what EMOTIONAL vulnerability feels like #mentalhealth #selfcompassion
+- [instagram] ever cry in an airport because you slept badly? that's emotional vulnerability.
+- [tiktok] why you're so irritable when tired
+
+### moment 2 · 3:53
+why: a surprising reframe of why treatment fails. it wasn't the therapy, it was believing it couldn't work and doing it for someone else.
+- [youtube] why therapy wasn't WORKING #mentalhealth #therapy
+- [instagram] treatment didn't work for me at first, and the reason wasn't the therapy.
+- [tiktok] why treatment didn't work for me
+
+### moment 3 · 6:34
+why: a personal, hopeful line from sadie about not believing she could get better and then being proven wrong. it's the core of the show.
+- [youtube] i thought i was FOREVER broken #depression #healing
+- [instagram] a year earlier i would've said getting better wasn't in the cards for me.
+- [tiktok] i was sure i'd be unhappy forever
+
+### moment 4 · 8:24
+why: a concrete, low-effort tip for busy people. build self-care into your routine so you don't have to find time for it.
+- [youtube] self-care when you have NO time #selfcare #routine
+- [instagram] you don't need more time to relax. you need self-care built into your baseline.
+- [tiktok] self-care for people with no time
+
+### moment 5 · 19:12
+why: a direct reassurance for anyone nervous about starting treatment, plus an honest note that it's okay to say when something isn't working.
+- [youtube] what i wish i knew before TREATMENT #mentalhealth #treatment
+- [instagram] the people in treatment get it better than anyone. i wish i'd known that sooner.
+- [tiktok] what nobody tells you about treatment
+
+### moment 6 · 20:42
+why: a practical dbt skill with clear examples, and the idea of guaranteeing three moments of joy a day works even on the hardest days.
+- [youtube] DBT skill: accumulate positives #dbt #depression
+- [instagram] on days when spontaneous joy is hard to find, plan three small moments on purpose.
+- [tiktok] 3 planned joys, even on bad days
+
+## ep 51 · 51. Woomanhood + Wellness feat. Amanda DiMarco
+
+### moment 1 · 12:36
+why: dax shepard's sobriety story becomes a clear claim: your journal only works if you stop lying to it, and the lying is the warning sign.
+- [youtube] the moment journaling stops working #journaling #honesty (49 chars: "the moment journaling stops working" is under 70, so fine)
+- [instagram] your journal only works if you stop lying to it
+- [tiktok] you can't lie to your JOURNAL
+
+### moment 2 · 16:23
+why: a concrete, relatable story of noticing social media draining you and taking a month off, with the "work never turns off" reframe.
+- [youtube] why social media is so DRAINING #socialmedia #mentalhealth
+- [instagram] i got off social media for a month because i noticed this
+- [tiktok] when scrolling becomes a second JOB
+
+### moment 3 · 18:44
+why: a practical, non-extreme tip for anyone overwhelmed by scrolling, with an honest "it's individual" caveat.
+- [youtube] a simple fix for social media ANXIETY #socialmedia #anxiety
+- [instagram] you don't have to go cold turkey. try this instead
+- [tiktok] try this before quitting social MEDIA
+
+### moment 4 · 13:27
+why: a short, quotable reframe about why writing a feeling down makes it real, tied to asking for help the first time.
+- [youtube] why writing it down makes it REAL #journaling #mentalhealth
+- [instagram] the first time you say "i'm not okay" out loud, it becomes real
+- [tiktok] why saying it out loud is so HARD
+
+### moment 5 · 29:02
+why: amanda's personal reason for sharing openly, that hearing real stories feels more connecting than expert advice, resonates with this audience.
+- [youtube] why sharing your story helps you HEAL #mentalhealth #storytelling
+- [instagram] i trust someone's real story more than a doctor's advice
+- [tiktok] why other people's stories feel SAFER
+
+### moment 6 · 30:32
+why: a concrete, usable tip for starting a blog or any creative platform, since voice is what stands out in a saturated space.
+- [youtube] what makes you stand out when everyone's posting #blogging #creators
+- [instagram] the blogging world feels saturated. here's what actually stands out
+- [tiktok] your VOICE is what sets you apart
+
+## ep 50 · 50. Nutritional Psychiatry: Using Nutrients to Improve Your Mental Health feat. Uma Naidoo MD
+
+### moment 1 · 5:48
+why: a clear, surprising fact (the gut and brain start from the same cells) plus the "two-way superhighway" image makes the whole episode's premise understandable in under a minute.
+- [youtube] the gut and brain are CONNECTED #nutrition #gutbrain
+- [instagram] your gut and your brain started as the same cells, and they never stopped talking
+- [tiktok] your gut and brain are ONE system
+
+### moment 2 · 6:17
+why: a concrete stat most people don't know (more than 90% of serotonin receptors live in the gut) that reframes how mood works.
+- [youtube] the truth about SEROTONIN #mentalhealth #gutbrain
+- [instagram] more than 90% of serotonin receptors are in your gut, not your brain
+- [tiktok] where your serotonin actually LIVES
+
+### moment 3 · 10:37
+why: a surprising, practical claim that sugar, artificial sweeteners, fried food and nitrates can worsen depression, and that people only think of sugar in terms of diabetes.
+- [youtube] what nobody tells you about SUGAR #depression #nutrition
+- [instagram] sugar isn't just a diabetes thing. studies show it can worsen depression too
+- [tiktok] foods that can worsen depression
+
+### moment 4 · 13:05
+why: it explains in plain language why fiber helps anxiety (slow digestion, no sugar crash, steadier mood), using an easy donut vs. broccoli comparison.
+- [youtube] why FIBER helps anxiety #anxiety #nutrition
+- [instagram] a sugar donut vs. broccoli: why your blood sugar can shape your anxiety
+- [tiktok] the donut vs. broccoli mood effect
+
+### moment 5 · 14:30
+why: a relatable, usable tip: listen to your body's signals about caffeine, with a real limit (under 400 mg) and a funny "what is a cup?" exchange.
+- [youtube] a therapist's advice on CAFFEINE #anxiety #caffeine
+- [instagram] jittery, racing heart? that's your body telling you to cut back on caffeine
+- [tiktok] is caffeine making your anxiety worse?
+
+### moment 6 · 24:05
+why: it names something many people experience (craving sugar when stressed) and offers a kind, realistic swap: stock the fridge with what you'll actually reach for, like banana "ice cream."
+- [youtube] why stress makes you crave SUGAR #stress #cravings
+- [instagram] when you're stressed you crave sugar. here's a gentler swap that actually works
+- [tiktok] why stress makes you crave sweets

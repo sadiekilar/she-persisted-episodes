@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T13:16:27.498Z",
+ "generatedAt": "2026-12-22T18:15:28.056Z",
  "snapshots": 47,
  "posts": 829,
  "with_stats": 829,
@@ -33,7 +33,7 @@
    "first_seen": "2026-12-19",
    "stats": {
     "as_of": "2026-12-22",
-    "views": 97,
+    "views": 99,
     "likes": 2,
     "comments": 1,
     "views_7d": null,
@@ -58,7 +58,7 @@
     "weekday": "sat"
    },
    "age_days": 4,
-   "views_per_day": 24.3,
+   "views_per_day": 24.8,
    "lift": null
   },
   {
@@ -99,7 +99,7 @@
      "college",
      "high school",
      "20s",
-     "therapy",
+     "therapy & treatment",
      "emotions",
      "career",
      "adhd"
@@ -148,7 +148,7 @@
      "college",
      "high school",
      "20s",
-     "therapy",
+     "therapy & treatment",
      "emotions",
      "career",
      "adhd"
@@ -197,7 +197,7 @@
      "college",
      "high school",
      "20s",
-     "therapy",
+     "therapy & treatment",
      "emotions",
      "career",
      "adhd"
@@ -246,7 +246,7 @@
      "college",
      "high school",
      "20s",
-     "therapy",
+     "therapy & treatment",
      "emotions",
      "career",
      "adhd"
@@ -295,7 +295,7 @@
      "college",
      "high school",
      "20s",
-     "therapy",
+     "therapy & treatment",
      "emotions",
      "career",
      "adhd"
@@ -344,7 +344,7 @@
      "college",
      "high school",
      "20s",
-     "therapy",
+     "therapy & treatment",
      "emotions",
      "career",
      "adhd"
@@ -393,7 +393,7 @@
      "college",
      "high school",
      "20s",
-     "therapy",
+     "therapy & treatment",
      "emotions",
      "career",
      "adhd"
@@ -442,7 +442,7 @@
      "college",
      "high school",
      "20s",
-     "therapy",
+     "therapy & treatment",
      "emotions",
      "career",
      "adhd"
@@ -491,7 +491,7 @@
      "college",
      "high school",
      "20s",
-     "therapy",
+     "therapy & treatment",
      "emotions",
      "career",
      "adhd"
@@ -540,7 +540,7 @@
      "college",
      "high school",
      "20s",
-     "therapy",
+     "therapy & treatment",
      "emotions",
      "career",
      "adhd"
@@ -589,7 +589,7 @@
      "college",
      "high school",
      "20s",
-     "therapy",
+     "therapy & treatment",
      "emotions",
      "career",
      "adhd"
@@ -615,11 +615,11 @@
    "first_seen": "2026-11-21",
    "stats": {
     "as_of": "2026-12-22",
-    "views": 555,
+    "views": 556,
     "likes": 10,
     "comments": 0,
-    "views_7d": 26,
-    "views_30d": 366
+    "views_7d": 27,
+    "views_30d": 367
    },
    "features": {
     "hook_type": "you / your",
@@ -635,7 +635,7 @@
      "college",
      "high school",
      "20s",
-     "therapy",
+     "therapy & treatment",
      "emotions",
      "career",
      "adhd"
@@ -643,7 +643,7 @@
     "weekday": "sat"
    },
    "age_days": 32,
-   "views_per_day": 17.3,
+   "views_per_day": 17.4,
    "lift": 3.42
   },
   {
@@ -1057,11 +1057,11 @@
    "first_seen": "2026-11-08",
    "stats": {
     "as_of": "2026-12-22",
-    "views": 304,
+    "views": 305,
     "likes": 5,
     "comments": 2,
-    "views_7d": 5,
-    "views_30d": 55
+    "views_7d": 6,
+    "views_30d": 56
    },
    "features": {
     "hook_type": "i wish i knew",
@@ -1081,7 +1081,7 @@
    },
    "age_days": 46,
    "views_per_day": 6.6,
-   "lift": 1.87
+   "lift": 1.88
   },
   {
    "id": "yt:QLAh5UmDN6Y",
@@ -2289,11 +2289,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-22",
-    "views": 502,
+    "views": 503,
     "likes": 12,
     "comments": 2,
-    "views_7d": 31,
-    "views_30d": 144
+    "views_7d": 32,
+    "views_30d": 145
    },
    "features": {
     "hook_type": "i wish i knew",
@@ -2313,7 +2313,7 @@
    },
    "age_days": 88,
    "views_per_day": 5.7,
-   "lift": 3.09
+   "lift": 3.1
   },
   {
    "id": "yt:BGv-le-iv7k",
@@ -4816,11 +4816,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-22",
-    "views": 3312,
+    "views": 3329,
     "likes": 99,
     "comments": 7,
-    "views_7d": 349,
-    "views_30d": 1423
+    "views_7d": 366,
+    "views_30d": 1440
    },
    "features": {
     "hook_type": "statement",
@@ -4839,8 +4839,8 @@
     "weekday": "sat"
    },
    "age_days": 263,
-   "views_per_day": 12.6,
-   "lift": 20.38
+   "views_per_day": 12.7,
+   "lift": 20.49
   },
   {
    "id": "yt:8cyDR3t5vDg",
@@ -11534,11 +11534,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-22",
-    "views": 8961,
+    "views": 8965,
     "likes": 183,
     "comments": 7,
-    "views_7d": 87,
-    "views_30d": 382
+    "views_7d": 91,
+    "views_30d": 386
    },
    "features": {
     "hook_type": "statement",
@@ -11560,7 +11560,7 @@
    },
    "age_days": 493,
    "views_per_day": 18.2,
-   "lift": 55.14
+   "lift": 55.17
   },
   {
    "id": "yt:iSIwGO3DnpU",
@@ -11866,11 +11866,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-22",
-    "views": 5093,
-    "likes": 133,
+    "views": 5097,
+    "likes": 134,
     "comments": 3,
-    "views_7d": 273,
-    "views_30d": 1141
+    "views_7d": 277,
+    "views_30d": 1145
    },
    "features": {
     "hook_type": "statement",
@@ -11889,8 +11889,8 @@
     "weekday": "tue"
    },
    "age_days": 589,
-   "views_per_day": 8.6,
-   "lift": 31.34
+   "views_per_day": 8.7,
+   "lift": 31.37
   },
   {
    "id": "yt:wz3i2CM238k",
@@ -15774,11 +15774,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-22",
-    "views": 209,
+    "views": 210,
     "likes": 3,
     "comments": 0,
-    "views_7d": 0,
-    "views_30d": 8
+    "views_7d": 1,
+    "views_30d": 9
    },
    "features": {
     "hook_type": "statement",
@@ -17187,11 +17187,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-22",
-    "views": 268,
+    "views": 269,
     "likes": 3,
     "comments": 0,
-    "views_7d": 3,
-    "views_30d": 9
+    "views_7d": 4,
+    "views_30d": 10
    },
    "features": {
     "hook_type": "statement",
@@ -17212,7 +17212,7 @@
    },
    "age_days": 1271,
    "views_per_day": 0.2,
-   "lift": 1.65
+   "lift": 1.66
   },
   {
    "id": "yt:LjDBNf2bfrM",
@@ -18980,11 +18980,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-22",
-    "views": 1620,
+    "views": 1621,
     "likes": 51,
     "comments": 1,
-    "views_7d": 9,
-    "views_30d": 52
+    "views_7d": 10,
+    "views_30d": 53
    },
    "features": {
     "hook_type": "this is",
@@ -19003,7 +19003,7 @@
    },
    "age_days": 1316,
    "views_per_day": 1.2,
-   "lift": 1.63
+   "lift": 1.64
   },
   {
    "id": "yt:J2hdN9HgdEI",
@@ -27966,11 +27966,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-22",
-    "views": 1666,
+    "views": 1667,
     "likes": 25,
     "comments": 6,
-    "views_7d": 0,
-    "views_30d": 1
+    "views_7d": 1,
+    "views_30d": 2
    },
    "features": {
     "hook_type": "statement",
@@ -32309,11 +32309,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-22",
-    "views": 160,
+    "views": 161,
     "likes": 0,
     "comments": 0,
-    "views_7d": 0,
-    "views_30d": 0
+    "views_7d": 1,
+    "views_30d": 1
    },
    "features": {
     "hook_type": "statement",
@@ -32333,7 +32333,7 @@
    },
    "age_days": 1883,
    "views_per_day": 0.1,
-   "lift": 0.98
+   "lift": 0.99
   },
   {
    "id": "yt:XE9JKvRHWAM",
@@ -33184,11 +33184,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-22",
-    "views": 961,
+    "views": 962,
     "likes": 18,
     "comments": 1,
-    "views_7d": 4,
-    "views_30d": 49
+    "views_7d": 5,
+    "views_30d": 50
    },
    "features": {
     "hook_type": "statement",
@@ -33208,7 +33208,7 @@
    },
    "age_days": 2083,
    "views_per_day": 0.5,
-   "lift": 5.91
+   "lift": 5.92
   },
   {
    "id": "yt:-wA8MG9-TTc",
@@ -33536,11 +33536,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-22",
-    "views": 173,
+    "views": 174,
     "likes": 6,
     "comments": 1,
-    "views_7d": 1,
-    "views_30d": 10
+    "views_7d": 2,
+    "views_30d": 11
    },
    "features": {
     "hook_type": "you / your",
@@ -33561,7 +33561,7 @@
    },
    "age_days": 408,
    "views_per_day": 0.4,
-   "lift": 4.55
+   "lift": 4.58
   },
   {
    "id": "yt:nZOQ60zeqLk",

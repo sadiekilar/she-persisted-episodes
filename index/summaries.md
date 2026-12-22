@@ -19,7 +19,7 @@ sadie talks about the small, easy-to-explain-away changes that show up in her ha
 ## 267. why you procrastinate (even when you really care)
 
 - date: 2026-11-21
-- tags: college, high school, 20s, therapy, emotions, career, adhd
+- tags: college, high school, 20s, therapy & treatment, emotions, career, adhd
 - guests: dr. sarah olivo, dr. liz seidler
 - url: https://shepersistedpodcast.com/episodes/267
 - transcript: episodes/ep-267.md (full)
