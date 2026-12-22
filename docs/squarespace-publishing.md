@@ -77,23 +77,7 @@ Handled in code, nothing to change in Squarespace:
 - **224** transcript: chapter headings from 216 on are all lowercase, so `DBT skills…` no longer shows as `dBT skills…`; the same goes for `fomo`, `gen z`, `ai`, `dei`, `cv`, `ed`.
 - **224** quote: periods and commas in pull quotes are a little larger with a little room before them (`.sp-pn` in `site/episode.js`), for every quote.
 
-Corrected on the episode pages with an override; make the same change in each post:
-
-- **229**, description: `oday’s guest` → `today’s guest`
-- **96**, title: `Living in a Mental Hosptial` → `Living in a Mental Hospital`
-- **81**, description and excerpt: `Devision of Behavioral Health` → `Division of Behavioral Health`
-- **103**, description and excerpt: `Emalee + Jennifer` → `Emmalee + Jennifer`
-- **154**, description and excerpt: `Erin Treolar` → `Erin Treloar`
-- **65**, excerpt: `Lindsay Flemming` → `Lindsay Fleming`
-- **48**, excerpt: `reating relationships` → `creating relationships`
-- **49**, excerpt: `coping mechanims` → `coping mechanisms`
-- **57**, excerpt: `personal statment` → `personal statement`
-- **42**, mentioned: `Jefferee M. Schwartz` → `Jeffrey M. Schwartz`
-- **67**, mentioned: `Foolpororf Guide` → `Foolproof Guide`
-- **76**, mentioned: `Dr. Soloon’s books` → `Dr. Solomon’s books`
-- **78**, mentioned: `Nuerocycle App` → `Neurocycle App`
-- **226**, mentioned: `depressed on vacation tikok` → `depressed on vacation tiktok`
-- **256**, mentioned: `dr. blaise aguirre episode` is four links, alternating between *atomic habits* and episode 28; make it one link to episode 28
+The typo fixes from this review were made in the Squarespace posts on 2026-12-22, so they need no override.
 
 ## 5. afterwards: re-sync and drop the repo-side overrides
 
@@ -103,4 +87,4 @@ The nightly job only looks at the newest page of posts, so after editing the pos
 npm run import:all && npm run build
 ```
 
-Then remove `excerpt_override` from `episodes/ep-244.md` and `excerpt_override` + `description_override_html` from `episodes/ep-249.md` (keep `note_html`), and the overrides from step 4 (`description_override_html` in 261, 243, 188 and 88; `excerpt_override` in 88 and 199) once those posts are fixed, and the 4b and 4c overrides the same way (4c adds `title_override` in 96). Run `npm run build` again and push.
+Then remove `excerpt_override` from `episodes/ep-244.md` and `excerpt_override` + `description_override_html` from `episodes/ep-249.md` (keep `note_html`), and the overrides from step 4 (`description_override_html` in 261, 243, 188 and 88; `excerpt_override` in 88 and 199) once those posts are fixed, and the 4b overrides the same way. Run `npm run build` again and push.
