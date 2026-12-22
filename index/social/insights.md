@@ -5,42 +5,35 @@ Generated 2026-12-22 from index/social/posts.json. lift = views / median views o
 ## playbook (Claude's read of the numbers)
 
 **what travels**
-
-- **one CAPS word on shorts.** n=210, lift 1.0x vs 0.29x with none (median 0.8 vs 0.29). two caps drops to 0.19 (n=92), so keep it to one. "how our CHILDHOOD affects our current emotions" (2.62x).
-- **short shorts (≤6 words).** n=67, lift 0.94 vs 0.44 for medium and 0.15 for long (n=107). "ANXIETY 101" hit 2.47.
-- **no number in the hook, on shorts.** n=217, lift 1.0 vs 0.18 with a number (n=372). "TEEN SLEEP NEEDS" hit 2.64.
-- **1–2 hashtags on shorts.** n=222, lift 1.0 vs 0.17 with none (n=367). this overlaps with the other features, so treat it as a clue, not a cause.
-- **"this is" hooks on shorts.** n=14, lift 1.29, 79% above baseline. thin but consistent. the "why" hook sits at 0.65 (n=50).
-- **topics on shorts.** social media (n=34, 1.1), troubled teen industry (n=28, 1.0), depression (n=122, 0.83), relationships (n=133, 0.82), dbt (n=127, 0.79). "A Therapist's Advice on BOUNDARIES" got 2.54.
-- **full episodes.** guest episodes beat solo (n=139, 0.74 vs n=65, 0.53). "228. dr. angela duckworth on how to be gritty + set yourself up for SUCCESS!" hit 55x. troubled teen industry is 1.25 (n=11).
+- **"this is" openers on shorts:** n=14, lift 1.29, 79% beat baseline. This is the only hook type above 1. None of them appear in the top list, so I can't quote one.
+- **short hooks (≤6 words):** n=67, lift 0.94, against 0.44 for medium and 0.15 for long (n=107). Example: "ANXIETY 101 | Ep. 120 SOLO EP".
+- **exactly one CAPS word:** n=210, lift 0.80. Zero, two, three or more all land at 0.19–0.29. Example: "how our CHILDHOOD affects our current emotions" (2.62).
+- **1–2 hashtags:** n=222, lift 1.0, against 0.17 with none (n=367).
+- **topics:** social media (n=34, 1.10), sadie recommends (n=27, 1.07), troubled teen industry (n=28, 1.0), and parents (n=8, 1.21, only just enough data). Depression (n=122, 0.83) and relationships (n=133, 0.82) are solid but just under baseline. Example: "A Therapist's Advice on BOUNDARIES".
+- **full episodes:** troubled teen industry (n=11, 1.25) and trauma (n=17, 1.11) beat baseline. Guest episodes (n=139, 0.74) beat solo (n=65, 0.53). Example: "198. Chrysalis School Montana: My Troubled Teen Industry Experience".
 
 **what sinks**
-
-- **long short hooks (12+ words).** n=107, lift 0.15, only 8% above baseline.
-- **numbers in short hooks.** n=372, lift 0.18. "10 Coping Skills You NEED to Know" got 0.01.
-- **heavy caps.** 3+ caps words sit at 0.25–0.26 (n=94 combined). "THIS 1 THING PREDICTS YOUR THERAPY SUCCESS?!" got 0.01.
-- **weak short-form topics.** trauma (n=29, 0.08), body image (n=34, 0.19), anxiety (n=47, 0.22), college (n=68, 0.27).
-
-minis (n=28) and most episode hook types are too thin to call, so i'm not reading patterns there.
+- **long hooks (12+ words) on shorts:** n=107, lift 0.15, only 8% above baseline.
+- **three or more CAPS words:** n=94 combined, about 0.25. Example: "THIS 1 THING PREDICTS YOUR THERAPY SUCCESS?!" (0.01).
+- **numbers in the hook:** n=372, lift 0.18, against 1.0 without. This may partly reflect episode numbers in old titles, so treat it with care.
+- **topics:** trauma (n=29, 0.08), body image (n=34, 0.19), anxiety (n=47, 0.22) and college (n=68, 0.27) all do poorly on shorts. "how to" hooks are weak too (n=33, 0.28).
+- **thin data:** "watch this if" (n=7), minis (n=28 total) and "i wish i knew" (n=2 on shorts, n=4 on episodes) are too small to call.
 
 **phrasings to reuse**
-
-- this is what ___ actually looks like
-- ___ 101
+- this is ___
 - a therapist's advice on ___
-- how our ___ affects our emotions
+- how our ___ affects our current emotions
+- ___ 101
 - red flags that you don't have enough ___
-- the truth about ___
-- ___ and what we wish we knew sooner
-- how to help someone who doesn't want help with ___
 - what if part of you doesn't want ___?
+- why we ___ on things we CARE about
+- the truth about ___ (n=13, 0.82, so use it, but it isn't a winner)
 
 **how sadie edits**
-
-- she drops the hashtags from the draft hook and swaps in a longer title: the draft is often 6–10 words, the posted version is longer, often with an episode number and guest name. that cuts against the short-hook finding for shorts, so it's worth checking.
-- she often moves from "this is..." drafts to question or "why/how" framings ("Are You Experiencing SELF-INVALIDATION?"). "this is" is our best short hook type, so that's a loss.
-- she keeps one or two CAPS words, which fits what works.
-- most edits are heavy (similarity around 0.45–0.65), so the drafts are rarely used as written.
+- across about 40 edited drafts, she almost always rewrites the hook (similarity is roughly 0.45–0.7). She rarely keeps a draft as written.
+- she drops the "this is" opener and the hashtags, even though both line up with better shorts. These edits are mostly on long-form titles and minis, so it isn't a clean comparison, but it's worth a test.
+- she puts the topic first and plain, often as a question ("Are You Consistently in BAD Relationships?!") or a "MINI: ... in 5 Mins" line.
+- she usually adds the episode number and guest name, and keeps one CAPS word, which fits the data.
 
 ## youtube:short (589 posts with a lift; baseline 991 views)
 

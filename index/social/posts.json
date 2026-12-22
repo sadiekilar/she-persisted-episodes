@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T19:04:06.219Z",
+ "generatedAt": "2026-12-22T19:13:28.064Z",
  "snapshots": 47,
  "posts": 829,
  "with_stats": 829,
@@ -15774,11 +15774,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-22",
-    "views": 210,
+    "views": 211,
     "likes": 3,
     "comments": 0,
-    "views_7d": 1,
-    "views_30d": 9
+    "views_7d": 2,
+    "views_30d": 10
    },
    "features": {
     "hook_type": "statement",
@@ -15797,7 +15797,7 @@
    },
    "age_days": 1173,
    "views_per_day": 0.2,
-   "lift": 1.29
+   "lift": 1.3
   },
   {
    "id": "yt:hTS0GrHT0sc",

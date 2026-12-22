@@ -6369,3 +6369,117 @@ why: a personal story and a reframe in one. her therapist had her watch an urge 
 - [youtube] Why Your Worst Feelings Come in WAVES #dbt #emotions
 - [instagram] my therapist told me to lie on my bed and watch the urge come and go
 - [tiktok] your distress is not permanent. it's WAVES
+
+## ep 46 · 46. Bootstrapping a Business feat. Evonna Kuehner of ANOVÉ Beauty
+
+### moment 1 · 20:50
+why: a clear, direct "do it" for anyone stuck on a big leap, and the answer works as a standalone pep talk.
+- [youtube] Don't Talk Yourself Out of It | Evonna Kuehner #bootstrapping #womeninbusiness
+- [instagram] Starting something scary? Evonna's advice: don't let anyone talk you out of it
+- [tiktok] don't talk yourself out of it
+
+### moment 2 · 19:42
+why: a surprising reframe that perfectionism can be a tool for school but a burden outside it, which fits her audience of students.
+- [youtube] Why Perfectionism Stops Working After SCHOOL #perfectionism #selfcompassion
+- [instagram] Perfectionism worked in school. then it stopped working.
+- [tiktok] perfectionism worked in SCHOOL
+
+### moment 3 · 20:22
+why: a concrete tip for self-compassion: list only the mistakes you actually care about and let the rest go. the field hockey line makes it easy to remember.
+- [youtube] Why We Obsess Over Things We Don't CARE About #selfcompassion #perfectionism
+- [instagram] Make a list of what you're not getting right that you actually care about
+- [tiktok] stop fixing what you don't CARE about
+
+### moment 4 · 12:40
+why: a practical boundaries script, including the four-hour block line, that applies to school, work, and family alike.
+- [youtube] A Boundary Script for Busy Weeks | Evonna Kuehner #boundaries #balance
+- [instagram] "during this four hour block, i cannot be disturbed." how she sets boundaries at home
+- [tiktok] a boundary script that works
+
+### moment 5 · 9:14
+why: it's a vulnerable, honest line about what scared her most, which was spending her own money with no guarantee of a return. it connects freedom and money in a way young women rarely hear.
+- [youtube] The Scariest Part of Starting a Business #bootstrapping #entrepreneur
+- [instagram] The scariest part of starting her business wasn't doubting herself
+- [tiktok] what actually scared her most
+
+### moment 6 · 24:26
+why: a warm, surprising reframe on fear and failure, using her toddler as the example of how to take risks again.
+- [youtube] What Toddlers Teach Us About FAILURE #fearoffailure #mindset
+- [instagram] "what's the worst that could happen? maybe i'll learn something."
+- [tiktok] what my toddler taught me about risk
+
+## ep 45 · 45. Balancing Your Life feat. Abbie Stasior
+
+### moment 1 · 13:54
+why: a reframe of self-care that gives a simple order of priorities (MRS: me first, responsibility second, serving others third), and it lands on its own.
+- [youtube] self-care is not selfish, it's self-CENTERED #selfcare #balance
+- [instagram] self-care isn't selfish. it's self-centered, and that's a good thing.
+- [tiktok] self-care is self-CENTERED
+
+### moment 2 · 23:21
+why: it redefines "staying on the wagon" as consistency instead of perfection, which speaks to anyone who quits after one missed day.
+- [youtube] the goal isn't perfect, it's CONSISTENT #consistency #habits
+- [instagram] missing one box doesn't mean you fell off the wagon.
+- [tiktok] you're not off the wagon
+
+### moment 3 · 15:30
+why: it ties a morning routine to depression, with a concrete tip: build small things you actually look forward to, so getting out of bed feels easier.
+- [youtube] a morning routine for days you don't want to get up #depression #morningroutine
+- [instagram] if you don't want to get out of bed, build something to look forward to.
+- [tiktok] a reason to get out of BED
+
+### moment 4 · 21:12
+why: it's a two-step tip anyone can copy. pick the three feelings you want, build the morning around them, then use the evening to make tomorrow easy.
+- [youtube] start your morning routine with 3 feelings, not a to-do list #morningroutine #habits
+- [instagram] before you plan a morning routine, pick the three feelings you want.
+- [tiktok] build your routine from a FEELING
+
+### moment 5 · 40:35
+why: it gives a clear reason to rest, and the work-and-break rhythm (20 minutes on, 5 off) is easy to try for studying. it suits an audience of high achievers.
+- [youtube] why resting makes you more productive, not less #studytips #rest
+- [instagram] we have to slow down before we can speed up. here's how i study.
+- [tiktok] study 20 minutes. rest 5.
+
+### moment 6 · 29:20
+why: it challenges the usual advice to pick a best friend or partner as your accountability person, and it explains why with a clear reason and an alternative.
+- [youtube] why your best friend is the wrong accountability partner #accountability #friendship
+- [instagram] your best friend might be the worst person to keep you accountable.
+- [tiktok] wrong accountability PARTNER
+
+## ep 44 · 44. Your Insecurity is Not Unique feat. Kelsey Jones
+
+### moment 1 · 28:08
+why: the episode's title line, said bluntly and then flipped into good news. a clear claim that needs no context, and it speaks right to the 15–25 audience.
+- [youtube] your insecurity is not UNIQUE | Ep. 44 Kelsey Jones #selfesteem #bodyimage
+- [instagram] every single person has dealt with insecurity. yours is not unique, and that's good news.
+- [tiktok] your insecurity is not UNIQUE
+
+### moment 2 · 25:48
+why: a personal line with a reframe. kelsey describes the confident version people see and the girl they never saw, which makes the highlight reel idea feel real.
+- [youtube] you never saw the girl who hated HERSELF | Ep. 44 #socialmedia #confidence
+- [instagram] you see the confident woman. you never saw the girl who felt like she wasn't enough.
+- [tiktok] the highlight reel hides the REAL story
+
+### moment 3 · 27:34
+why: sadie's reframe is that the insecure moments are what we relate to most, yet we only connect over the positive ones. it's a surprising observation about social media and isolation.
+- [youtube] why insecurity feels so ISOLATING | Ep. 44 Kelsey Jones #socialmedia #mentalhealth
+- [instagram] we all go through it, and yet it feels so isolating. why is that?
+- [tiktok] why we feel ALONE when we're not
+
+### moment 4 · 23:27
+why: a concrete way to stop comparing. kelsey explains why she can't measure herself against someone seven years ahead, and it applies to any influencer or highlight reel.
+- [youtube] stop comparing yourself to people YEARS ahead | Ep. 44 #comparison #socialmedia
+- [instagram] you haven't been lifting for seven years. why would you look like her?
+- [tiktok] you're comparing your day 1 to their year 7
+
+### moment 5 · 21:00
+why: a personal line on moving from external to internal validation, with the specific high school example of "i'm not as skinny as her."
+- [youtube] the only validation that MATTERS | Ep. 44 Kelsey Jones #selfesteem #bodyimage
+- [instagram] in high school i wanted external validation. now my own is all i need.
+- [tiktok] stop waiting for outside VALIDATION
+
+### moment 6 · 30:34
+why: a quick reframe on being your own obstacle. it's logical, a little funny, and it leads into kelsey's tip for asking what's stopping you.
+- [youtube] you're your own biggest SUPPORTER. act like it | Ep. 44 #selfesteem #mindset
+- [instagram] you're the only person who'll be there for yourself 100% of the time.
+- [tiktok] you're the only one who's always THERE
