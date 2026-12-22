@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-22T19:13:28.064Z",
+ "generatedAt": "2026-12-22T22:24:15.657Z",
  "snapshots": 47,
  "posts": 829,
  "with_stats": 829,
  "baselines": {
   "youtube:episode": {
-   "median_views": 162.5,
+   "median_views": 163,
    "posts": 44
   },
   "youtube:short": {
@@ -33,8 +33,8 @@
    "first_seen": "2026-12-19",
    "stats": {
     "as_of": "2026-12-22",
-    "views": 102,
-    "likes": 2,
+    "views": 110,
+    "likes": 3,
     "comments": 1,
     "views_7d": null,
     "views_30d": null
@@ -58,7 +58,7 @@
     "weekday": "sat"
    },
    "age_days": 4,
-   "views_per_day": 25.5,
+   "views_per_day": 27.5,
    "lift": null
   },
   {
@@ -644,7 +644,7 @@
    },
    "age_days": 32,
    "views_per_day": 17.4,
-   "lift": 3.42
+   "lift": 3.41
   },
   {
    "id": "yt:YkRgBy_GL5Y",
@@ -1081,7 +1081,7 @@
    },
    "age_days": 46,
    "views_per_day": 6.6,
-   "lift": 1.88
+   "lift": 1.87
   },
   {
    "id": "yt:QLAh5UmDN6Y",
@@ -1458,11 +1458,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-22",
-    "views": 165,
+    "views": 166,
     "likes": 5,
     "comments": 1,
-    "views_7d": 4,
-    "views_30d": 21
+    "views_7d": 5,
+    "views_30d": 22
    },
    "features": {
     "hook_type": "question",
@@ -1964,7 +1964,7 @@
    },
    "age_days": 73,
    "views_per_day": 5,
-   "lift": 2.25
+   "lift": 2.24
   },
   {
    "id": "yt:6NvaMn7VdJI",
@@ -2289,11 +2289,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-22",
-    "views": 503,
+    "views": 504,
     "likes": 12,
     "comments": 2,
-    "views_7d": 32,
-    "views_30d": 145
+    "views_7d": 33,
+    "views_30d": 146
    },
    "features": {
     "hook_type": "i wish i knew",
@@ -2313,7 +2313,7 @@
    },
    "age_days": 88,
    "views_per_day": 5.7,
-   "lift": 3.1
+   "lift": 3.09
   },
   {
    "id": "yt:BGv-le-iv7k",
@@ -2706,7 +2706,7 @@
    },
    "age_days": 107,
    "views_per_day": 4.6,
-   "lift": 3
+   "lift": 2.99
   },
   {
    "id": "yt:3OJ4sSzWIq8",
@@ -3108,7 +3108,7 @@
    },
    "age_days": 123,
    "views_per_day": 45.5,
-   "lift": 34.45
+   "lift": 34.34
   },
   {
    "id": "yt:C7iPUV5kCtE",
@@ -4099,7 +4099,7 @@
    },
    "age_days": 172,
    "views_per_day": 1.5,
-   "lift": 1.62
+   "lift": 1.61
   },
   {
    "id": "yt:BGVK6CVf6_8",
@@ -4816,11 +4816,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-22",
-    "views": 3329,
+    "views": 3340,
     "likes": 99,
     "comments": 7,
-    "views_7d": 366,
-    "views_30d": 1440
+    "views_7d": 377,
+    "views_30d": 1451
    },
    "features": {
     "hook_type": "statement",
@@ -5813,7 +5813,7 @@
    },
    "age_days": 310,
    "views_per_day": 0.5,
-   "lift": 1.03
+   "lift": 1.02
   },
   {
    "id": "yt:iFnzmcRkBKU",
@@ -6634,7 +6634,7 @@
    },
    "age_days": 337,
    "views_per_day": 0.5,
-   "lift": 1.05
+   "lift": 1.04
   },
   {
    "id": "yt:8fkQCTh7Oxc",
@@ -6811,7 +6811,7 @@
    },
    "age_days": 342,
    "views_per_day": 0.6,
-   "lift": 1.37
+   "lift": 1.36
   },
   {
    "id": "yt:-TlZZBJEl9Y",
@@ -7473,7 +7473,7 @@
    },
    "age_days": 367,
    "views_per_day": 0.3,
-   "lift": 0.62
+   "lift": 0.61
   },
   {
    "id": "yt:Pcfp4hwYVTk",
@@ -7587,10 +7587,10 @@
    "first_seen": "2026-12-14",
    "stats": {
     "as_of": "2026-12-22",
-    "views": 2421,
+    "views": 2422,
     "likes": 62,
     "comments": 0,
-    "views_7d": 239,
+    "views_7d": 240,
     "views_30d": null
    },
    "features": {
@@ -10381,7 +10381,7 @@
    },
    "age_days": 398,
    "views_per_day": 0.6,
-   "lift": 1.42
+   "lift": 1.41
   },
   {
    "id": "yt:AowIhds_lzg",
@@ -11257,7 +11257,7 @@
    },
    "age_days": 458,
    "views_per_day": 0.1,
-   "lift": 0.38
+   "lift": 0.37
   },
   {
    "id": "yt:UkFufU7kMFo",
@@ -11379,7 +11379,7 @@
    },
    "age_days": 484,
    "views_per_day": 1,
-   "lift": 2.87
+   "lift": 2.86
   },
   {
    "id": "yt:wvt09PQYnV0",
@@ -11534,11 +11534,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-22",
-    "views": 8965,
+    "views": 8967,
     "likes": 183,
     "comments": 7,
-    "views_7d": 91,
-    "views_30d": 386
+    "views_7d": 93,
+    "views_30d": 388
    },
    "features": {
     "hook_type": "statement",
@@ -11560,7 +11560,7 @@
    },
    "age_days": 493,
    "views_per_day": 18.2,
-   "lift": 55.17
+   "lift": 55.01
   },
   {
    "id": "yt:iSIwGO3DnpU",
@@ -11600,7 +11600,7 @@
    },
    "age_days": 503,
    "views_per_day": 0.2,
-   "lift": 0.68
+   "lift": 0.67
   },
   {
    "id": "yt:EXb7ZV7unGM",
@@ -11849,7 +11849,7 @@
    },
    "age_days": 586,
    "views_per_day": 1.5,
-   "lift": 5.25
+   "lift": 5.23
   },
   {
    "id": "yt:I1sqLxG8BTQ",
@@ -11866,11 +11866,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-22",
-    "views": 5097,
+    "views": 5101,
     "likes": 134,
     "comments": 3,
-    "views_7d": 277,
-    "views_30d": 1145
+    "views_7d": 281,
+    "views_30d": 1149
    },
    "features": {
     "hook_type": "statement",
@@ -11890,7 +11890,7 @@
    },
    "age_days": 589,
    "views_per_day": 8.7,
-   "lift": 31.37
+   "lift": 31.29
   },
   {
    "id": "yt:wz3i2CM238k",
@@ -12094,7 +12094,7 @@
    },
    "age_days": 638,
    "views_per_day": 0.9,
-   "lift": 3.46
+   "lift": 3.45
   },
   {
    "id": "yt:YKUggVw6wgc",
@@ -12258,7 +12258,7 @@
    },
    "age_days": 685,
    "views_per_day": 1.8,
-   "lift": 7.61
+   "lift": 7.58
   },
   {
    "id": "yt:p2eTzYMnFZI",
@@ -12378,7 +12378,7 @@
    },
    "age_days": 705,
    "views_per_day": 0.2,
-   "lift": 0.94
+   "lift": 0.93
   },
   {
    "id": "yt:3FKDMTqJURo",
@@ -12621,7 +12621,7 @@
    },
    "age_days": 795,
    "views_per_day": 0.5,
-   "lift": 2.45
+   "lift": 2.44
   },
   {
    "id": "yt:sEOpVhAGE4k",
@@ -12661,7 +12661,7 @@
    },
    "age_days": 817,
    "views_per_day": 0.9,
-   "lift": 4.6
+   "lift": 4.59
   },
   {
    "id": "yt:ePWBl2j4Fb4",
@@ -12823,7 +12823,7 @@
    },
    "age_days": 857,
    "views_per_day": 4.3,
-   "lift": 22.78
+   "lift": 22.71
   },
   {
    "id": "yt:YnrQOydrUpU",
@@ -12840,11 +12840,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-22",
-    "views": 3390,
+    "views": 3392,
     "likes": 70,
     "comments": 16,
-    "views_7d": 76,
-    "views_30d": 241
+    "views_7d": 78,
+    "views_30d": 243
    },
    "features": {
     "hook_type": "statement",
@@ -12863,7 +12863,7 @@
    },
    "age_days": 873,
    "views_per_day": 3.9,
-   "lift": 20.86
+   "lift": 20.81
   },
   {
    "id": "yt:9-rxCir8-C0",
@@ -12903,7 +12903,7 @@
    },
    "age_days": 884,
    "views_per_day": 0.8,
-   "lift": 4.58
+   "lift": 4.56
   },
   {
    "id": "yt:BRNmLfO0_DE",
@@ -13146,7 +13146,7 @@
    },
    "age_days": 949,
    "views_per_day": 0.2,
-   "lift": 1.13
+   "lift": 1.12
   },
   {
    "id": "yt:mPUnD-L05Q4",
@@ -13272,7 +13272,7 @@
    },
    "age_days": 959,
    "views_per_day": 0.9,
-   "lift": 5.18
+   "lift": 5.17
   },
   {
    "id": "yt:i2u6JqKWyyw",
@@ -13353,7 +13353,7 @@
    },
    "age_days": 982,
    "views_per_day": 0.7,
-   "lift": 4.35
+   "lift": 4.34
   },
   {
    "id": "yt:Ix50kkBh5xk",
@@ -13558,7 +13558,7 @@
    },
    "age_days": 1020,
    "views_per_day": 0.1,
-   "lift": 0.49
+   "lift": 0.48
   },
   {
    "id": "yt:eMiu4z0hjGY",
@@ -13638,7 +13638,7 @@
    },
    "age_days": 1039,
    "views_per_day": 0.3,
-   "lift": 1.84
+   "lift": 1.83
   },
   {
    "id": "yt:iVyc5_r-qC8",
@@ -14938,7 +14938,7 @@
    },
    "age_days": 1118,
    "views_per_day": 0.4,
-   "lift": 2.68
+   "lift": 2.67
   },
   {
    "id": "yt:W2Bg_4C2Sao",
@@ -15797,7 +15797,7 @@
    },
    "age_days": 1173,
    "views_per_day": 0.2,
-   "lift": 1.3
+   "lift": 1.29
   },
   {
    "id": "yt:hTS0GrHT0sc",
@@ -16520,7 +16520,7 @@
    },
    "age_days": 1207,
    "views_per_day": 0.1,
-   "lift": 0.38
+   "lift": 0.37
   },
   {
    "id": "yt:1gREtOAcjhs",
@@ -16619,11 +16619,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-22",
-    "views": 204,
+    "views": 206,
     "likes": 10,
     "comments": 0,
-    "views_7d": 0,
-    "views_30d": 3
+    "views_7d": 2,
+    "views_30d": 5
    },
    "features": {
     "hook_type": "this is",
@@ -16684,7 +16684,7 @@
    },
    "age_days": 1216,
    "views_per_day": 0.4,
-   "lift": 3.06
+   "lift": 3.05
   },
   {
    "id": "yt:hZFz-xjHEvI",
@@ -16886,7 +16886,7 @@
    },
    "age_days": 1228,
    "views_per_day": 0.1,
-   "lift": 0.57
+   "lift": 0.56
   },
   {
    "id": "yt:w_bajwGeg3Y",
@@ -17063,11 +17063,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-22",
-    "views": 117,
+    "views": 119,
     "likes": 2,
     "comments": 0,
-    "views_7d": 1,
-    "views_30d": 4
+    "views_7d": 3,
+    "views_30d": 6
    },
    "features": {
     "hook_type": "statement",
@@ -17086,7 +17086,7 @@
    },
    "age_days": 1250,
    "views_per_day": 0.1,
-   "lift": 0.72
+   "lift": 0.73
   },
   {
    "id": "yt:HnIKFcjdi2s",
@@ -17212,7 +17212,7 @@
    },
    "age_days": 1271,
    "views_per_day": 0.2,
-   "lift": 1.66
+   "lift": 1.65
   },
   {
    "id": "yt:LjDBNf2bfrM",
@@ -18683,7 +18683,7 @@
    },
    "age_days": 1343,
    "views_per_day": 0.1,
-   "lift": 1.11
+   "lift": 1.1
   },
   {
    "id": "yt:X86ZMNfOMF4",
@@ -19243,7 +19243,7 @@
    },
    "age_days": 1357,
    "views_per_day": 0.3,
-   "lift": 2.73
+   "lift": 2.72
   },
   {
    "id": "yt:xgSYi1mBJO8",
@@ -20578,7 +20578,7 @@
    },
    "age_days": 1385,
    "views_per_day": 0,
-   "lift": 0.3
+   "lift": 0.29
   },
   {
    "id": "yt:XPIp90v-6PU",
@@ -21509,7 +21509,7 @@
    },
    "age_days": 1406,
    "views_per_day": 0,
-   "lift": 0.22
+   "lift": 0.21
   },
   {
    "id": "yt:IknT4GFAHMk",
@@ -21960,7 +21960,7 @@
    },
    "age_days": 1413,
    "views_per_day": 0.2,
-   "lift": 1.95
+   "lift": 1.94
   },
   {
    "id": "yt:ohvwkOm4HI4",
@@ -24392,7 +24392,7 @@
    },
    "age_days": 1478,
    "views_per_day": 0,
-   "lift": 0.38
+   "lift": 0.37
   },
   {
    "id": "yt:gxwQK1JBnMU",
@@ -26535,7 +26535,7 @@
    },
    "age_days": 1525,
    "views_per_day": 0.2,
-   "lift": 2.15
+   "lift": 2.14
   },
   {
    "id": "yt:RXn33BXYhec",
@@ -27181,7 +27181,7 @@
    },
    "age_days": 1550,
    "views_per_day": 0.1,
-   "lift": 0.73
+   "lift": 0.72
   },
   {
    "id": "yt:wQokttRVqu0",
@@ -27501,7 +27501,7 @@
    },
    "age_days": 1566,
    "views_per_day": 0.3,
-   "lift": 2.64
+   "lift": 2.63
   },
   {
    "id": "yt:vHtKs51S0XI",
@@ -28434,7 +28434,7 @@
    },
    "age_days": 1601,
    "views_per_day": 0.3,
-   "lift": 2.72
+   "lift": 2.71
   },
   {
    "id": "yt:hR6KJTKY-cA",
@@ -29041,7 +29041,7 @@
    },
    "age_days": 1627,
    "views_per_day": 0.5,
-   "lift": 5.42
+   "lift": 5.4
   },
   {
    "id": "yt:hksvJ6zxaWI",
@@ -29860,11 +29860,11 @@
    "first_seen": "2026-10-25",
    "stats": {
     "as_of": "2026-12-22",
-    "views": 636,
+    "views": 637,
     "likes": 22,
     "comments": 0,
-    "views_7d": 5,
-    "views_30d": 8
+    "views_7d": 6,
+    "views_30d": 9
    },
    "features": {
     "hook_type": "statement",
@@ -29925,7 +29925,7 @@
    },
    "age_days": 1665,
    "views_per_day": 0.2,
-   "lift": 2.26
+   "lift": 2.25
   },
   {
    "id": "yt:T4rl_3Q_O2k",
@@ -30221,7 +30221,7 @@
    },
    "age_days": 1680,
    "views_per_day": 0.2,
-   "lift": 2.01
+   "lift": 2
   },
   {
    "id": "yt:ITH5QFtgusY",
@@ -30461,7 +30461,7 @@
    },
    "age_days": 1694,
    "views_per_day": 0.2,
-   "lift": 1.78
+   "lift": 1.77
   },
   {
    "id": "yt:_xVdFiQim-M",
@@ -30753,8 +30753,8 @@
    "episode": 96,
    "duration_sec": 2285,
    "published": "2022-04-21",
-   "title": "96. Eileen Kelly on DBT at McLean, Her Treatment Takeaways, + the Day-to-Day of Living in a Mental Hosptial",
-   "hook": "96. Eileen Kelly on DBT at McLean, Her Treatment Takeaways, + the Day-to-Day of Living in a Mental Hosptial",
+   "title": "96. Eileen Kelly on DBT at McLean, Her Treatment Takeaways, + the Day-to-Day of Living in a Mental Hospital",
+   "hook": "96. Eileen Kelly on DBT at McLean, Her Treatment Takeaways, + the Day-to-Day of Living in a Mental Hospital",
    "hashtags": [],
    "url": "https://www.youtube.com/watch?v=2QpD5ZiqxpM",
    "source": "youtube-api",
@@ -30785,7 +30785,7 @@
    },
    "age_days": 1707,
    "views_per_day": 2.2,
-   "lift": 23.26
+   "lift": 23.19
   },
   {
    "id": "yt:nC-PDhLC2XA",
@@ -31070,7 +31070,7 @@
    },
    "age_days": 1743,
    "views_per_day": 0,
-   "lift": 0.22
+   "lift": 0.21
   },
   {
    "id": "yt:6ujnUJIWtGc",
@@ -31196,7 +31196,7 @@
    },
    "age_days": 1751,
    "views_per_day": 0,
-   "lift": 0.41
+   "lift": 0.4
   },
   {
    "id": "yt:2OzYQ7PEkbA",
@@ -31684,7 +31684,7 @@
    },
    "age_days": 1779,
    "views_per_day": 0.6,
-   "lift": 6.87
+   "lift": 6.85
   },
   {
    "id": "yt:_S5-Ql2D5qA",
@@ -32004,7 +32004,7 @@
    },
    "age_days": 1793,
    "views_per_day": 0.1,
-   "lift": 1.18
+   "lift": 1.17
   },
   {
    "id": "yt:iHWGkrPfAMA",
@@ -32170,7 +32170,7 @@
    },
    "age_days": 1822,
    "views_per_day": 0.1,
-   "lift": 0.76
+   "lift": 0.75
   },
   {
    "id": "yt:avKYCfibdVc",
@@ -32252,7 +32252,7 @@
    },
    "age_days": 1856,
    "views_per_day": 0.1,
-   "lift": 1.34
+   "lift": 1.33
   },
   {
    "id": "yt:1dhkRLhA7-o",
@@ -32292,7 +32292,7 @@
    },
    "age_days": 1871,
    "views_per_day": 0.7,
-   "lift": 7.79
+   "lift": 7.77
   },
   {
    "id": "yt:VyTyDH2f1Bo",
@@ -32498,7 +32498,7 @@
    },
    "age_days": 1914,
    "views_per_day": 0.1,
-   "lift": 1.46
+   "lift": 1.45
   },
   {
    "id": "yt:ldDOxAS8R1c",
@@ -32700,7 +32700,7 @@
    },
    "age_days": 2014,
    "views_per_day": 0.3,
-   "lift": 3.24
+   "lift": 3.23
   },
   {
    "id": "yt:vjsBx1k_obY",
@@ -32742,7 +32742,7 @@
    },
    "age_days": 2041,
    "views_per_day": 0.2,
-   "lift": 2.37
+   "lift": 2.36
   },
   {
    "id": "yt:_wNF9rmZNbU",
@@ -33046,7 +33046,7 @@
    },
    "age_days": 2056,
    "views_per_day": 0.2,
-   "lift": 2.07
+   "lift": 2.06
   },
   {
    "id": "yt:8aJ7GCJOrVI",
@@ -33208,7 +33208,7 @@
    },
    "age_days": 2083,
    "views_per_day": 0.5,
-   "lift": 5.92
+   "lift": 5.9
   },
   {
    "id": "yt:-wA8MG9-TTc",

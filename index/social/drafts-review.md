@@ -6483,3 +6483,117 @@ why: a quick reframe on being your own obstacle. it's logical, a little funny, a
 - [youtube] you're your own biggest SUPPORTER. act like it | Ep. 44 #selfesteem #mindset
 - [instagram] you're the only person who'll be there for yourself 100% of the time.
 - [tiktok] you're the only one who's always THERE
+
+## ep 42 · 42. Q+A #2: Personal Growth, Applying to College, Radical Acceptance (DBT Education) and more!
+
+### moment 1 · 9:00
+why: a personal line about being certain she'd never get better, then the reframe that it did. it's a hope clip that needs no context, and the depression topic is a proven one.
+- [youtube] I Was SURE I'd Never Get Better #depression #hope
+- [instagram] i truly believed i would be depressed forever, and i was wrong.
+- [tiktok] i was sure i'd never heal
+
+### moment 2 · 15:09
+why: a clear definition of radical acceptance, with everyday examples like a messed-up coffee order. dbt is a strong topic and the tip works on its own.
+- [youtube] What is RADICAL ACCEPTANCE?! | Ep. 42 #dbt #mentalhealth
+- [instagram] radical acceptance is 125% accepting what you can't control.
+- [tiktok] the dbt skill that changes everything
+
+### moment 3 · 16:45
+why: the reframe that you can't change anything while you're fighting reality, which resolves the "does acceptance mean giving up?" worry. it's a surprising claim that stands alone.
+- [youtube] Why You Can't Change What You FIGHT #dbt #acceptance
+- [instagram] you can't change something you're still in denial about.
+- [tiktok] acceptance isn't giving up
+
+### moment 4 · 12:48
+why: a concrete tip with specific examples, from morning coffee to a night routine, plus the idea of a mental vacation. it's easy to copy.
+- [youtube] How to Take a BREAK That Works | Ep. 42 #selfcare #routine
+- [instagram] my favorite way to recharge is a ritual i built into every day.
+- [tiktok] build rituals, not just breaks
+
+### moment 5 · 22:03
+why: it speaks to the social media topic and the fear of being judged for your mental health. she explains why she's filtered while applying to college, and the clip includes her admission that this is the most real thing in her life right now.
+- [youtube] Mental Health and Social MEDIA #collegeapps #mentalhealth
+- [instagram] college admissions can see your posts, so i've had to hold back.
+- [tiktok] sharing mental health while applying
+
+### moment 6 · 33:06
+why: the honest "i wouldn't change it, but i wish..." take on her therapeutic boarding school experience. the troubled teen industry is a strong topic, and the line is balanced and personal.
+- [youtube] My Therapeutic Boarding School EXPERIENCE | Ep. 42 #tti #mentalhealth
+- [instagram] i wouldn't change it, but there's a lot i wish had been different.
+- [tiktok] what i wish treatment did differently
+
+## ep 41 · 41. The Traumatic Side of the Adolescent Treatment Industry feat. Daisye Byrd Graham
+
+### moment 1 · 35:46
+why: a clear claim about credibility that anyone who has been in treatment will recognise, and it needs no backstory.
+- [youtube] why nobody believes TREATMENT survivors #troubledteenindustry #mentalhealth
+- [instagram] when you say treatment hurt you, people assume you're lying
+- [tiktok] why nobody believes survivors
+
+### moment 2 · 36:14
+why: a concrete counterexample that challenges who wilderness therapy is actually built for.
+- [youtube] who wilderness therapy is ACTUALLY for #troubledteenindustry #wilderness
+- [instagram] wilderness therapy was designed for emergencies. daisye's dad gave her a week's notice
+- [tiktok] did she need wilderness therapy?
+
+### moment 3 · 44:50
+why: a vivid personal line, "we were competing to feel safe while we slept," that stands on its own.
+- [youtube] what wilderness therapy looked like at NIGHT #troubledteenindustry #wilderness
+- [instagram] we were competing with each other to feel safe enough to sleep
+- [tiktok] competing to feel safe at night
+
+### moment 4 · 55:17
+why: a surprising reframe of why people defend programs that hurt them, since the bad memories fade and the good ones stay.
+- [youtube] why survivors defend the programs that HURT them #troubledteenindustry #healing
+- [instagram] most girls only remember the good parts of wilderness. here's why that's a problem
+- [tiktok] why we only remember the good parts
+
+### moment 5 · 57:41
+why: the clearest takeaway of the episode, a plain statement of what treatment is for.
+- [youtube] what treatment is actually FOR #mentalhealth #troubledteenindustry
+- [instagram] the purpose of treatment is learning to cope in your real environment
+- [tiktok] what treatment is actually for
+
+### moment 6 · 25:51
+why: a warm, honest reframe of despair as grief for a life you aren't allowed to live, with no graphic detail.
+- [youtube] the truth about DESPAIR and being controlled #mentalhealth #healing
+- [instagram] part of the despair came from not being allowed to experience life
+- [tiktok] where the despair really came from
+
+## ep 40 · 40. Living Past Crazy feat. J'Anmetra Waddell
+
+### moment 1 · 5:18
+why: jojo explains celebrating "day one" with the brushing-your-teeth dance, a concrete, tiny, kind way to treat a low day that stands on its own.
+- [youtube] celebrate brushing your TEETH #depression #healing
+- [instagram] on the days you only brushed your teeth, that still counts.
+- [tiktok] brushing your TEETH counts
+
+### moment 2 · 8:32
+why: the quote "don't let what you cannot do interfere with what you can do" turns a spiral of self-blame into one doable step, told from her lowest point.
+- [youtube] what you CAN do comes first #depression #mentalhealth
+- [instagram] she had no toothbrush and one quote that changed how she saw herself.
+- [tiktok] focus on what you CAN do
+
+### moment 3 · 14:22
+why: a surprising reframe on why we avoid our own questions, plus the 90-day idea of building a new you one thought at a time.
+- [youtube] why we avoid our own QUESTIONS #selfcare #healing
+- [instagram] we don't ask the powerful questions because we'd have to act on the answers.
+- [tiktok] why we dodge our own QUESTIONS
+
+### moment 4 · 16:02
+why: committed vs. motivated is a clear, usable reframe, and the five second rule gives a concrete way to get out of bed when you're stuck.
+- [youtube] committed beats MOTIVATED #depression #motivation
+- [instagram] no one is motivated every day, but you can be committed.
+- [tiktok] you don't need MOTIVATION
+
+### moment 5 · 21:18
+why: calling the mind a superpower that you use against yourself is a punchy, surprising line that lands without context.
+- [youtube] this is your mind's SUPERPOWER #selfworth #mentalhealth
+- [instagram] every day you convince yourself you suck. that's a superpower. use it differently.
+- [tiktok] this is your SUPERPOWER
+
+### moment 6 · 24:53
+why: a personal line about why your story matters: someone is waiting for you to survive, and it's okay to say you're not okay and try again tomorrow.
+- [youtube] someone is waiting for your VOICE #healing #depression
+- [instagram] it's okay to say "i'm not okay today" and try again tomorrow.
+- [tiktok] it's okay to try AGAIN

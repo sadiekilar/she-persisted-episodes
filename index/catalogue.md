@@ -1379,7 +1379,7 @@ summary: sadie sits down with truth initiative's megan jacobs and college studen
 quote: you're not going to punish an addiction out of someone.
 chapters: the prevalence of teen nicotine use; what happens when adolescents use nicotine (biologically, mentally, socially, etc); smoking cigarettes vs. vaping; the average age of onset; the mental health implications of vaping; This is Quitting as a resource (what it is, why it works, what to expect, etc); other resources that can be helpful on your quitting journey; advice for teens currently trying to quit
 
-## 96. Eileen Kelly on DBT at McLean, Her Treatment Takeaways, + the Day-to-Day of Living in a Mental Hosptial
+## 96. Eileen Kelly on DBT at McLean, Her Treatment Takeaways, + the Day-to-Day of Living in a Mental Hospital
 date: 2022-04-21 | https://shepersistedpodcast.com/episodes/ep96 | 38 min | video
 tags: dbt, depression
 format: guest | guests: eileen kelly, host of going mental and founder of kaast
