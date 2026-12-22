@@ -36,6 +36,9 @@ async function main() {
     const title = (/<title>(?:<!\[CDATA\[)?([\s\S]*?)(?:\]\]>)?<\/title>/.exec(it) || [])[1];
     const notes = (/<description>(?:<!\[CDATA\[)?([\s\S]*?)(?:\]\]>)?<\/description>/.exec(it) || [])[1] || (/<itunes:summary>([\s\S]*?)<\/itunes:summary>/.exec(it) || [])[1] || '';
     let n = numberOf(title);
+    // The same title comes before a number in the notes: those often mention an earlier episode
+    // ("she persisted ep.267" in 268's put 268's chapters on 267).
+    if (n == null) { const t = norm(title); const same = t && episodes.find((e) => norm(e.meta.title) === t); if (same) n = same.meta.number; }
     if (n == null) n = numberIn(notes.replace(/<[^>]+>/g, '\n'));
     if (n == null) { // last resort: the episode whose title matches best
       const t = norm(title); let best = null, score = 0;

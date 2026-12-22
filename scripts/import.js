@@ -14,6 +14,10 @@ const { withTranscript } = require('./flightcast');
 const DELAY_MS = 600;
 const BOILERPLATE = /^(#+\s*)?(listen to this episode|about she persisted|recent episodes|more episodes)\b/i;
 
+// A post tagged with a variant gets the catalogue's own tag, so it isn't filed under a tag of one.
+const TAG_ALIASES = { therapy: 'therapy & treatment' };
+const cleanTags = (tags) => [...new Set((tags || []).map((t) => String(t).toLowerCase().trim()).map((t) => TAG_ALIASES[t] || t))];
+
 // The one place Squarespace's (undocumented) item shape is read.
 function normalize(item) {
   const title = decodeEntities(String(item.title || '')).replace(/\s+/g, ' ').trim();
@@ -25,7 +29,7 @@ function normalize(item) {
     slug: String(item.urlId || ''),
     url: SITE + (item.fullUrl || `${COLLECTION}/${item.urlId}`),
     image: item.assetUrl || '',
-    tags: (item.tags || []).map((t) => String(t).toLowerCase().trim()),
+    tags: cleanTags(item.tags),
     excerpt: htmlToText(item.excerpt),
     publishOn: item.publishOn || item.addedOn || 0,
     bodyHtml: item.body || '',
@@ -158,7 +162,7 @@ async function main() {
   if (collection) {
     fs.mkdirSync(INDEX_DIR, { recursive: true });
     fs.writeFileSync(path.join(INDEX_DIR, 'collection.json'), JSON.stringify({
-      tags: (collection.tags || []).map((t) => String(t).toLowerCase().trim()),
+      tags: cleanTags(collection.tags),
       itemCount: collection.itemCount ?? null,
     }, null, 1) + '\n');
   }
