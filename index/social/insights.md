@@ -1,49 +1,46 @@
 # social insights
 
-Generated 2026-12-22 from index/social/posts.json. lift = views / median views of settled posts (14+ days old) of the same platform and kind. Values are medians of lift across posts with that feature; n is the number of posts. Read patterns only where n is 8 or more.
+Generated 2026-12-23 from index/social/posts.json. lift = views / median views of settled posts (14+ days old) of the same platform and kind. Values are medians of lift across posts with that feature; n is the number of posts. Read patterns only where n is 8 or more.
 
 ## playbook (Claude's read of the numbers)
 
 **what travels**
 
-all numbers are youtube. the shorts baseline is 991 median views, and lift is a post's views divided by that baseline.
+only youtube data here, so everything below is youtube. shorts baseline is 991 median views (219 settled posts).
 
-- **one CAPS word, no more.** shorts with exactly 1 caps word: n=210, median lift 0.80. zero caps is 0.29 (n=193), and 2+ caps all land at 0.26 or below. example: "how our CHILDHOOD affects our current emotions" (2.62).
-- **short hooks (6 words or fewer).** shorts: n=67, lift 0.94, against 0.15 for 12+ words (n=107). 
-- **no digits in a short hook.** n=217, lift 1.00, against 0.18 for hooks with a number (n=372). that number flag may be catching the "Ep. 172" title tags, so treat it carefully.
-- **1–2 hashtags.** n=222, lift 1.00, against 0.17 with none (n=367).
-- **"this is" openers.** n=14, lift 1.29, 79% above baseline. the sample is small, but it's the best hook type we have.
-- **topics:** social media (n=34, 1.10), troubled teen industry (n=28, 1.00), depression (n=122, 0.83), relationships (n=133, 0.82), dbt (n=127, 0.79). tti example: "198. Chrysalis School Montana: My Troubled Teen Industry Experience" (22.71 on episodes).
-- **minis:** hooks with a number are at 4.45 lift, but n=7 is thin. "MINI: 5 Ways to Form a SECURE ATTACHMENT in 5 Mins!" got 16.37.
+- short hooks win on shorts. ≤6 words: n=67, lift 0.94, vs 0.44 for medium (n=415) and 0.15 for long (n=107). 12+ words is the clearest sink.
+- exactly one CAPS word beats zero or many. 1 caps word: n=210, lift 0.80, vs 0.29 at zero (n=193) and 0.19 at two (n=92). example: "how our CHILDHOOD affects our current emotions" (2.62).
+- one or two hashtags: n=222, lift 1.00, vs 0.17 with none (n=367). no number in the hook: n=217, lift 1.00, vs 0.18 with one (n=372).
+- "this is" hooks: n=14, lift 1.29, 79% above baseline. thin, but the best hook type. no quotable example in the top list.
+- topics on shorts: social media (n=34, 1.10), troubled teen industry (n=28, 1.00), depression (n=122, 0.83), relationships (n=133, 0.82), dbt (n=127, 0.79). example: "A Therapist's Advice on BOUNDARIES | She Persisted Ep. 172 Terri Cole" (2.54).
+- minis: a number in the title (n=7, lift 4.33), e.g. "MINI: 5 Ways to Form a SECURE ATTACHMENT in 5 Mins!" (15.95). n is under 8, so treat it as a hint only.
+- full episodes: topic and guest drive it more than wording. troubled teen industry n=11 (1.24), trauma n=17 (1.10). example: "198. Chrysalis School Montana: My Troubled Teen Industry Experience" (22.58).
 
 **what sinks**
 
-- **long hooks.** 12+ words on shorts: n=107, lift 0.15, and only 8% beat baseline.
-- **3+ caps words.** n=94, lifts of 0.26 and 0.25. "THIS 1 THING PREDICTS YOUR THERAPY SUCCESS?!" got 10 views.
-- **trauma, body image, anxiety, college and self-improvement shorts.** all sit at 0.27 or lower (n=29 to 110). "how to" hooks (n=33, 0.28) and "you / your" hooks (n=89, 0.34) also trail.
-- ep. 126–140 era titles stuffed with lists did poorly, though that may partly reflect their age.
+- long shorts hooks, 12+ words: n=107, lift 0.15, only 8% above baseline.
+- numbers and no hashtags on shorts (lifts 0.18 and 0.17), e.g. "10 Coping Skills You NEED to Know" (0.01).
+- 3+ caps words (n=94, about 0.25), and topics like trauma (n=29, 0.08), anxiety (n=47, 0.22) and body image (n=34, 0.19) on shorts.
+- "you / your" openers (n=89, 0.34) and "how to" (n=33, 0.28) sit below baseline on shorts.
 
 **phrasings to reuse**
 
 - this is ___
-- the truth about ___
-- why ___ feels so hard
-- what ___ actually looks like
-- how our ___ affects our emotions
-- ___ and social media
-- my ___ experience
-- what we wish we knew about ___
-- what if part of you ___?
-- one thing about ___
+- how our ___ affects our ___
+- a therapist's advice on ___
+- red flags that you don't have enough ___
+- ___ 101
+- the problem of ___
+- what if part of you doesn't want ___?
+- ___ is universal
+- how to help someone who ___ (episode titles)
 
 **how sadie edits**
 
-- she rarely keeps the draft. all 40 logged drafts were edited, with similarity mostly 0.45–0.65.
-- she drops the "this is…" and "why…" openers and the trailing hashtags. posted titles are plainer and topic-first, such as "What is SELF ACCEPTANCE?!".
-- she often adds the episode number, the guest name, or "MINI:", especially on episode clips.
-- she adds one CAPS word, which fits the data, and she often finishes with "?!" so the hook reads as a question.
-
-the edit pattern is clear, but the log doesn't show whether her edits perform better, so don't treat them as proven.
+- she turns lowercase "this is…" drafts into title-style hooks with the episode and guest name, e.g. "She Persisted Ep. 177 Jeff Kallil". that's most of the 38 edits, and the pattern is solid.
+- she swaps hashtag-ending drafts for plain titles, so the hashtags are dropped.
+- she moves to direct questions or plain topic labels ("What Does Self-Invalidation Sound Like?!"). she also adds caps words and "?!" often, usually on one or two words.
+- worth noting: her edits move away from "this is" and from hashtags, and those are the shorts features that lifted most. her edits also lengthen hooks. none of the edited posts have results shown here, so we can't say if the edits helped.
 
 ## youtube:short (589 posts with a lift; baseline 991 views)
 
@@ -187,39 +184,39 @@ the edit pattern is clear, but the log doesn't show whether her edits perform be
 - 0.01× · 10 views · ep 103 · THIS 1 THING PREDICTS YOUR THERAPY SUCCESS?! | Ep. 103 Emmalee Bierly + Jennifer Chaiken
 - 0.01× · 13 views · ep 104 · EXTERNAL FACTORS IMPACTING SLEEP? | Ep. 104 Heather Turgeon + Julie Wright
 
-## youtube:episode (206 posts with a lift; baseline 163 views)
+## youtube:episode (206 posts with a lift; baseline 164 views)
 
 **hook_type**
 
 | value | n | median lift | above baseline |
 | --- | ---: | ---: | ---: |
-| i wish i knew | 4 | 1.85 | 75% |
+| i wish i knew | 4 | 1.83 | 75% |
 | numbered list | 4 | 1.47 | 50% |
-| statement | 113 | 0.74 | 41% |
+| statement | 113 | 0.73 | 40% |
 | question | 15 | 0.56 | 33% |
 | you / your | 66 | 0.55 | 26% |
-| the truth / secret | 3 | 0.55 | 33% |
+| the truth / secret | 3 | 0.54 | 33% |
 
 **is_question**
 
 | value | n | median lift | above baseline |
 | --- | ---: | ---: | ---: |
-| false | 191 | 0.67 | 36% |
+| false | 191 | 0.66 | 36% |
 | true | 15 | 0.56 | 33% |
 
 **addresses_you**
 
 | value | n | median lift | above baseline |
 | --- | ---: | ---: | ---: |
-| false | 132 | 0.74 | 42% |
-| true | 74 | 0.55 | 26% |
+| false | 132 | 0.74 | 41% |
+| true | 74 | 0.54 | 26% |
 
 **caps_words**
 
 | value | n | median lift | above baseline |
 | --- | ---: | ---: | ---: |
-| 0 | 143 | 0.63 | 37% |
-| 1 | 39 | 0.74 | 36% |
+| 0 | 143 | 0.62 | 36% |
+| 1 | 39 | 0.73 | 36% |
 | 2 | 12 | 0.81 | 42% |
 | 3 | 7 | 0.55 | 14% |
 | 4+ | 5 | 0.36 | 20% |
@@ -228,83 +225,83 @@ the edit pattern is clear, but the log doesn't show whether her edits perform be
 
 | value | n | median lift | above baseline |
 | --- | ---: | ---: | ---: |
-| long (12+) | 160 | 0.68 | 39% |
+| long (12+) | 160 | 0.68 | 38% |
 | medium (7–11) | 43 | 0.6 | 28% |
-| short (≤6 words) | 3 | 0.33 | 0% |
+| short (≤6 words) | 3 | 0.32 | 0% |
 
 **has_number**
 
 | value | n | median lift | above baseline |
 | --- | ---: | ---: | ---: |
-| yes | 206 | 0.67 | 36% |
+| yes | 206 | 0.66 | 35% |
 
 **hashtags**
 
 | value | n | median lift | above baseline |
 | --- | ---: | ---: | ---: |
-| 0 | 206 | 0.67 | 36% |
+| 0 | 206 | 0.66 | 35% |
 
 **duration**
 
 | value | n | median lift | above baseline |
 | --- | ---: | ---: | ---: |
-| >60s | 206 | 0.67 | 36% |
+| >60s | 206 | 0.66 | 35% |
 
 **format**
 
 | value | n | median lift | above baseline |
 | --- | ---: | ---: | ---: |
-| guest | 139 | 0.74 | 43% |
-| solo | 65 | 0.53 | 22% |
+| guest | 139 | 0.73 | 42% |
+| solo | 65 | 0.52 | 22% |
 
 **topic**
 
 | value | n | median lift | above baseline |
 | --- | ---: | ---: | ---: |
-| sadie recommends | 3 | 34.34 | 100% |
-| adhd | 5 | 2.72 | 80% |
-| troubled teen industry | 11 | 1.25 | 64% |
+| sadie recommends | 3 | 34.15 | 100% |
+| adhd | 5 | 2.7 | 80% |
+| troubled teen industry | 11 | 1.24 | 64% |
 | trauma | 17 | 1.1 | 53% |
 | career | 12 | 1.02 | 50% |
 | body image | 12 | 0.85 | 42% |
 | depression | 42 | 0.78 | 45% |
-| teen mental health | 50 | 0.71 | 36% |
+| teen mental health | 50 | 0.71 | 34% |
 | social media | 12 | 0.65 | 33% |
 | dbt | 32 | 0.64 | 31% |
 | relationships | 36 | 0.62 | 33% |
 | anxiety | 29 | 0.57 | 31% |
-| emotions | 25 | 0.56 | 36% |
+| emotions | 25 | 0.55 | 36% |
 | 20s | 15 | 0.54 | 33% |
 | self-improvement | 37 | 0.54 | 27% |
 | college | 30 | 0.5 | 33% |
-| sleep | 4 | 0.38 | 25% |
+| sleep | 4 | 0.37 | 25% |
 
 **weekday**
 
 | value | n | median lift | above baseline |
 | --- | ---: | ---: | ---: |
-| wed | 12 | 0.8 | 42% |
+| wed | 12 | 0.79 | 42% |
 | sat | 39 | 0.74 | 44% |
 | mon | 22 | 0.74 | 36% |
-| fri | 37 | 0.68 | 38% |
-| thu | 41 | 0.67 | 32% |
+| fri | 37 | 0.68 | 35% |
+| thu | 41 | 0.66 | 32% |
 | sun | 25 | 0.55 | 32% |
-| tue | 30 | 0.53 | 30% |
+| tue | 30 | 0.52 | 30% |
 
 **top posts**
 
-- 55.01× · 8967 views · ep 228 · 228. dr. angela duckworth on how to be gritty + set yourself up for SUCCESS!
-- 34.34× · 5598 views · ep 261 · 261. what if part of you doesn’t want to get better? (feat. dr. blaise aguirre)
-- 31.29× · 5101 views · ep 220 · 220. how to succeed as a psychology major (& what we wish we knew sooner)
-- 23.19× · 3780 views · ep 96 · 96. Eileen Kelly on DBT at McLean, Her Treatment Takeaways, + the Day-to-Day of Living in a Mental Hospital
-- 22.71× · 3702 views · ep 198 · 198. Chrysalis School Montana: My Troubled Teen Industry Experience
-- 20.81× · 3392 views · ep 197 · 197. Life After The Program feat. Netflix Director & TTI Survivor Katherine Kubler
-- 20.49× · 3340 views · ep 254 · 254. how to help someone who doesn’t want help (without making it worse)
-- 7.77× · 1266 views · ep 77 · 77. Dr. Kojo Sarfo on ADHD in Women: Presentations, Diagnosis, and Treatment
-- 7.58× · 1236 views · ep 211 · 211. grit (I took angela duckworth's class at upenn)
-- 6.85× · 1117 views · ep 86 · 86. The Teenage Girl's Guide to Increasing Confidence, Self-Esteem, and Self-Love feat. The Teen Life Coach, Sami Halvorsen
-- 5.9× · 962 views · ep 60 · 60. Vulnerability, Relatability, and Empowerment feat. Zachery Dereniowski
-- 5.4× · 880 views · ep 106 · 106. Dr. Judy Ho on Why We Self-Sabotage + How to Stop
+- 54.68× · 8968 views · ep 228 · 228. dr. angela duckworth on how to be gritty + set yourself up for SUCCESS!
+- 34.15× · 5601 views · ep 261 · 261. what if part of you doesn’t want to get better? (feat. dr. blaise aguirre)
+- 31.2× · 5116 views · ep 220 · 220. how to succeed as a psychology major (& what we wish we knew sooner)
+- 23.05× · 3780 views · ep 96 · 96. Eileen Kelly on DBT at McLean, Her Treatment Takeaways, + the Day-to-Day of Living in a Mental Hospital
+- 22.58× · 3703 views · ep 198 · 198. Chrysalis School Montana: My Troubled Teen Industry Experience
+- 20.72× · 3398 views · ep 197 · 197. Life After The Program feat. Netflix Director & TTI Survivor Katherine Kubler
+- 20.51× · 3364 views · ep 254 · 254. how to help someone who doesn’t want help (without making it worse)
+- 7.72× · 1266 views · ep 77 · 77. Dr. Kojo Sarfo on ADHD in Women: Presentations, Diagnosis, and Treatment
+- 7.54× · 1236 views · ep 211 · 211. grit (I took angela duckworth's class at upenn)
+- 6.81× · 1117 views · ep 86 · 86. The Teenage Girl's Guide to Increasing Confidence, Self-Esteem, and Self-Love feat. The Teen Life Coach, Sami Halvorsen
+- 5.87× · 962 views · ep 60 · 60. Vulnerability, Relatability, and Empowerment feat. Zachery Dereniowski
+- 5.37× · 881 views · ep 106 · 106. Dr. Judy Ho on Why We Self-Sabotage + How to Stop
 
 **bottom posts**
 
@@ -314,119 +311,119 @@ the edit pattern is clear, but the log doesn't show whether her edits perform be
 - 0.11× · 18 views · ep 83 · 83. Freeing Yourself from Stress + Struggle by Understanding the Human Experience feat. Beth Segaloff
 - 0.14× · 23 views · ep 140 · 140. Q+A: Trusting Yourself, Willfulness, Advocating for Your Needs, & Building Healthy Relationships
 - 0.15× · 25 views · ep 130 · 130. Making Goals and Getting Motivated: Easy Ways to Increase Productivity & Achieve Your Ambitions feat. Kate Stone
-- 0.17× · 27 views · ep 129 · 129. New Years Resolutions For Your Mental Health: SMART Goals, My 2023 Intentions, + More
+- 0.16× · 27 views · ep 129 · 129. New Years Resolutions For Your Mental Health: SMART Goals, My 2023 Intentions, + More
 - 0.18× · 30 views · ep 126 · 126. YOUR MENTAL HEALTH TOOLKIT for the Holiday Season (Navigating Finals Stress, Family Relationships, Seasonal Depression, + Body Image)
 
-## youtube:mini (28 posts with a lift; baseline 38 views)
+## youtube:mini (28 posts with a lift; baseline 39 views)
 
 **hook_type**
 
 | value | n | median lift | above baseline |
 | --- | ---: | ---: | ---: |
-| question | 3 | 2.66 | 100% |
-| numbered list | 3 | 1.45 | 67% |
-| you / your | 12 | 1.07 | 58% |
-| statement | 10 | 0.91 | 50% |
+| question | 3 | 2.59 | 100% |
+| numbered list | 3 | 1.41 | 67% |
+| you / your | 12 | 1.04 | 58% |
+| statement | 10 | 0.88 | 40% |
 
 **is_question**
 
 | value | n | median lift | above baseline |
 | --- | ---: | ---: | ---: |
-| true | 3 | 2.66 | 100% |
-| false | 25 | 1.05 | 56% |
+| true | 3 | 2.59 | 100% |
+| false | 25 | 1.03 | 52% |
 
 **addresses_you**
 
 | value | n | median lift | above baseline |
 | --- | ---: | ---: | ---: |
-| false | 13 | 1.13 | 62% |
-| true | 15 | 1.08 | 60% |
+| false | 13 | 1.1 | 54% |
+| true | 15 | 1.05 | 60% |
 
 **caps_words**
 
 | value | n | median lift | above baseline |
 | --- | ---: | ---: | ---: |
-| 1 | 15 | 0.92 | 47% |
-| 2 | 8 | 1.27 | 75% |
-| 3 | 5 | 1.24 | 80% |
+| 1 | 15 | 0.9 | 47% |
+| 2 | 8 | 1.23 | 63% |
+| 3 | 5 | 1.21 | 80% |
 
 **length**
 
 | value | n | median lift | above baseline |
 | --- | ---: | ---: | ---: |
-| short (≤6 words) | 5 | 1.45 | 80% |
-| medium (7–11) | 21 | 1.08 | 57% |
+| short (≤6 words) | 5 | 1.41 | 60% |
+| medium (7–11) | 21 | 1.05 | 57% |
 
 **has_number**
 
 | value | n | median lift | above baseline |
 | --- | ---: | ---: | ---: |
-| yes | 7 | 4.45 | 86% |
-| no | 21 | 1 | 52% |
+| yes | 7 | 4.33 | 86% |
+| no | 21 | 0.97 | 48% |
 
 **hashtags**
 
 | value | n | median lift | above baseline |
 | --- | ---: | ---: | ---: |
-| 0 | 28 | 1.11 | 61% |
+| 0 | 28 | 1.08 | 57% |
 
 **duration**
 
 | value | n | median lift | above baseline |
 | --- | ---: | ---: | ---: |
-| >60s | 28 | 1.11 | 61% |
+| >60s | 28 | 1.08 | 57% |
 
 **format**
 
 | value | n | median lift | above baseline |
 | --- | ---: | ---: | ---: |
-| guest | 20 | 1.19 | 60% |
-| solo | 8 | 1.07 | 63% |
+| guest | 20 | 1.16 | 55% |
+| solo | 8 | 1.04 | 63% |
 
 **topic**
 
 | value | n | median lift | above baseline |
 | --- | ---: | ---: | ---: |
-| relationships | 5 | 4.45 | 80% |
-| dbt | 6 | 2.53 | 67% |
-| depression | 5 | 2.39 | 80% |
-| self-improvement | 4 | 1.75 | 100% |
-| anxiety | 6 | 1.29 | 67% |
-| college | 3 | 0.92 | 33% |
-| social media | 3 | 0.82 | 33% |
-| teen mental health | 5 | 0.82 | 40% |
+| relationships | 5 | 4.33 | 80% |
+| dbt | 6 | 2.46 | 67% |
+| depression | 5 | 2.33 | 80% |
+| self-improvement | 4 | 1.71 | 100% |
+| anxiety | 6 | 1.25 | 67% |
+| college | 3 | 0.9 | 33% |
+| social media | 3 | 0.79 | 33% |
+| teen mental health | 5 | 0.79 | 40% |
 
 **weekday**
 
 | value | n | median lift | above baseline |
 | --- | ---: | ---: | ---: |
-| wed | 3 | 4.45 | 67% |
-| mon | 15 | 1.24 | 73% |
-| tue | 10 | 0.87 | 40% |
+| wed | 3 | 4.33 | 67% |
+| mon | 15 | 1.21 | 67% |
+| tue | 10 | 0.85 | 40% |
 
 **top posts**
 
-- 41.39× · 1573 views · ep 132 · MINI: Learn 5 DBT Skills in 5 Mins!
-- 16.37× · 622 views · ep 202 · MINI: 5 Ways to Form a SECURE ATTACHMENT in 5 Mins!
-- 12.32× · 468 views · ep 172 · MINI: How do I set boundaries?
-- 4.58× · 174 views · ep 146 · MINI: a dbt crash course– everything you need to know about this therapy in 5 mins!
-- 4.45× · 169 views · ep 187 · MINI: why your 20s can be so lonely
-- 2.66× · 101 views · ep 96 · MINI: a day in the life in mental health residential treatment?!!
-- 2.5× · 95 views · ep 86 · MINI: Fix Your Self-Confidence in Five Minutes!
-- 2.42× · 92 views · ep 113 · MINI: Friendship Guide for SOCIAL ANXIETY!
-- 2.39× · 91 views · ep 80 · MINI: depression hacks you need to know!
-- 2.26× · 86 views · ep 228 · MINI: reverse engineer your life for SUCCESS in just 5 mins!
-- 1.45× · 55 views · ep 91 · MINI: 5 Ways to Fix Your ANXIETY
-- 1.45× · 55 views · ep 109 · MINI: Is STRESS Causing Your Depression?!
+- 40.33× · 1573 views · ep 132 · MINI: Learn 5 DBT Skills in 5 Mins!
+- 15.95× · 622 views · ep 202 · MINI: 5 Ways to Form a SECURE ATTACHMENT in 5 Mins!
+- 12× · 468 views · ep 172 · MINI: How do I set boundaries?
+- 4.46× · 174 views · ep 146 · MINI: a dbt crash course– everything you need to know about this therapy in 5 mins!
+- 4.33× · 169 views · ep 187 · MINI: why your 20s can be so lonely
+- 2.59× · 101 views · ep 96 · MINI: a day in the life in mental health residential treatment?!!
+- 2.44× · 95 views · ep 86 · MINI: Fix Your Self-Confidence in Five Minutes!
+- 2.36× · 92 views · ep 113 · MINI: Friendship Guide for SOCIAL ANXIETY!
+- 2.33× · 91 views · ep 80 · MINI: depression hacks you need to know!
+- 2.21× · 86 views · ep 228 · MINI: reverse engineer your life for SUCCESS in just 5 mins!
+- 1.41× · 55 views · ep 91 · MINI: 5 Ways to Fix Your ANXIETY
+- 1.41× · 55 views · ep 109 · MINI: Is STRESS Causing Your Depression?!
 
 **bottom posts**
 
-- 0.42× · 16 views · ep 167 · MINI: how to find a therapist + start therapy
-- 0.45× · 17 views · ep 138 · MINI: Two Quick Tricks to Prevent a Panic Attack!
-- 0.53× · 20 views · ep 112 · MINI: 5 Steps for Healing Your Hidden Depression in 5 Mins!
-- 0.55× · 21 views · ep 142 · MINI: What you need to know about ADHD...
-- 0.71× · 27 views · ep 66 · MINI: How to Heal from Addiction
-- 0.79× · 30 views · ep 149 · MINI: Thrive in Your College Social Life Through DBT!
-- 0.82× · 31 views · ep 136 · MINI: How to Find a Teen Treatment Program & What to Expect
-- 0.82× · 31 views · ep 218 · MINI: stop comparing yourself on social media
+- 0.41× · 16 views · ep 167 · MINI: how to find a therapist + start therapy
+- 0.44× · 17 views · ep 138 · MINI: Two Quick Tricks to Prevent a Panic Attack!
+- 0.51× · 20 views · ep 112 · MINI: 5 Steps for Healing Your Hidden Depression in 5 Mins!
+- 0.54× · 21 views · ep 142 · MINI: What you need to know about ADHD...
+- 0.69× · 27 views · ep 66 · MINI: How to Heal from Addiction
+- 0.77× · 30 views · ep 149 · MINI: Thrive in Your College Social Life Through DBT!
+- 0.79× · 31 views · ep 136 · MINI: How to Find a Teen Treatment Program & What to Expect
+- 0.79× · 31 views · ep 218 · MINI: stop comparing yourself on social media
 

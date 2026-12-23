@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-22T22:24:14.634Z",
+ "generatedAt": "2026-12-23T12:56:06.631Z",
  "rule": "youtube.views counts only videos in the podcast playlist; clips (shorts) are reported separately and are never plays or downloads",
  "playlist": "PLGLC3-iJIHRQBUXr2D4FfHv7tCyn6wqyu",
- "snapshots": 47,
+ "snapshots": 48,
  "first": "2026-10-25",
- "latest": "2026-12-22",
+ "latest": "2026-12-23",
  "episodes": [
   {
    "number": 268,
@@ -19,8 +19,8 @@
    },
    "clips": {
     "note": "shorts: not plays or downloads",
-    "count": 0,
-    "views": 0
+    "count": 1,
+    "views": 1192
    },
    "minis": {
     "count": 0,
@@ -41,7 +41,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 11,
-    "views": 7561
+    "views": 7572
    },
    "minis": {
     "count": 0,
@@ -83,7 +83,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 8,
-    "views": 8290
+    "views": 8291
    },
    "minis": {
     "count": 0,
@@ -923,7 +923,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 19,
-    "views": 21412
+    "views": 21421
    },
    "minis": {
     "count": 0,
@@ -4647,7 +4647,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 5,
-    "views": 4044
+    "views": 4045
    },
    "minis": {
     "count": 0,
@@ -5027,7 +5027,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 10,
-    "views": 13916
+    "views": 13920
    },
    "minis": {
     "count": 0,
@@ -5293,7 +5293,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 9,
-    "views": 6329
+    "views": 6330
    },
    "minis": {
     "count": 0,
@@ -5331,7 +5331,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 10,
-    "views": 3371
+    "views": 3372
    },
    "minis": {
     "count": 0,
@@ -6167,7 +6167,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 9,
-    "views": 4908
+    "views": 4909
    },
    "minis": {
     "count": 0,
@@ -6470,7 +6470,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 3,
-    "views": 3149
+    "views": 3150
    },
    "minis": {
     "count": 1,

@@ -6597,3 +6597,117 @@ why: a personal line about why your story matters: someone is waiting for you to
 - [youtube] someone is waiting for your VOICE #healing #depression
 - [instagram] it's okay to say "i'm not okay today" and try again tomorrow.
 - [tiktok] it's okay to try AGAIN
+
+## ep 39 · 39. Your Foolproof Guide to a Good Night's Sleep (+ 2 Guided Sleep Meditation Practices)
+
+### moment 1 · 21:00
+why: the most personal and highest-stakes line in the episode: one week of better sleep was the first time in two years she didn't wake up depressed. a clear claim that stands alone, though it touches on suicidal feeling, so confirm the cut and add a resource line in the caption or pinned comment.
+- [youtube] SLEEP changes your mood more than you think #sleep #mentalhealth
+- [instagram] one week of real sleep was the first time in two years i didn't wake up depressed
+- [tiktok] sleep fixed my mornings
+
+### moment 2 · 15:10
+why: a concrete, counterintuitive tip: if you can't sleep after 30 minutes, get out of bed, sit somewhere dim, and read. it's easy to try tonight.
+- [youtube] Can't sleep? Get OUT of bed #insomnia #sleeptips
+- [instagram] if you can't fall asleep after 30 minutes, here's the counterintuitive thing to try
+- [tiktok] can't sleep? leave your bed
+
+### moment 3 · 10:32
+why: a reframe on timing. the goal isn't forcing yourself to sleep, it's catching the 10–15 minute window when you're naturally drowsy, so you do your routine before you're exhausted.
+- [youtube] This is the 15 minute SLEEP window #sleep #insomnia
+- [instagram] this is the 10–15 minute window your body gives you to fall asleep
+- [tiktok] catch your sleepy window
+
+### moment 4 · 11:54
+why: a specific, low-effort tip with a funny, honest twist: pick a bedtime book that isn't emotionally gripping. sadie admits she now reads romance anyway.
+- [youtube] Your bedtime BOOK matters #sleep #bedtimeroutine
+- [instagram] the book you read before bed might be keeping you awake
+- [tiktok] stop reading page-turners at night
+
+### moment 5 · 3:44
+why: an honest origin story that girls 15–25 will recognize: she dreaded waking up, so she started to see sleep itself as the enemy. it explains the link between depression and avoiding sleep without any jargon.
+- [youtube] When you HATE sleep because you hate waking up #depression #sleep
+- [instagram] i hated sleep because it meant i had to wake up and do another day
+- [tiktok] i genuinely hated sleep
+
+### moment 6 · 19:22
+why: a small, doable tip for depressed mornings: build a tiny ritual you actually look forward to, since depression takes away reasons to get up.
+- [youtube] This is how to make mornings easier #depression #morningroutine
+- [instagram] when you're depressed, you need one small thing to look forward to in the morning
+- [tiktok] give your morning a reason
+
+## ep 38 · 38. Before You Kill Yourself feat. Leo Flowers
+
+### moment 1 · 4:11
+why: a clean reframe with a payoff. leo spent years sure he was a burden, then asked his mom what she wanted and heard the real answer.
+- [youtube] this is the BURDEN lie #mentalhealth #family
+- [instagram] he spent years sure he was a burden. then he finally asked his mom.
+- [tiktok] feeling like a BURDEN? hear this
+
+### moment 2 · 6:56
+why: a clear claim that works on its own: sharing the hurt, not just the highlights, is what builds closeness, and staying quiet risks the relationship too.
+- [youtube] this is where BONDING happens #relationships #mentalhealth
+- [instagram] we share the food photos and the highs. the hurt is where people actually connect.
+- [tiktok] we only post the highs. that's the problem
+
+### moment 3 · 18:03
+why: a concrete, usable tip. reach out to a hotline before you're in crisis so the first call isn't the hardest one. it comes straight from leo's own experience.
+- [youtube] call BEFORE you need to #suicideprevention #mentalhealth
+- [instagram] the first call is the hardest one. leo says make it before you're in crisis.
+- [tiktok] why you call BEFORE you need to
+
+### moment 4 · 20:28
+why: a memorable metaphor. big urges pass the way a sandstorm does, and you don't have to fight them, just get through the window with small distractions.
+- [youtube] this is a SANDSTORM, not forever #mentalhealth #depression
+- [instagram] you can't fight a sandstorm. you can wait for it to pass.
+- [tiktok] the sandstorm trick that buys you time
+
+### moment 5 · 40:01
+why: a sticky image with a clear claim. you can't keep only the good feelings, and "i'm fine" isn't the only honest answer.
+- [youtube] stop CHERRY picking your feelings #mentalhealth #depression
+- [instagram] you can't keep the joy and skip the pain. leo on being here for both.
+- [tiktok] stop cherry picking your FEELINGS
+
+### moment 6 · 46:42
+why: a personal story with a warm close. leo explains how helping someone else gave him energy he didn't know he had, and ends on "let's get to tomorrow together."
+- [youtube] find someone's BACK to push #mentalhealth #community
+- [instagram] with his hand on his teammate's back, leo could have run a hundred more.
+- [tiktok] put your hand on someone's BACK
+
+## ep 37 · 37. Brush and Barley's Audrey Bailey on Jesus and Mental Health
+
+### moment 1 · 8:03
+why: a clear, direct rebuttal of "just pray more" and the suicide-is-selfish myth, framed as brain chemistry and not choice, and it makes sense with no context.
+- [youtube] Hope Is Not a CHOICE | Ep. 37 Audrey Bailey #mentalhealth #faith
+- [instagram] it's not that you're choosing no hope. it's ingrained in your brain.
+- [tiktok] "just pray more" misses this
+
+### moment 2 · 8:48
+why: a concrete reframe that medication and faith can coexist, with a plain line about using the tools you've been given.
+- [youtube] Faith and MEDICATION Can Coexist | Ep. 37 Audrey Bailey #faith #depression
+- [instagram] god gives us doctors. medication isn't replacing your faith.
+- [tiktok] medication and faith can coexist
+
+### moment 3 · 11:34
+why: names why blame backfires, even when it comes from a well-meaning place, and works for anyone trying to support a struggling friend.
+- [youtube] Why BLAME Makes Healing Harder | Ep. 37 Audrey Bailey #mentalhealth #shame
+- [instagram] telling someone to just pray can push them further into isolation.
+- [tiktok] blame pushes people into isolation
+
+### moment 4 · 15:46
+why: a personal reframe from sadie, where depression is not a punishment and the pain became strength and advocacy; the line "this built my whole identity" lands alone.
+- [youtube] Depression Is Not a PUNISHMENT | Ep. 37 Sadie Sutton #depression #faith
+- [instagram] i'm not being punished. i'm not being blamed. it's not a verdict on you.
+- [tiktok] depression is not a punishment
+
+### moment 5 · 21:15
+why: a warm, surprising shift from resentment to compassion for people who hurt you, and it fits anyone sitting with old relationships.
+- [youtube] Forgiving the People Who HURT You | Ep. 37 Audrey Bailey #forgiveness #healing
+- [instagram] we had a bad relationship, but i want the best for both of us.
+- [tiktok] you can forgive and still hurt
+
+### moment 6 · 29:08
+why: a concrete tip for teens about who to tell first (parents, a school counselor, a friend), with an honest nod to how hard it is.
+- [youtube] Who to TALK to When You're Struggling | Ep. 37 Audrey Bailey #teens #mentalhealth
+- [instagram] your parents will likely understand more than you think. start the talk.
+- [tiktok] start the conversation with someone
