@@ -2,16 +2,18 @@
 
 Long-form videos match by the episode number at the start of the title (or "ep. NNN"), else by title similarity. Shorts match by "ep. NNN" / "episode NNN" in the description or title. To fix one, add the episode number to the video's title or description on YouTube.
 
-## long-form (5)
+## long-form (6)
 
+- [A Gen Z Guide to Actually Regulate Your Emotions (when the skills aren't working)](https://www.youtube.com/watch?v=GWmcpVVtfLI) (2026-12-23, 30 min) — closest title: 95 (15%)
 - [stop saying this to someone with depression (what actually helps)](https://www.youtube.com/watch?v=PGR7VERJCJI) (2026-11-02, 4 min) — closest title: 259 (24%)
 - [Sadie Sutton & Dr. Emily Weinstein: How to Decode Teen Slange & Emojis | NBC NEWS](https://www.youtube.com/watch?v=aGYLO2W-UCM) (2025-05-15, 5 min) — closest title: 218 (16%)
 - [Sadie Sutton & Dr. Emily Weinstein: Talking to Kids About Their Online Lives | NBC NEWS](https://www.youtube.com/watch?v=iilJBgylQP0) (2025-05-14, 5 min) — closest title: 218 (15%)
 - [abc7 News Bay Area Interview with Kristen Sze | May 5th, 2021](https://www.youtube.com/watch?v=dlO7uBQGjm4) (2021-05-05, 10 min)
 - [EASY STEP-BY-STEP- PODCAST EDITING TUTORIAL FOR BEGINNERS (Adobe Audition, Descript, and Anchor)](https://www.youtube.com/watch?v=OJb64JJEnMM) (2021-01-18, 9 min)
 
-## shorts (692)
+## shorts (693)
 
+- [Why you can't trust your feelings](https://www.youtube.com/shorts/RGIH1B6_dzA) (2026-12-23)
 - [why i got hospitalized for my depression #mentalhealthsupport #depressionawareness](https://www.youtube.com/shorts/0giCTNtRba0) (2026-12-10)
 - [why you procrastinate (even when you really care)](https://www.youtube.com/shorts/oOSBWrXUeLQ) (2026-11-24)
 - [what if you don't BELIEVE your mental health will get BETTER??! #mentalhealthpodcast #depressionhelp](https://www.youtube.com/shorts/0KV9Tx_NHb0) (2026-10-01)

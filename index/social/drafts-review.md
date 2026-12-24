@@ -6711,3 +6711,117 @@ why: a concrete tip for teens about who to tell first (parents, a school counsel
 - [youtube] Who to TALK to When You're Struggling | Ep. 37 Audrey Bailey #teens #mentalhealth
 - [instagram] your parents will likely understand more than you think. start the talk.
 - [tiktok] start the conversation with someone
+
+## ep 36 · 36. Being Young AND the Best Version of Yourself feat. Sarah Humphrey
+
+### moment 1 · 5:27
+why: a concrete, relatable story of fear around food and body image easing on a trip to Italy, ending in a usable takeaway about balance.
+- [youtube] what a trip to Italy taught me about FOOD #bodyimage #balance
+- [instagram] i was scared to go to italy because of my body image. here's what happened.
+- [tiktok] what ITALY fixed in my head
+
+### moment 2 · 11:23
+why: it reframes mental health as feeling every emotion rather than chasing happiness, and the pity party line is easy to repeat.
+- [youtube] mental health isn't being HAPPY #mentalhealth #emotions
+- [instagram] mental health isn't telling yourself you're happy. it's letting yourself feel it all.
+- [tiktok] you can throw a pity PARTY
+
+### moment 3 · 13:51
+why: it flips the idea that being strong means holding it in, and the toddler tantrum comparison makes it stick.
+- [youtube] why being VULNERABLE is strength #vulnerability #mentalhealth
+- [instagram] we think strong means shoving it down. it takes more strength to say how you feel.
+- [tiktok] adults have tantrums too
+
+### moment 4 · 18:52
+why: a reframe for people stuck on "why did this happen to me": maybe not a reason, but a purpose. it's also the emotional center of the episode.
+- [youtube] everything doesn't happen for a reason, but a PURPOSE #healing #purpose
+- [instagram] maybe everything doesn't happen for a reason. maybe it happens for a purpose.
+- [tiktok] reason vs. PURPOSE
+
+### moment 5 · 23:31
+why: Sadie's personal line, which turns having hit lows young into something useful. it speaks directly to listeners who feel behind or too young to have struggled.
+- [youtube] being young doesn't mean you can't hit ROCK BOTTOM #mentalhealth #healing
+- [instagram] people think rock bottom is for 35 year olds. i hit mine at 17.
+- [tiktok] rock bottom at 17 was REAL
+
+### moment 6 · 49:06
+why: a clear claim about priorities, with a tip to build a life you love by starting from your relationship with yourself and others before the milestones.
+- [youtube] put your mental health before your 5-year PLAN #lifegoals #mentalhealth
+- [instagram] before the dream house and the plan, ask what relationship you want with yourself.
+- [tiktok] the plan comes SECOND
+
+## ep 35 · 35. Clean Beauty, Mental Health During Quarantine, Giving Back, Diversity in the Beauty Industry, and Entrepreneurship feat. Cassandra McClure
+
+### moment 1 · 2:29
+why: a surprising, concrete reframe (coffee is a mood-altering substance) with a funny, relatable example, and it needs no context from the episode.
+- [youtube] what nobody tells you about CAFFEINE #dbt #emotionregulation
+- [instagram] caffeine is a mood-altering substance, and nobody says it out loud
+- [tiktok] what nobody tells you about CAFFEINE
+
+### moment 2 · 9:02
+why: a before-and-after story about swapping everyday products, with a clear and dramatic payoff. It is a personal health story, so keep the framing about her experience, not medical advice.
+- [youtube] what cleaning out my products changed in THREE days #cleanbeauty #wellness
+- [instagram] what happened when cassandra swapped out everything with fragrance
+- [tiktok] the box that changed her HEALTH
+
+### moment 3 · 14:02
+why: a warm, specific moment about giving back. She brought makeup to chemo patients to help them feel beautiful again, and it explains why the buy-one-give-one idea exists.
+- [youtube] why giving back became part of the BUSINESS #givingback #entrepreneur
+- [instagram] she walked into a chemo center and realized they had no lashes at all
+- [tiktok] this is what GIVING back looks like
+
+### moment 4 · 24:28
+why: sadie's own origin line. She looked for the podcast she needed, didn't find it, and made it, which makes it a strong personal-line clip and a good intro to the show for new listeners.
+- [youtube] why i started this podcast in the first PLACE #shepersisted #mentalhealth
+- [instagram] i wanted a podcast with teens who'd been through the lowest of lows
+- [tiktok] why i made the podcast i couldn't FIND
+
+### moment 5 · 25:31
+why: a short, quotable line with a clear claim that works for any woman facing a closed door, not only entrepreneurs.
+- [youtube] if there's no seat at the table, build your own TABLE #entrepreneurship #women
+- [instagram] if you aren't allowed a seat at the table, build your own
+- [tiktok] no seat at the table? build a TABLE
+
+### moment 6 · 26:02
+why: an honest, unpolished quarantine check-in from someone who says she doesn't usually get depressed. Staying busy only works until it doesn't, which is a feeling many viewers will recognize, and sadie's validation follows right after.
+- [youtube] why quarantine feels so HEAVY even when you stay busy #quarantine #mentalhealth
+- [instagram] "i don't usually get depressed, but this week has been heavy"
+- [tiktok] why staying busy stops WORKING
+
+## ep 34 · 34. The benefits of nature, adventure, and connection feat. Brittany Crane (founder of Get Out There Girl)
+
+### moment 1 · 3:21
+why: brittany's counselor tells her depression isn't fixed or genetic, and the "mind is a muscle" reframe lands in under a minute with a clear aha.
+- [youtube] my counselor said my mind is a MUSCLE #depression #mentalhealth
+- [instagram] i thought i was doomed to be sad forever. then my counselor said this.
+- [tiktok] you're not doomed to be SAD
+
+### moment 2 · 4:46
+why: a clear claim about why mental illness is so hard to explain, and the "it's on you" honesty is useful for anyone newly struggling.
+- [youtube] why mental illness feels so ABSTRACT #mentalhealth #depression
+- [instagram] what makes mental illness powerful at first is that you can't see what you're up against.
+- [tiktok] why no one gets it: it's ABSTRACT
+
+### moment 3 · 7:03
+why: a raw, personal line about what kept her alive. it needs a gentle content note and a resource line in the post, but it is the heart of the episode.
+- [youtube] what kept me ALIVE when i wanted to disappear #depression #postpartum
+- [instagram] what kept me from following through on my suicidal thoughts. (content note in caption)
+- [tiktok] what kept me ALIVE
+
+### moment 4 · 8:47
+why: the "self-care isn't selfish" takeaway is a clean line anyone can quote. it flips the guilt of putting yourself first, and sadie's oxygen mask analogy gives it a picture.
+- [youtube] self-care isn't SELFISH, it's how you have more to give #selfcare #selfcompassion
+- [instagram] you can't pour from an empty cup, and you don't have to earn rest first.
+- [tiktok] self-care is not SELFISH
+
+### moment 5 · 14:30
+why: a concrete reason adventure helps: the "flow" sweet spot just outside your comfort zone, plus the idea that you can't spiral while rappelling off a cliff.
+- [youtube] the sweet spot between scary and SAFE #nature #mentalhealth
+- [instagram] you can't think about your to-do list while rappelling off a cliff. that's the point.
+- [tiktok] you can't ruminate on a CLIFF
+
+### moment 6 · 22:56
+why: a surprising reframe of motivation, that self-compassion works because you aren't running from shame, with a concrete example of how to respond to a setback.
+- [youtube] why self-compassion is the better MOTIVATOR #selfcompassion #perfectionism
+- [instagram] what if being kind to yourself is the thing that actually gets you to your goals?
+- [tiktok] be kind to yourself to get it DONE
