@@ -6825,3 +6825,117 @@ why: a surprising reframe of motivation, that self-compassion works because you 
 - [youtube] why self-compassion is the better MOTIVATOR #selfcompassion #perfectionism
 - [instagram] what if being kind to yourself is the thing that actually gets you to your goals?
 - [tiktok] be kind to yourself to get it DONE
+
+## ep 33 · 33. Q+A #1: podcasting, supporting a friend that's struggling with mental health, rebuilding relationships, and navigating change!
+
+### moment 1 · 10:56
+why: a concrete, usable answer to a question lots of listeners are living with, and the "don't become their treatment coordinator" line is quotable on its own. runs about 1:20 to 12:20, so trim to the validate + treat-them-normally + "be their friend" stretch.
+- [youtube] don't be their mental health COORDINATOR | Ep. 33 #friendship #mentalhealth
+- [instagram] the friend who treats you normally is the one you go to on a bad day
+- [tiktok] be their FRIEND, not their coordinator
+
+### moment 2 · 21:14
+why: a surprising science reframe (cold water, the vagus nerve, and why it slows your heart rate) paired with a skill someone can try tonight. cut at "that is the last skill."
+- [youtube] why cold water calms a panic spike | Ep. 33 #dbt #anxiety
+- [instagram] what ice on your wrists does to your heart rate, and why it works
+- [tiktok] the cold water TRICK
+
+### moment 3 · 18:34
+why: simple, low-effort tips for freaking out in a spot you can't leave (class, dinner, a speech). the longer-exhale count, talking to yourself, and the bathroom reset make a tidy 45 seconds. start at the exhale count and end around "decrease anxiety," or run through the self-talk bit at 19:33 for a more personal version.
+- [youtube] just keep going: when you can't leave the room | Ep. 33 #coping #dbt
+- [instagram] what to do when you're panicking in class and can't leave
+- [tiktok] when you can't LEAVE the room
+
+### moment 4 · 22:30
+why: an honest personal line with a clear arc. she blamed her parents for depression that had no cause, then rebuilt the relationship in three steps (connection, undoing the damage, trust). start at "the biggest relationship by far" and end after "so i put it on them... mom and dad, i'm so sorry" at 23:45, or run on to the three steps if you can stretch to 60 seconds.
+- [youtube] what i blamed my PARENTS for when i was depressed | Ep. 33 #depression #family
+- [instagram] i blamed my parents for my depression, and i was wrong
+- [tiktok] why i blamed my PARENTS
+
+### moment 5 · 26:53
+why: a concrete tip for anyone coming back to normal life after a hard stretch. the takeaway is to ask for help with the things you were never taught, like study skills, and the acceptance that your life won't look like everyone else's yet. start at "i had to really accept," end at "i wasn't alone" (28:01).
+- [youtube] what coming home from treatment actually felt like | Ep. 33 #recovery #school
+- [instagram] my life wasn't going to look like everyone else's, and that was hard
+- [tiktok] ask for HELP anyway
+
+### moment 6 · 2:15
+why: a reframe of what depression looks like from the outside. she hid it well, so the show started as a way to show friends what to look for (staying in her room, slipping grades, not sleeping). start at "i was one of those people that hid it very well," end at 2:49 or just after.
+- [youtube] what my depression looked like when no one NOTICED | Ep. 33 #depression #mentalhealth
+- [instagram] i hid my depression so well that no one noticed i was struggling
+- [tiktok] depression that nobody NOTICED
+
+## ep 32 · 32. Scout Sobel on her experience with bipolar, Okay Sis, healthy relationships, navigating mental illness, and more!
+
+### moment 1 · 36:04
+why: "depression feels like home" is a clean reframe that explains why change feels scary, and it makes sense with no context. (the line first appears at 35:50, so start just before it; the clip should run about 30 seconds from there.)
+- [youtube] depression feels like HOME. that's the sign to leave #healing #depression
+- [instagram] depression can feel like home, and that's exactly why leaving it is scary
+- [tiktok] why depression feels like HOME
+
+### moment 2 · 10:22
+why: a personal, surprising reframe of bipolar as a compass that won't let scout stay in a life that doesn't fit her. it gives a hard diagnosis a hopeful angle.
+- [youtube] why my bipolar is my COMPASS | Ep. 32 Scout Sobel #bipolar #mentalhealth
+- [instagram] what if your mental illness won't let you settle for a life that isn't yours?
+- [tiktok] my bipolar is my COMPASS
+
+### moment 3 · 18:11
+why: a concrete, personal turning point. her boyfriend's line, "depressed and hopeful i can stay, depressed and hopeless i can't," shifted her toward action, and the question "what if i just had a little bit of hope?" works for anyone stuck.
+- [youtube] just keep going: the HOPE question that changed everything #depression #hope
+- [instagram] "i don't care if you're depressed. i care if you're hopeless."
+- [tiktok] hopeful vs. HOPELESS
+
+### moment 4 · 20:30
+why: a practical tip for dating or leaning on someone while struggling. she names the trap of expecting a partner to be your whole support system, and offers a script: "do you have the bandwidth today?"
+- [youtube] a healthy relationship when you're DEPRESSED | Ep. 32 Scout Sobel #relationships #boundaries
+- [instagram] what if your partner isn't supposed to be your only support when you're depressed?
+- [tiktok] don't make one person your ONLY support
+
+### moment 5 · 26:57
+why: a direct message to anyone in the middle of it, with a vivid analogy: tell yourself what you'd tell a friend who's avoiding rehab. it's emotional and quotable, and the whole thing stands alone. start at 26:57 and end after "walk through the fire."
+- [youtube] what you'd tell your best friend, tell YOURSELF #mentalillness #hope
+- [instagram] you will taste fruit that is so sweet nobody else can taste
+- [tiktok] walk through the FIRE
+
+### moment 6 · 42:50
+why: it takes on the "not bad enough for help" belief using the cancer comparison, and she adds that therapy now is just bringing funny tiktoks and breakup texts. it speaks to listeners who think they don't qualify. start at 43:26 for the tightest cut.
+- [youtube] what if your problems aren't "bad enough" for therapy? #therapy #mentalhealth
+- [instagram] you don't need a diagnosis to deserve support. mental health is for everybody.
+- [tiktok] it doesn't have to be SEVERE to get help
+
+## ep 31 · 31. Full eating disorder recovery, owning your recovery, and working on yourself before helping others feat. Alexis Smith
+
+### moment 1 · 11:58
+why: the claim "recovery was harder than having an eating disorder, but for a shorter time" is honest, clear, and works as a standalone reframe for anyone weighing whether to start.
+- [youtube] recovery is harder, but for a SHORTER time #recovery #eatingdisorder
+- [instagram] recovery was harder than having an eating disorder, but only for a shorter amount of time
+- [tiktok] recovery is HARDER, then it's not
+
+### moment 2 · 12:21
+why: the eating disorder voice feels like your own logical thoughts until you learn to name it, and her letter to it is a concrete, repeatable move.
+- [youtube] what i wrote to my eating disorder VOICE #recovery #mentalhealth
+- [instagram] i thought the eating disorder voice was just my logical thoughts, until i got mad at it
+- [tiktok] the VOICE i thought was me
+
+### moment 3 · 13:52
+why: sadie's treatment story, where she was going through the motions for everyone else, then the turn: recovery only moved when she chose to work on herself.
+- [youtube] what my treatment looked like when i didn't WANT it #treatment #recovery
+- [instagram] i went to treatment for my parents, my friends, everyone but me. here's what changed.
+- [tiktok] treatment for everyone but ME
+
+### moment 4 · 22:17
+why: a rare, practical boundary for friends who become the "treatment coordinator." lexi and sadie both say when to tap out.
+- [youtube] how to help a friend without losing YOURSELF #boundaries #friendship
+- [instagram] you can support a friend's recovery without betting your own wellness on it
+- [tiktok] you are not their recovery PLAN
+
+### moment 5 · 27:27
+why: a body image reframe that skips mirror affirmations: your body is an instrument, not an ornament.
+- [youtube] your body is an INSTRUMENT, not an ornament #bodyimage #selflove
+- [instagram] i'm not a decoration on a shelf. my body is an instrument i get to use.
+- [tiktok] not an ORNAMENT, an instrument
+
+### moment 6 · 30:34
+why: concrete and surprising. lexi hasn't weighed herself in about three years, and she names fitness trackers as socially acceptable cover for disordered habits.
+- [youtube] why i quit the scale and my fitness TRACKER #bodyimage #recovery
+- [instagram] i haven't weighed myself in almost three years, and i know i'm healthy anyway
+- [tiktok] the habit that looks HEALTHY

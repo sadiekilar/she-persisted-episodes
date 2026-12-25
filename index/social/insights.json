@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-24T13:00:30.524Z",
+ "generatedAt": "2026-12-25T12:53:48.157Z",
  "note": "lift = views / median views of settled posts (14+ days old) of the same platform and kind. Values are medians of lift across posts with that feature; n is the number of posts. Read patterns only where n is 8 or more.",
  "baselines": {
   "youtube:short": {
    "median_views": 991,
-   "posts": 220
+   "posts": 221
   },
   "youtube:episode": {
    "median_views": 165.5,
@@ -17,7 +17,7 @@
  },
  "platforms": {
   "youtube:short": {
-   "posts": 590,
+   "posts": 591,
    "features": {
     "hook_type": {
      "this is": {
@@ -46,7 +46,7 @@
       "share_above_1": 50
      },
      "statement": {
-      "n": 311,
+      "n": 312,
       "median_lift": 0.38,
       "share_above_1": 28
      },
@@ -93,14 +93,14 @@
       "share_above_1": 31
      },
      "false": {
-      "n": 520,
+      "n": 521,
       "median_lift": 0.39,
       "share_above_1": 29
      }
     },
     "addresses_you": {
      "false": {
-      "n": 418,
+      "n": 419,
       "median_lift": 0.42,
       "share_above_1": 30
      },
@@ -112,7 +112,7 @@
     },
     "caps_words": {
      "0": {
-      "n": 194,
+      "n": 195,
       "median_lift": 0.29,
       "share_above_1": 25
      },
@@ -139,9 +139,9 @@
     },
     "length": {
      "short (≤6 words)": {
-      "n": 67,
-      "median_lift": 0.94,
-      "share_above_1": 48
+      "n": 68,
+      "median_lift": 0.95,
+      "share_above_1": 49
      },
      "medium (7–11)": {
       "n": 416,
@@ -156,7 +156,7 @@
     },
     "has_number": {
      "no": {
-      "n": 218,
+      "n": 219,
       "median_lift": 1,
       "share_above_1": 51
      },
@@ -173,7 +173,7 @@
       "share_above_1": 17
      },
      "1–2": {
-      "n": 223,
+      "n": 224,
       "median_lift": 1,
       "share_above_1": 50
      }
@@ -185,9 +185,9 @@
       "share_above_1": 35
      },
      "21–40s": {
-      "n": 291,
+      "n": 292,
       "median_lift": 0.41,
-      "share_above_1": 27
+      "share_above_1": 28
      },
      "41–60s": {
       "n": 171,
@@ -207,7 +207,7 @@
       "share_above_1": 29
      },
      "solo": {
-      "n": 216,
+      "n": 217,
       "median_lift": 0.39,
       "share_above_1": 29
      }
@@ -224,18 +224,18 @@
       "share_above_1": 50
      },
      "sadie recommends": {
-      "n": 28,
+      "n": 29,
       "median_lift": 1.07,
-      "share_above_1": 71
+      "share_above_1": 72
      },
      "troubled teen industry": {
-      "n": 29,
-      "median_lift": 1,
-      "share_above_1": 55
+      "n": 30,
+      "median_lift": 1.02,
+      "share_above_1": 57
      },
      "depression": {
-      "n": 123,
-      "median_lift": 0.83,
+      "n": 124,
+      "median_lift": 0.84,
       "share_above_1": 45
      },
      "relationships": {
@@ -244,7 +244,7 @@
       "share_above_1": 42
      },
      "dbt": {
-      "n": 128,
+      "n": 129,
       "median_lift": 0.79,
       "share_above_1": 45
      },
@@ -258,15 +258,15 @@
       "median_lift": 0.65,
       "share_above_1": 33
      },
+     "teen mental health": {
+      "n": 160,
+      "median_lift": 0.63,
+      "share_above_1": 38
+     },
      "adhd": {
       "n": 17,
       "median_lift": 0.62,
       "share_above_1": 29
-     },
-     "teen mental health": {
-      "n": 159,
-      "median_lift": 0.62,
-      "share_above_1": 37
      },
      "high school": {
       "n": 9,
@@ -320,6 +320,11 @@
       "median_lift": 0.52,
       "share_above_1": 34
      },
+     "sat": {
+      "n": 93,
+      "median_lift": 0.42,
+      "share_above_1": 31
+     },
      "mon": {
       "n": 78,
       "median_lift": 0.41,
@@ -332,11 +337,6 @@
      },
      "sun": {
       "n": 77,
-      "median_lift": 0.4,
-      "share_above_1": 30
-     },
-     "sat": {
-      "n": 92,
       "median_lift": 0.4,
       "share_above_1": 30
      },
@@ -412,7 +412,7 @@
      "episode": 154,
      "hook": "RE-FEEDING in ED Treatment | Ep. 154 Erin Treloar",
      "lift": 2.6,
-     "views": 2575,
+     "views": 2578,
      "published": "2023-09-30",
      "hook_type": "statement"
     },
@@ -448,7 +448,7 @@
      "episode": 242,
      "hook": "what my depression looked like when i was hospitalized...",
      "lift": 2.45,
-     "views": 2426,
+     "views": 2429,
      "published": "2026-12-11",
      "hook_type": "my story"
     },
@@ -457,7 +457,7 @@
      "episode": 134,
      "hook": "Ellie Zeiler’s Advice for Teens | Ep. 134",
      "lift": 2.43,
-     "views": 2405,
+     "views": 2406,
      "published": "2023-02-09",
      "hook_type": "statement"
     }
@@ -716,12 +716,12 @@
      },
      "parents": {
       "n": 1,
-      "median_lift": 1.02,
+      "median_lift": 1.03,
       "share_above_1": 100
      },
      "career": {
       "n": 12,
-      "median_lift": 1.01,
+      "median_lift": 1.02,
       "share_above_1": 50
      },
      "body image": {
@@ -751,7 +751,7 @@
      },
      "relationships": {
       "n": 36,
-      "median_lift": 0.61,
+      "median_lift": 0.62,
       "share_above_1": 33
      },
      "anxiety": {
@@ -828,8 +828,8 @@
      "id": "yt:CWCjSR8_f20",
      "episode": 228,
      "hook": "228. dr. angela duckworth on how to be gritty + set yourself up for SUCCESS!",
-     "lift": 54.25,
-     "views": 8978,
+     "lift": 54.34,
+     "views": 8993,
      "published": "2025-08-17",
      "hook_type": "statement"
     },
@@ -846,8 +846,8 @@
      "id": "yt:I1sqLxG8BTQ",
      "episode": 220,
      "hook": "220. how to succeed as a psychology major (& what we wish we knew sooner)",
-     "lift": 31.1,
-     "views": 5147,
+     "lift": 31.24,
+     "views": 5170,
      "published": "2025-05-13",
      "hook_type": "statement"
     },
@@ -855,8 +855,8 @@
      "id": "yt:2QpD5ZiqxpM",
      "episode": 96,
      "hook": "96. Eileen Kelly on DBT at McLean, Her Treatment Takeaways, + the Day-to-Day of Living in a Mental Hospital",
-     "lift": 22.9,
-     "views": 3790,
+     "lift": 22.92,
+     "views": 3793,
      "published": "2022-04-21",
      "hook_type": "statement"
     },
@@ -864,8 +864,8 @@
      "id": "yt:d9ffkCTrPpE",
      "episode": 198,
      "hook": "198. Chrysalis School Montana: My Troubled Teen Industry Experience",
-     "lift": 22.44,
-     "views": 3714,
+     "lift": 22.51,
+     "views": 3726,
      "published": "2024-08-18",
      "hook_type": "statement"
     },
@@ -873,8 +873,8 @@
      "id": "yt:_oLo33Ndc7Q",
      "episode": 254,
      "hook": "254. how to help someone who doesn’t want help (without making it worse)",
-     "lift": 20.6,
-     "views": 3409,
+     "lift": 20.86,
+     "views": 3453,
      "published": "2026-04-04",
      "hook_type": "statement"
     },
@@ -882,8 +882,8 @@
      "id": "yt:YnrQOydrUpU",
      "episode": 197,
      "hook": "197. Life After The Program feat. Netflix Director & TTI Survivor Katherine Kubler",
-     "lift": 20.56,
-     "views": 3402,
+     "lift": 20.59,
+     "views": 3408,
      "published": "2024-08-02",
      "hook_type": "statement"
     },
