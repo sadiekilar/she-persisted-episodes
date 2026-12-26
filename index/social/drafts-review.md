@@ -6939,3 +6939,117 @@ why: concrete and surprising. lexi hasn't weighed herself in about three years, 
 - [youtube] why i quit the scale and my fitness TRACKER #bodyimage #recovery
 - [instagram] i haven't weighed myself in almost three years, and i know i'm healthy anyway
 - [tiktok] the habit that looks HEALTHY
+
+## ep 30 · 30. GRATITUDE feat. Jill Nowak (LICSW) from 3East, McLean Hospital
+
+### moment 1 · 18:03
+why: a clear reframe of a question people ask about depression ("why wouldn't you want to change?"), told from the inside, and it needs no context.
+- [youtube] why staying depressed can feel SAFE | gratitude (under 70) → "why we stay in depression" #depression #mentalhealth
+- [instagram] depression can feel safe because it's the only thing you know
+- [tiktok] why depression can feel SAFE
+
+### moment 2 · 19:52
+why: a vulnerable personal line about self-harm and wanting connection, said with care and no sensationalism. it shows why unhealthy coping has a pull.
+- [youtube] why i held onto the pain | what my depression looked like #depression #healing
+- [instagram] what my depression looked like: i was afraid to lose the only care i felt
+- [tiktok] why i was scared to get better
+
+### moment 3 · 29:11
+why: a simple, concrete image (spiky seed balls vs. a smooth stone) that makes negativity bias easy to get, and the ending gives a gentle takeaway.
+- [youtube] why your brain grabs the NEGATIVE first #negativitybias #gratitude
+- [instagram] negativity bias, explained with a spiky ball and a smooth stone
+- [tiktok] your brain loves spiky things
+
+### moment 4 · 13:36
+why: a low-pressure way to start a gratitude practice. no big promises, just "turn the key and see what happens," which suits people who roll their eyes at gratitude.
+- [youtube] gratitude is a SMALL commitment, not a big one #gratitude #mentalhealth
+- [instagram] gratitude doesn't have to be big. some days you just make it down the driveway
+- [tiktok] gratitude when you don't feel it
+
+### moment 5 · 24:33
+why: a fresh way to think about grief. grief is a sign of something you loved, so gratitude and loss are tied together. it applies to any loss, not just the pandemic.
+- [youtube] grief is gratitude for what you MISS #grief #gratitude
+- [instagram] grief is what's left of something you were grateful for
+- [tiktok] what your grief is telling you
+
+### moment 6 · 6:18
+why: a personal lesson that's easy to relate to. people can't see your pain unless you tell them, and it's why sadie started the podcast.
+- [youtube] people don't know unless you TELL them #mentalhealth #speakingup
+- [instagram] i thought they'd see the signs. they didn't. i had to tell them
+- [tiktok] they can't see the signs
+
+## ep 29 · 29. Validation and Empathy: How YOU can support the Black Lives Matter movement
+
+### moment 1 · 4:41
+why: a clear reframe that clears up the biggest worry about validating someone you disagree with, and it works as a standalone claim.
+- [youtube] validation doesn't mean you AGREE #validation #empathy
+- [instagram] validating someone doesn't mean you agree with them. it means you see them.
+- [tiktok] validation is not agreement
+
+### moment 2 · 3:12
+why: a plain definition of validation in sadie's own words, easy to save and share with no episode context.
+- [youtube] What is VALIDATION? #validation #communication
+- [instagram] validation is communicating that you understand, in a way the other person can actually feel.
+- [tiktok] what validation actually is
+
+### moment 3 · 6:25
+why: a concrete, usable tip list for listening, with mindful listening as the core move.
+- [youtube] How to validate someone, LISTEN first #validation #listening
+- [instagram] when you validate, don't plan what you'll say next. listen with your whole attention.
+- [tiktok] stop planning your reply
+
+### moment 4 · 6:53
+why: a surprising reframe that two people's experiences can both be true, which answers the urge to decide who's right.
+- [youtube] Everyone's experience can be VALID #validation #empathy
+- [instagram] the great part about validation is that everyone's experience can be true at once.
+- [tiktok] two truths can both be valid
+
+### moment 5 · 7:16
+why: a concrete tip for when words fail, since actions can validate too, followed by a simple question to ask.
+- [youtube] No words? Validate with ACTIONS #validation #support
+- [instagram] if you can't find the words, you can respond with your actions. then ask: what do you need from me?
+- [tiktok] can't find the words? do this
+
+### moment 6 · 10:08
+why: a personal, vulnerable moment where sadie admits the limits of the advice, then gives a lesson in separating judgments from facts and validating yourself.
+- [youtube] A judgment is not a FACT #selfworth #validation
+- [instagram] judgments are judgments. it doesn't matter who's saying them, you don't have to believe them.
+- [tiktok] a judgment is not a fact
+
+## ep 28 · 28. Blaise Aguirre M.D. on Dialectical Behavioral Therapy, Emotional Experience, Persistence, and Taking Ownership of Your Life
+
+### moment 1 · 12:24
+why: a vivid reframe of depression as a bad day that never ends. it makes the intensity and duration easy to grasp for people who haven't lived it.
+- [youtube] imagine your worst day lasting FOREVER #depression #mentalhealth
+- [instagram] imagine the worst day of your life, but it never ends.
+- [tiktok] a bad day with no end
+
+### moment 2 · 22:59
+why: a clear claim that no child chooses this, with a swap from "what's wrong with you" to "what happened." it's useful for teens and for how they talk to their parents.
+- [youtube] no one CHOOSES this | what happened to you? #mentalhealth #parents
+- [instagram] no kid has ever said "i want this." ask "what happened?" instead.
+- [tiktok] "what's wrong with you?" vs "what happened?"
+
+### moment 3 · 30:40
+why: it speaks to the fear that a low mood means starting over. the idea of getting through the worst moments thousands of times is steadying, and it works with no context.
+- [youtube] you've survived your worst moments THOUSANDS of times #mentalhealth #hope
+- [instagram] you've gotten through the worst moments of your life thousands of times.
+- [tiktok] you've done hard days before
+
+### moment 4 · 1:52
+why: a clear claim that change sticks when it's your own choice, with a concrete mountain-climbing picture. it also answers the "my parents made me" feeling.
+- [youtube] why getting better has to be YOUR choice #mentalhealth #therapy
+- [instagram] people who feel obligated fall back. people who do it for themselves push on.
+- [tiktok] why "you have to" never works
+
+### moment 5 · 4:03
+why: a surprising reframe that we learn to walk and write but never how to manage emotions. it normalizes struggling, and it's the reason skills like DBT matter.
+- [youtube] nobody taught us to handle EMOTIONS #mentalhealth #dbt
+- [instagram] we learn to walk, write, and use computers. no one teaches us what to do with anger.
+- [tiktok] nobody taught us this one thing
+
+### moment 6 · 27:53
+why: a concrete tip from a DBT expert's own favorite skill, and "different action" is easy to try today. it also gives the clip a warm, personal moment.
+- [youtube] the DBT skill for when you're STUCK in bed #dbt #depression
+- [instagram] when you're miserable and doing what keeps you miserable, try different action.
+- [tiktok] the DBT skill for stuck days
