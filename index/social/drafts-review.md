@@ -7053,3 +7053,117 @@ why: a concrete tip from a DBT expert's own favorite skill, and "different actio
 - [youtube] the DBT skill for when you're STUCK in bed #dbt #depression
 - [instagram] when you're miserable and doing what keeps you miserable, try different action.
 - [tiktok] the DBT skill for stuck days
+
+## ep 27 · 27. The Benefits of Therapy, Medication Management and Stigma, and The COVID-19 Mental Health Crisis with Emily LeBaron
+
+### moment 1 · 30:50
+why: the weights-and-strokes analogy explains why therapy and medication work together, and it's complete in about 40 seconds with no context needed.
+- [youtube] medication lightens the weights, therapy teaches the STROKES #therapy #medication
+- [instagram] therapy teaches you to swim. medication lightens the weights.
+- [tiktok] why therapy and meds work together
+
+### moment 2 · 27:22
+why: the broken bone comparison makes it clear why finding the right mental health treatment takes so long, and it takes the blame off the person.
+- [youtube] why mental health treatment isn't a CAST for a broken bone #medication #mentalhealth
+- [instagram] if you break a bone, the treatment is pretty much the same. mental health is not that way.
+- [tiktok] mental health isn't a broken bone
+
+### moment 3 · 8:29
+why: a personal reframe about no longer talking about yourself as your illness, with the line "a part of who you are, but not who you are."
+- [youtube] you are more than your mental ILLNESS #mentalillness #depression
+- [instagram] for years i talked about myself like depression was me.
+- [tiktok] depression is not who you are
+
+### moment 4 · 22:23
+why: a concrete picture of what a good therapist does, with no notepad, just listening, and why a single session can change your mind about therapy.
+- [youtube] what a GOOD therapist did in my first session #therapy #therapist
+- [instagram] she had no notepad. she just leaned in and listened for an hour.
+- [tiktok] what a good therapist looks like
+
+### moment 5 · 33:24
+why: practical advice for anyone who quit therapy after one bad fit, and the teacher comparison makes it easy to remember.
+- [youtube] what if you just haven't found the right THERAPIST? #therapy #mentalhealth
+- [instagram] you don't connect with every teacher. you won't connect with every therapist either.
+- [tiktok] a bad therapist isn't all therapists
+
+### moment 6 · 40:14
+why: a clear, usable tip for anyone who was dismissed when they opened up, with options for people who can't call.
+- [youtube] if someone says mental health isn't REAL, tell someone else #mentalhealth #support
+- [instagram] if someone doesn't validate how you feel, reach out to someone else.
+- [tiktok] do not give up, tell someone else
+
+## ep 26 · 26. Gaining independence, taking control of your mental health, how to maintain your self-respect in your interactions, and the FAST skill (DBT Education)
+
+### moment 1 · 12:00
+why: sadie names the hidden payoff of letting others decide for you, that if it fails it isn't your failure, and then flips it so wins are fully yours. it's a surprising and honest reframe.
+- [youtube] why i let other people DECIDE for me #independence #selfrespect
+- [instagram] i love it when people make decisions for me, because then i can't fail
+- [tiktok] why i hate making my own decisions
+
+### moment 2 · 20:15
+why: a personal line about going through the motions in treatment until she chose to work on herself, which is the turning point most listeners are waiting for.
+- [youtube] what treatment looked like before i CHOSE it #mentalhealth #recovery
+- [instagram] for so long i was just doing what people told me to do
+- [tiktok] recovery starts when you choose it
+
+### moment 3 · 21:19
+why: a concrete tip. opposite action is explained with real examples for depression and anxiety, and it's easy to try the same day.
+- [youtube] what to do when you want to stay in BED #oppositeaction #dbt
+- [instagram] the urge says stay in bed. the skill says do the opposite.
+- [tiktok] when the urge says hide, do this
+
+### moment 4 · 3:03
+why: no apologies is a skill almost every young woman needs. it has a clear list of what you don't have to apologize for, and a body language cue.
+- [youtube] stop saying sorry for having an OPINION #dbt #selfrespect
+- [instagram] you don't have to apologize for making a request or just being here
+- [tiktok] things you never need to apologize for
+
+### moment 5 · 12:59
+why: it ties self-respect to independence. the feeling of owning a win completely is something listeners can picture, and it makes the idea feel worth the fear.
+- [youtube] the feeling you only get from doing it YOURSELF #independence #growth
+- [instagram] when you succeed on your own, you completely owe it to yourself
+- [tiktok] a win that is only yours
+
+### moment 6 · 23:58
+why: ivy's outside view of sadie's recovery, that nobody can want it for you, works for both people in treatment and people watching someone they love struggle.
+- [youtube] nobody can want recovery for you #mentalhealth #selfrespect
+- [instagram] she wasn't going to make progress if she didn't want it for herself
+- [tiktok] you have to want it for YOU
+
+## ep 25 · 25. Gaining Confidence, Navigating Social Media in a Healthy Way, Maintaining Productivity in Quarantine, and the Importance of Vulnerability! feat. the Leeza Rants Podcast
+
+### moment 1 · 2:26
+why: sadie's personal line that vulnerability, which she once feared as weakness, is what every connection in her life is built on. it works with no context.
+- [youtube] i thought being open was a WEAKNESS #vulnerability #mentalhealth
+- [instagram] i used to think telling someone i wasn't okay would be used against me
+- [tiktok] vulnerability felt like WEAKNESS
+
+### moment 2 · 6:10
+why: a clear claim that you don't need a diagnosis or a label for your anxiety to count, and the same coping skills work for everyone.
+- [youtube] you don't need a LABEL to struggle #anxiety #mentalhealth
+- [instagram] you don't need a diagnosis or a prescription to prove you're not doing well
+- [tiktok] you don't need a LABEL to be struggling
+
+### moment 3 · 9:11
+why: a reframe of therapy as a place where you can put everything down when the hour is up, and a stranger can know you best.
+- [youtube] why a therapist can know you BEST #therapy #mentalhealth
+- [instagram] there's something freeing about leaving it all in the room when the hour's up
+- [tiktok] why your therapist knows you so well
+
+### moment 4 · 11:56
+why: a concrete practice (mirror work) with a personal before and after, from someone who used to come home from nights out and cry.
+- [youtube] what mirror work looked like when i was at my LOWEST #confidence #selflove
+- [instagram] i used to come home from nights out and cry. then i tried mirror work.
+- [tiktok] the mirror practice that changed how i felt
+
+### moment 5 · 16:06
+why: relatable and honest about needing validation from likes, with a clear fix: social media is just a vehicle, and a highlight reel isn't real life. social media is also the strongest topic in the playbook.
+- [youtube] how i stopped caring about LIKES #socialmedia #confidence
+- [instagram] why did i care that my birthday picture didn't get enough likes? a real answer.
+- [tiktok] this is your sign to do a follower sweep
+
+### moment 6 · 27:41
+why: a reassurance for anyone who feels like nothing is changing, and it holds up outside the quarantine context.
+- [youtube] what if you can't see your PROGRESS? #healing #mentalhealth
+- [instagram] sometimes change is two steps forward, one step back, and it's hard to see
+- [tiktok] no big change yet? that's okay
