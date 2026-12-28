@@ -7167,3 +7167,117 @@ why: a reassurance for anyone who feels like nothing is changing, and it holds u
 - [youtube] what if you can't see your PROGRESS? #healing #mentalhealth
 - [instagram] sometimes change is two steps forward, one step back, and it's hard to see
 - [tiktok] no big change yet? that's okay
+
+## ep 24 · 24. Teenage Break-Up Protocol: How to Figure Out if You Need to End a Relationships, the 8-Step Approach to Ending it, and Break-Up Horror Stories!
+
+### moment 1 · 10:32
+why: a concrete first step that works for any breakup, and the "don't blindside them" logic is clear in under a minute.
+- [youtube] don't break up out of the BLUE #breakups #relationships
+- [instagram] step one of ending a relationship: tell them you need to talk first.
+- [tiktok] the first step is a heads up
+
+### moment 2 · 13:11
+why: a specific wording tip (finish the nice sentence, skip the "but") plus the clear "i want to break up" line. it's easy to screenshot and save.
+- [youtube] the word that erases your KINDNESS #breakups #communication
+- [instagram] if you say something nice and then "but," they won't hear the nice part.
+- [tiktok] drop the "but" after the compliment
+
+### moment 3 · 14:06
+why: the reframe is that you can apologize for hurting someone without apologizing for what you need.
+- [youtube] sorry for the hurt, not the NEED #boundaries #breakups
+- [instagram] you can be sorry you hurt them without being sorry you left.
+- [tiktok] apologize for the hurt, not the need
+
+### moment 4 · 3:53
+why: a personal, honest line about how we defend people our friends and family can see clearly, and it works for anyone who has been in that spot.
+- [youtube] we are poor observers of our own LOVE #relationships #redflags
+- [instagram] your friends can often see what a relationship is doing to you before you can.
+- [tiktok] why your friends see it first
+
+### moment 5 · 7:51
+why: it names a feeling most listeners know, a relationship that's perfect on paper but doesn't click, and says that's a valid reason to end it.
+- [youtube] perfect on paper but no SPARK #dating #breakups
+- [instagram] it's okay to end it when it looks perfect on paper but doesn't feel right.
+- [tiktok] perfect on paper, still not it
+
+### moment 6 · 20:38
+why: a firm rule with a clear exception, plus a practical alternative for when you can't meet in person, so it's easy to share.
+- [youtube] never break up over TEXT (mostly) #breakups #dating
+- [instagram] if you're exclusive, a breakup text isn't enough. here's the next best thing.
+- [tiktok] when a breakup text is not okay
+
+## ep 23 · 23. A Dad's Perspective: Preconceptions About Adolescent Mental Health, Parenting Tips, and Our Growth as a Family
+
+### moment 1 · 1:59
+why: dad names the moment he understood it wasn't defiance but real suffering, a reframe parents and teens both recognize on their own.
+- [youtube] it wasn't defiance. it was SUFFERING #parenting #depression
+- [instagram] my dad thought it was attitude. then he realized how much i was suffering
+- [tiktok] it wasn't attitude, it was pain
+
+### moment 2 · 4:20
+why: an honest confession of a common belief, that depression doesn't happen to teenagers, even from a parent with family history and a medical spouse.
+- [youtube] what my dad believed about teen depression #mentalhealth #parenting
+- [instagram] "i didn't think a 14 year old could be that depressed." my dad, being honest
+- [tiktok] my dad didn't think this was possible
+
+### moment 3 · 6:36
+why: sadie's reframe that this blind spot is a society-wide silence, not a parent failure, which makes the case for talking about it.
+- [youtube] why smart parents still miss DEPRESSION #stigma #teenmentalhealth
+- [instagram] two highly educated parents had no idea teens could be this depressed. that's the gap
+- [tiktok] even smart parents miss this
+
+### moment 4 · 12:22
+why: a personal, vulnerable line that reframes progress, showing how recovery can feel like moving backward while you grow.
+- [youtube] what progress looked like when i was in the HOSPITAL #recovery #depression
+- [instagram] it felt like one step forward, ten steps back. looking back, i grew so much
+- [tiktok] recovery doesn't look like progress
+
+### moment 5 · 16:39
+why: a concrete tip parents can use today, which is to set the behavior aside and ask what is underneath it.
+- [youtube] look under the BEHAVIOR #parenting #teenmentalhealth
+- [instagram] a dad's new default: set the behavior aside and ask what's going on underneath
+- [tiktok] respond to the pain, not the behavior
+
+### moment 6 · 21:21
+why: a clear, usable script for supporting someone who is hurting, with no fixing required, which works for parents, friends, and teens.
+- [youtube] what to say when you can't fix it #support #mentalhealth
+- [instagram] "i can see that you're suffering, and i'm here for you." sometimes that's enough
+- [tiktok] you don't have to fix it. say this.
+
+## ep 22 · 22. How to maintain your mental health during coronavirus (COVID-19) and self-quarantine
+
+### moment 1 · 10:42
+why: a concrete, personal answer to "how do i stay okay right now" that names the three basics (sleep, meals, family time) and ties them to sadie's treatment at mclean.
+- [youtube] sleep came FIRST when i was struggling #mentalhealth #sleep
+- [instagram] what i learned about regulating my schedule at mclean, and why it still helps
+- [tiktok] my mental health basics, in order
+
+### moment 2 · 9:52
+why: a small, doable tip (get up and get dressed) that anyone stuck at home can try today, and the "disaster" feeling is very relatable.
+- [youtube] getting DRESSED changes the whole day #routine #quarantine
+- [instagram] if you stay in pajamas all day, you might feel like this too
+- [tiktok] why pajamas make you feel stuck
+
+### moment 3 · 11:36
+why: a surprising reframe: you can feel connected and happy without texting everyone, and sadie says so while admitting the worry that comes with it.
+- [youtube] you don't have to text everyone back #friendship #mentalhealth
+- [instagram] i wasn't talking to my friends much, and i was still okay. here's why.
+- [tiktok] not texting back isn't always bad
+
+### moment 4 · 12:36
+why: maya's "don't force it" line gives permission to listen to your own limits, and it works for any season of life, not only quarantine.
+- [youtube] if you don't feel like talking, LISTEN #boundaries #selfcare
+- [instagram] having lots of time forces you to listen to your body and your mind
+- [tiktok] you don't have to force it
+
+### moment 5 · 17:24
+why: it names the strange "nothing is changing yet everything is happening" feeling that many people couldn't put into words, and the worry about being expected to produce again.
+- [youtube] the strange feeling of STUCK time #anxiety #quarantine
+- [instagram] it feels like time isn't passing, and then we're expected to just produce
+- [tiktok] when time feels stuck
+
+### moment 6 · 23:45
+why: a hopeful, grounded close: in a scary moment, help was more available than ever, from therapist lives to neighbors' teddy bears, and it ends on feeling less alone.
+- [youtube] we are almost more CONNECTED now #community #mentalhealth
+- [instagram] there's a lot of fear right now, and there's also a lot of people showing up
+- [tiktok] you're less alone than you think

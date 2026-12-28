@@ -4,7 +4,7 @@ Long-form videos match by the episode number at the start of the title (or "ep. 
 
 ## long-form (6)
 
-- [A Gen Z Guide to Actually Regulate Your Emotions (when the skills aren't working)](https://www.youtube.com/watch?v=GWmcpVVtfLI) (2026-12-23, 30 min) — closest title: 95 (15%)
+- [Psychology of Gen Z Who See That a Valid Emotion Doesn't Always Need Action](https://www.youtube.com/watch?v=GWmcpVVtfLI) (2026-12-23, 30 min) — closest title: 192 (8%)
 - [stop saying this to someone with depression (what actually helps)](https://www.youtube.com/watch?v=PGR7VERJCJI) (2026-11-02, 4 min) — closest title: 259 (24%)
 - [Sadie Sutton & Dr. Emily Weinstein: How to Decode Teen Slange & Emojis | NBC NEWS](https://www.youtube.com/watch?v=aGYLO2W-UCM) (2025-05-15, 5 min) — closest title: 218 (16%)
 - [Sadie Sutton & Dr. Emily Weinstein: Talking to Kids About Their Online Lives | NBC NEWS](https://www.youtube.com/watch?v=iilJBgylQP0) (2025-05-14, 5 min) — closest title: 218 (15%)
