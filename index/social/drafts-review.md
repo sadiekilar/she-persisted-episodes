@@ -7281,3 +7281,117 @@ why: a hopeful, grounded close: in a scary moment, help was more available than 
 - [youtube] we are almost more CONNECTED now #community #mentalhealth
 - [instagram] there's a lot of fear right now, and there's also a lot of people showing up
 - [tiktok] you're less alone than you think
+
+## ep 21 · 21. DBT Education: GIVE + THINK skills aka how to improve your relationships... navigating parental conflicts, friendships, and arguments
+
+### moment 1 · 2:02
+why: a plain list of what "gentle" actually sounds like (no judging, no "you should," no sneering), and it's easy to recognize from your own fights.
+- [youtube] this is what being GENTLE sounds like #dbt #relationships
+- [instagram] being gentle means no "you should," no eye rolls, no "that's stupid."
+- [tiktok] this is what GENTLE sounds like
+
+### moment 2 · 3:18
+why: it clears up the biggest myth about validation in one line: you can understand someone without agreeing with them.
+- [youtube] VALIDATION 101 #dbt #communication
+- [instagram] validating someone doesn't mean you agree with them. it means you get it.
+- [tiktok] validation is not agreeing
+
+### moment 3 · 5:42
+why: a relatable personal story of a mom saying no while a sibling gets to do the thing, and the frustration of a double standard.
+- [youtube] why a parent's NO feels so unfair #dbt #parents
+- [instagram] mom said no, my friend's allowed, and it felt like a double standard.
+- [tiktok] when mom says no and it's unfair
+
+### moment 4 · 6:36
+why: a concrete script for disagreeing with a parent while still accepting the limit, including how to say you felt unheard.
+- [youtube] what to say when a parent SETS a limit #dbt #parents
+- [instagram] "i understand where you're coming from, and i felt a little unheard."
+- [tiktok] how to say "i felt unheard" to mom
+
+### moment 5 · 9:13
+why: the THINK skill laid out in under a minute, so it works as a save-for-later checklist for any conflict.
+- [youtube] this is how to THINK in a conflict #dbt #relationships
+- [instagram] when you're angry at someone, try putting yourself in their shoes first.
+- [tiktok] this is the THINK skill
+
+### moment 6 · 12:36
+why: a worked example of finding a kinder explanation for a friend's anger (stress, canceled plans), then repairing it with an apology and an offer.
+- [youtube] why ANGER usually has a backstory #dbt #friendships
+- [instagram] she wasn't just mad about the spoiler. her whole life was getting canceled.
+- [tiktok] what if part of her anger isn't you?
+
+## ep 20 · 20. DBT Education: DEARMAN skill (Describe, Express, Assert, Reinforce, be Mindful, Appear confident, Negotiate)... how to get what you want from other people in an effective manner
+
+### moment 1 · 0:56
+why: sorts the three interpersonal skills by what you're prioritizing (the goal, the relationship, or your self-respect), which is a clear frame that makes sense with no context.
+- [youtube] this is the DBT skill for getting what you want #dbt #communication
+- [instagram] before you ask for something, figure out what you're actually prioritizing
+- [tiktok] this is how to ask for what you want
+
+### moment 2 · 2:16
+why: a plain, concrete claim that people can't read your mind, plus the "i want" instead of "you should" swap.
+- [youtube] why people can't READ your mind #communication #dbt
+- [instagram] nobody can read your mind. say what you want out loud.
+- [tiktok] they can't read your mind
+
+### moment 3 · 3:04
+why: the "broken record" tip is easy to remember and use: keep repeating your ask and ignore attempts to change the subject.
+- [youtube] the BROKEN RECORD trick for hard conversations #dbt #boundaries
+- [instagram] the broken record trick: keep saying the same thing, calmly
+- [tiktok] the broken record trick
+
+### moment 4 · 8:17
+why: a surprising reframe: anger is a secondary emotion, and what's underneath it is usually sadness or shame. the tired-in-the-morning example makes it relatable.
+- [youtube] what your ANGER is really hiding #emotions #dbt
+- [instagram] anger is usually covering something else. here's how to find what's under it.
+- [tiktok] anger is a cover emotion
+
+### moment 5 · 11:23
+why: a concrete example of "reinforce," offering a reward before you ask, shown in a real sibling situation.
+- [youtube] why you should offer a REWARD before you ask #dbt #relationships
+- [instagram] offer something in return before you make the ask. here's what that sounds like.
+- [tiktok] offer the reward first
+
+### moment 6 · 17:55
+why: a practical tip, with sadie's personal line that writing out every step on paper before you ask is "huge," plus running it by someone first.
+- [youtube] write it down BEFORE you ask #dbt #communication
+- [instagram] i write out my whole ask on paper before i say a word of it
+- [tiktok] write out your ask first
+
+## ep 19 · 19. DBT Education: Interpersonal Effectiveness Overview... clarifying relational goals and disproving unhealthy beliefs ft. my younger sister
+
+### moment 1 · 9:09
+why: sadie hands ruby a myth and she answers it out loud, so the belief-challenging format shows up fast and anyone can copy it for their own thoughts.
+- [youtube] this is how to challenge a UNHEALTHY belief #dbt #mentalhealth
+- [instagram] this is how you talk back to a belief that's keeping you quiet
+- [tiktok] this is how you argue with a myth
+
+### moment 2 · 11:08
+why: the takeout example is small and relatable, and ruby spells out the "it doesn't matter what i want" belief and then answers it herself.
+- [youtube] this is what "i don't deserve what i want" sounds like #dbt #relationships
+- [instagram] "it doesn't matter what i want" is a belief, not a fact. here's what it sounds like in real life.
+- [tiktok] this is a quiet BELIEF
+
+### moment 3 · 10:08
+why: a clear reframe from sadie that asking for something is advocating for yourself, which counters the fear of being pushy that so many women in the audience carry.
+- [youtube] why asking for things isn't SELFISH #dbt #selfadvocacy
+- [instagram] making a request isn't pushy. it's part of advocating for yourself.
+- [tiktok] asking for things isn't selfish
+
+### moment 4 · 12:44
+why: it gives a short, direct answer to "i must be inadequate if i can't fix this myself," with ruby adding that no one is perfect.
+- [youtube] this is why asking for HELP isn't failing #dbt #mentalhealth
+- [instagram] you can't fix everything yourself, and that doesn't make you inadequate.
+- [tiktok] needing help isn't failing
+
+### moment 5 · 7:02
+why: it's a quick list of six reasons we struggle in relationships, and sadie says big emotions were her biggest one, which makes it easy to recognize yourself in.
+- [youtube] why we struggle to be HEARD in relationships #dbt #interpersonal
+- [instagram] why it's so hard to say what you need, and the one that got in my way most.
+- [tiktok] why you can't say what you need
+
+### moment 6 · 18:35
+why: sadie walks through ranking what matters most in a conflict (repair, relationship, self-respect), and it's a concrete exercise a listener can try tonight.
+- [youtube] this is how to decide what you NEED from a fight #dbt #boundaries
+- [instagram] before the hard conversation, rank what matters most: repair, relationship, or self-respect.
+- [tiktok] rank your goals before a fight
