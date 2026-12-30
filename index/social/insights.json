@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T14:19:27.852Z",
+ "generatedAt": "2026-12-30T13:28:58.273Z",
  "note": "lift = views / median views of settled posts (14+ days old) of the same platform and kind. Values are medians of lift across posts with that feature; n is the number of posts. Read patterns only where n is 8 or more.",
  "baselines": {
   "youtube:short": {
@@ -399,21 +399,21 @@
      "hook_type": "statement"
     },
     {
+     "id": "yt:w_bajwGeg3Y",
+     "episode": 154,
+     "hook": "RE-FEEDING in ED Treatment | Ep. 154 Erin Treloar",
+     "lift": 2.61,
+     "views": 2595,
+     "published": "2023-09-30",
+     "hook_type": "statement"
+    },
+    {
      "id": "yt:ox-V-JAik8Y",
      "episode": 258,
      "hook": "how our CHILDHOOD affects our current emotions",
      "lift": 2.6,
      "views": 2593,
      "published": "2026-08-09",
-     "hook_type": "statement"
-    },
-    {
-     "id": "yt:w_bajwGeg3Y",
-     "episode": 154,
-     "hook": "RE-FEEDING in ED Treatment | Ep. 154 Erin Treloar",
-     "lift": 2.6,
-     "views": 2593,
-     "published": "2023-09-30",
      "hook_type": "statement"
     },
     {
@@ -448,7 +448,7 @@
      "episode": 242,
      "hook": "what my depression looked like when i was hospitalized...",
      "lift": 2.45,
-     "views": 2439,
+     "views": 2441,
      "published": "2026-12-11",
      "hook_type": "my story"
     },
@@ -457,7 +457,7 @@
      "episode": 134,
      "hook": "Ellie Zeiler’s Advice for Teens | Ep. 134",
      "lift": 2.42,
-     "views": 2407,
+     "views": 2408,
      "published": "2023-02-09",
      "hook_type": "statement"
     }
@@ -597,7 +597,7 @@
      },
      "true": {
       "n": 74,
-      "median_lift": 0.52,
+      "median_lift": 0.53,
       "share_above_1": 26
      }
     },
@@ -686,7 +686,7 @@
     "topic": {
      "sadie recommends": {
       "n": 3,
-      "median_lift": 32.85,
+      "median_lift": 32.88,
       "share_above_1": 100
      },
      "high school": {
@@ -706,7 +706,7 @@
      },
      "troubled teen industry": {
       "n": 11,
-      "median_lift": 1.19,
+      "median_lift": 1.2,
       "share_above_1": 64
      },
      "trauma": {
@@ -716,7 +716,7 @@
      },
      "parents": {
       "n": 1,
-      "median_lift": 1.02,
+      "median_lift": 1.03,
       "share_above_1": 100
      },
      "career": {
@@ -759,19 +759,19 @@
       "median_lift": 0.54,
       "share_above_1": 31
      },
+     "20s": {
+      "n": 15,
+      "median_lift": 0.53,
+      "share_above_1": 27
+     },
      "emotions": {
       "n": 25,
       "median_lift": 0.53,
       "share_above_1": 36
      },
-     "20s": {
-      "n": 15,
-      "median_lift": 0.51,
-      "share_above_1": 27
-     },
      "self-improvement": {
       "n": 37,
-      "median_lift": 0.51,
+      "median_lift": 0.52,
       "share_above_1": 24
      },
      "college": {
@@ -788,7 +788,7 @@
     "weekday": {
      "wed": {
       "n": 12,
-      "median_lift": 0.76,
+      "median_lift": 0.77,
       "share_above_1": 42
      },
      "sat": {
@@ -828,8 +828,8 @@
      "id": "yt:CWCjSR8_f20",
      "episode": 228,
      "hook": "228. dr. angela duckworth on how to be gritty + set yourself up for SUCCESS!",
-     "lift": 52.82,
-     "views": 9032,
+     "lift": 52.9,
+     "views": 9046,
      "published": "2025-08-17",
      "hook_type": "statement"
     },
@@ -837,8 +837,8 @@
      "id": "yt:wHYoKBwG_xU",
      "episode": 261,
      "hook": "261. what if part of you doesn’t want to get better? (feat. dr. blaise aguirre)",
-     "lift": 32.85,
-     "views": 5618,
+     "lift": 32.88,
+     "views": 5622,
      "published": "2026-08-22",
      "hook_type": "question"
     },
@@ -846,8 +846,8 @@
      "id": "yt:I1sqLxG8BTQ",
      "episode": 220,
      "hook": "220. how to succeed as a psychology major (& what we wish we knew sooner)",
-     "lift": 31.07,
-     "views": 5313,
+     "lift": 31.29,
+     "views": 5351,
      "published": "2025-05-13",
      "hook_type": "statement"
     },
@@ -855,8 +855,8 @@
      "id": "yt:2QpD5ZiqxpM",
      "episode": 96,
      "hook": "96. Eileen Kelly on DBT at McLean, Her Treatment Takeaways, + the Day-to-Day of Living in a Mental Hospital",
-     "lift": 22.38,
-     "views": 3827,
+     "lift": 22.41,
+     "views": 3832,
      "published": "2022-04-21",
      "hook_type": "statement"
     },
@@ -864,8 +864,8 @@
      "id": "yt:d9ffkCTrPpE",
      "episode": 198,
      "hook": "198. Chrysalis School Montana: My Troubled Teen Industry Experience",
-     "lift": 21.84,
-     "views": 3735,
+     "lift": 21.91,
+     "views": 3747,
      "published": "2024-08-18",
      "hook_type": "statement"
     },
@@ -873,8 +873,8 @@
      "id": "yt:_oLo33Ndc7Q",
      "episode": 254,
      "hook": "254. how to help someone who doesn’t want help (without making it worse)",
-     "lift": 21.45,
-     "views": 3668,
+     "lift": 21.71,
+     "views": 3712,
      "published": "2026-04-04",
      "hook_type": "statement"
     },
@@ -882,8 +882,8 @@
      "id": "yt:YnrQOydrUpU",
      "episode": 197,
      "hook": "197. Life After The Program feat. Netflix Director & TTI Survivor Katherine Kubler",
-     "lift": 20.14,
-     "views": 3444,
+     "lift": 20.17,
+     "views": 3449,
      "published": "2024-08-02",
      "hook_type": "statement"
     },
@@ -918,8 +918,8 @@
      "id": "yt:cBV3la9fqbE",
      "episode": 60,
      "hook": "60. Vulnerability, Relatability, and Empowerment feat. Zachery Dereniowski",
-     "lift": 5.66,
-     "views": 968,
+     "lift": 5.67,
+     "views": 969,
      "published": "2021-04-10",
      "hook_type": "statement"
     },
@@ -927,8 +927,8 @@
      "id": "yt:BAb1VMl3Zls",
      "episode": 221,
      "hook": "221. two psych majors tell ALL: GPAs, grad school, & so much more!",
-     "lift": 5.2,
-     "views": 890,
+     "lift": 5.23,
+     "views": 894,
      "published": "2025-05-16",
      "hook_type": "statement"
     }
@@ -993,7 +993,7 @@
      "episode": 129,
      "hook": "129. New Years Resolutions For Your Mental Health: SMART Goals, My 2023 Intentions, + More",
      "lift": 0.16,
-     "views": 27,
+     "views": 28,
      "published": "2023-01-05",
      "hook_type": "you / your"
     },
@@ -1132,7 +1132,7 @@
     "topic": {
      "emotions": {
       "n": 2,
-      "median_lift": 20.77,
+      "median_lift": 20.79,
       "share_above_1": 100
      },
      "relationships": {
@@ -1229,8 +1229,8 @@
      "id": "yt:VrZqcF8FLsA",
      "episode": 132,
      "hook": "MINI: Learn 5 DBT Skills in 5 Mins!",
-     "lift": 40.33,
-     "views": 1573,
+     "lift": 40.36,
+     "views": 1574,
      "published": "2024-08-06",
      "hook_type": "statement"
     },

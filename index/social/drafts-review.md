@@ -7395,3 +7395,117 @@ why: sadie walks through ranking what matters most in a conflict (repair, relati
 - [youtube] this is how to decide what you NEED from a fight #dbt #boundaries
 - [instagram] before the hard conversation, rank what matters most: repair, relationship, or self-respect.
 - [tiktok] rank your goals before a fight
+
+## ep 18 · 18. DBT Education: Mindfulness continued (the HOW skills: Nonjudgmentally+Effectively+One-Mindfully, Loving Kindness, and Being vs Doing Mind)... skills for combatting depression and anxiety
+
+### moment 1 · 3:51
+why: a clear, relatable tip that fixes the most common mindfulness trap (judging yourself for judging), and it makes sense with no context.
+- [youtube] don't judge the judging #mindfulness #dbt
+- [instagram] you will judge yourself in mindfulness. here's what to do instead
+- [tiktok] don't judge the judging
+
+### moment 2 · 11:47
+why: a personal admission that gives a surprising reframe, choosing effective over right, with a real example (arguing with parents).
+- [youtube] effective over RIGHT #dbt #relationships
+- [instagram] the hardest skill for me: choosing effective instead of being right
+- [tiktok] being right vs being effective
+
+### moment 3 · 17:12
+why: a personal story from sadie's lowest point with a concrete workaround for self-hatred, so it's useful to anyone who can't wish themselves well.
+- [youtube] when i couldn't love myself #lovingkindness #depression
+- [instagram] when i hated myself, i started loving kindness with other people first
+- [tiktok] start with everyone but yourself
+
+### moment 4 · 18:53
+why: a vulnerable personal moment: the note sadie wrote to herself in treatment, and where she is now. It carries hope on its own.
+- [youtube] the note i wrote myself in treatment #depression #hope
+- [instagram] a note i wrote to myself when i never wanted to wake up. i read it again today
+- [tiktok] a note to myself at my lowest
+
+### moment 5 · 8:07
+why: a concrete exercise with a surprising twist: loosening anger by seeing the situation through the other person's eyes.
+- [youtube] a way to let go of ANGER #dbt #mindfulness
+- [instagram] to let go of anger at someone, try becoming them for two minutes
+- [tiktok] try becoming who you're mad at
+
+### moment 6 · 4:35
+why: a simple, doable tip that lowers the barrier to mindfulness: one thing at a time, even worrying.
+- [youtube] when you worry, just worry #mindfulness #anxiety
+- [instagram] eating, just eat. walking, just walk. worrying, just worry
+- [tiktok] when you worry, just worry
+
+## ep 17 · 17. DBT Education: Intro to Mindfulness (the WHAT skills: Participate+Observe+Describe and States of Mind) with guided mindfulness practices!
+
+### moment 1 · 2:36
+why: a vivid personal line about getting stuck in a thought loop, with the surprising reframe that noticing it harder kept it around longer.
+- [youtube] stuck in my HEAD for days #mindfulness #dbt
+- [instagram] sometimes it felt like the same thought stayed in my head for days
+- [tiktok] stuck in my head for days
+
+### moment 2 · 4:36
+why: a plain, honest admission that wanting an outcome too badly makes everything harder, and nearly everyone knows that feeling.
+- [youtube] why letting go feels so HARD #mindfulness #mentalhealth
+- [instagram] i got so attached to getting a yes from my parents that nothing else mattered
+- [tiktok] why letting go feels so hard
+
+### moment 3 · 9:32
+why: a personal treatment story with stakes, where the doctors tell sadie dbt can't work if it's forced and give her a day to decide.
+- [youtube] the day i had to CHOOSE treatment #dbt #recovery
+- [instagram] they told me dbt can't work if it's forced on you, so i had a day to decide
+- [tiktok] they gave me a day to decide
+
+### moment 4 · 18:06
+why: a gentle image (thoughts as clouds or waves) that works as a standalone reframe for anyone who fights their own thoughts.
+- [youtube] your thoughts are CLOUDS #mindfulness #dbt
+- [instagram] you don't have to fight a thought. you can watch it rise, fall, and leave
+- [tiktok] watch your thoughts like clouds
+
+### moment 5 · 20:44
+why: a concrete, easy tip (describe one fact about each person who walks by) that teaches the describe skill without any jargon.
+- [youtube] this is people watching for your BRAIN #mindfulness #dbt
+- [instagram] describe one thing about each person who walks by. facts only, no opinions
+- [tiktok] people watching, but for your brain
+
+### moment 6 · 21:10
+why: a practical grounding exercise sadie uses herself at bedtime, with clear steps and a relatable payoff.
+- [youtube] what i do when i can't SLEEP #mindfulness #grounding
+- [instagram] the breathing exercise i use when my thoughts won't quiet down at night
+- [tiktok] my go-to for racing thoughts at night
+
+## ep 16 · 16. DBT Education: Dialectical Behavioral Therapy (an overview)... changing problem behaviors, validating, key principles to use when combatting teenage depression and anxiety
+
+### moment 1 · 1:20
+why: a clear claim about what dbt is for, in marsha linehan's words, plus sadie's credibility from treatment at mclean. it needs no context.
+- [youtube] a life worth LIVING, not just surviving #dbt #depression
+- [instagram] dbt isn't about getting through it. it's about building a life worth living.
+- [tiktok] a life worth LIVING
+
+### moment 2 · 4:33
+why: a personal line. sadie lists what she wanted to stop and what she wanted more of, and it works as a prompt for the viewer's own list.
+- [youtube] what i wanted to change when i was at my WORST #depression #dbt
+- [instagram] what i wrote on my worksheets when i first got to treatment
+- [tiktok] what i wanted to STOP feeling
+
+### moment 3 · 8:43
+why: a dialectic in one personal example. you can be surrounded by people and still feel completely alone, and both are true.
+- [youtube] lonely in a room full of FRIENDS #depression #teens
+- [instagram] you can be surrounded by people and still feel completely alone. both are true.
+- [tiktok] lonely around your FRIENDS
+
+### moment 4 · 10:19
+why: a surprising reframe of why emotions feel so intense. part of it is biology, and part of it is learning that big feelings are how you get connection.
+- [youtube] why my emotions felt so BIG #depression #mentalhealth
+- [instagram] what nobody told me about why my feelings were so intense
+- [tiktok] why feelings get so EXTREME
+
+### moment 5 · 14:41
+why: a concrete tip with a surprising point. validating someone means saying you understand, not that you agree, and that works in any conflict.
+- [youtube] validating someone isn't AGREEING #dbt #relationships
+- [instagram] you can completely disagree with someone and still validate them.
+- [tiktok] validation is not AGREEING
+
+### moment 6 · 28:49
+why: a short, usable lesson in radical acceptance. you can wish things were different and still accept that they happened, which lowers guilt after a bad morning.
+- [youtube] you can wish it were different and ACCEPT it #dbt #mentalhealth
+- [instagram] radical acceptance: it happened, you can't change it, and you can still wish it hadn't.
+- [tiktok] accept it AND wish it differed

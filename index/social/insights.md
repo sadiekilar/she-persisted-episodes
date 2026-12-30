@@ -1,47 +1,49 @@
 # social insights
 
-Generated 2026-12-29 from index/social/posts.json. lift = views / median views of settled posts (14+ days old) of the same platform and kind. Values are medians of lift across posts with that feature; n is the number of posts. Read patterns only where n is 8 or more.
+Generated 2026-12-30 from index/social/posts.json. lift = views / median views of settled posts (14+ days old) of the same platform and kind. Values are medians of lift across posts with that feature; n is the number of posts. Read patterns only where n is 8 or more.
 
 ## playbook (Claude's read of the numbers)
 
-**what travels**
+## what travels
 
-- **one CAPS word.** youtube shorts with exactly 1 caps word: n=212, median lift 0.80, vs 0.29 with none (n=195). two or more falls back to 0.18–0.26. example: "how our CHILDHOOD affects our current emotions" (2.6x).
-- **short hooks.** 6 words or fewer: n=69, lift 0.96, vs 0.44 at 7–11 words (n=418). example: "ANXIETY 101".
-- **no number in the hook.** shorts without one: n=222, lift 1.00, vs 0.18 with one (n=372).
+shorts baseline is 996 median views. lift is relative to that.
+
+- **one CAPS word, not more.** n=212, lift 0.80, vs 0.29 with none and 0.18 with two. "how our CHILDHOOD affects our current emotions" hit 2.6.
+- **short hooks (6 words or fewer).** n=69, lift 0.96, vs 0.14 for 12+ words. "just keep going" hit 2.93.
+- **no numbers.** n=222, lift 1.00, vs 0.18 for hooks with one (n=372). some of that may be episode numbers in titles, so read it loosely.
 - **1–2 hashtags.** n=227, lift 0.99, vs 0.17 with none (n=367).
-- **"this is" openers.** n=14, lift 1.28, 79% above baseline. the n is small, so treat it as a lean. the posted "this is" hooks in the data aren't quoted, so test it.
-- **topics.** social media (n=34, 1.09), sadie recommends (n=30, 1.08), troubled teen industry (n=31, 1.05), depression (n=125, 0.85), relationships (n=133, 0.81). example: "what my depression looked like when i was hospitalized..." (2.45x).
-- **mini episodes with a number** look strong (n=7, lift 4.33), but that's thin. example: "MINI: 5 Ways to Form a SECURE ATTACHMENT in 5 Mins!"
+- **"this is" openers.** n=14, lift 1.28, 79% above baseline. none of the top posts show one, so i can't quote it.
+- **personal story topics.** troubled teen industry n=31, lift 1.05, and depression n=125, lift 0.85. "what my depression looked like when i was hospitalized..." hit 2.45. on full episodes, troubled teen industry is n=11, lift 1.2, e.g. "198. Chrysalis School Montana: My Troubled Teen Industry Experience".
+- **social media and "sadie recommends"** are also above baseline: n=34 at 1.09 and n=30 at 1.08.
 
-**what sinks**
+## what sinks
 
-- **long hooks.** 12+ words: n=107, lift 0.14, only 8% above baseline.
-- **caps pileups.** 3+ caps words: n=94, lift about 0.25. "THIS 1 THING PREDICTS YOUR THERAPY SUCCESS?!" got 10 views.
-- **trauma, anxiety, body image and self-improvement shorts.** n=29–110, lift 0.08–0.24.
-- **"how to" (n=33, 0.28) and "you / your" openers (n=89, 0.34).** "10 Coping Skills You NEED to Know" got 13 views.
-- thin data: "watch this if" (n=7, 0.08) and "stop / never" (n=6, 0.20) look bad, but n is under 8.
+- **long hooks (12+ words).** n=107, lift 0.14, only 8% above baseline.
+- **3+ CAPS words.** n=58 at 0.26 and n=36 at 0.25. "THIS 1 THING PREDICTS YOUR THERAPY SUCCESS?!" got 10 views.
+- **trauma, body image, anxiety, college, self-improvement** all sit at 0.08–0.29 (n=29, 34, 47, 70, 110).
+- **generic "you / your" and how-to hooks.** you/your n=89 at 0.34, how to n=33 at 0.28, questions n=59 at 0.36. "watch this if" (n=7) looks worst but is too thin to call.
 
-**phrasings to reuse**
+## phrasings to reuse
 
 - this is ___
-- ___ 101
-- why ___ (n=52, 0.69, above the 0.38 statement median)
+- what my ___ looked like when i was at my worst
+- my ___ experience
+- just keep going
+- how our ___ affects our emotions
+- why ___ feels so hard
 - the truth about ___
-- what my ___ looked like
-- how our ___ affects our ___
-- red flags that ___
-- a therapist's advice on ___
-- what if part of you ___?
-- MINI: 5 ways to ___ in 5 mins
+- what nobody told me about ___
 
-**how sadie edits**
+the last two come from "why" (n=52, lift 0.69) and "the truth / secret" (n=13, lift 0.81). both are below baseline, so treat them as weaker.
 
-- she swaps the "this is..." and punchy statement drafts for longer, titled hooks, often adding "| Ep. ### guest name". these are mostly long, which the data says underperforms.
-- she drops the hashtags from the draft. the data favors 1–2 hashtags, so that's worth rethinking.
-- she often turns statements into questions or "?!" hooks ("Are You Consistently in BAD Relationships?!"). questions are middling (n=59, 0.36).
-- she adds or moves caps emphasis, usually to one to three words. keep it to one.
-- she often rewrites draft hooks into "MINI:" titles, which fits the mini results above, though that sample is small.
+## how sadie edits
+
+all 41 logged drafts were changed, with about 0.5 similarity, so these are heavy rewrites.
+
+- **she drops the "this is" opener.** most drafts started that way and almost none of the posted versions do. that's the one hook type that beat baseline, so it's worth testing whether the rewrite helps.
+- **she swaps the hashtags and the quiet statement for a direct title.** posted versions often add "| Ep. ### guest" or "MINI:", and more of them are questions ("Are You Consistently in BAD Relationships?!").
+- **she adds more CAPS words and longer titles.** drafts were mostly one caps word, and the posted ones often have two or three. the data above says that sinks.
+- **hashtags get cut,** though 1–2 hashtags are tied to better lift. the edits are mostly episode and mini titles, so check that comparison before trusting it.
 
 ## youtube:short (594 posts with a lift; baseline 996 views)
 
@@ -166,13 +168,13 @@ Generated 2026-12-29 from index/social/posts.json. lift = views / median views o
 - 2.81× · 2797 views · ep 172 · The Problem of People in Therapy | She Persisted Ep. 172 Terri Cole
 - 2.7× · 2692 views · ep 125 · Ep. 125: Tips for Teens feat. Talk With Zach
 - 2.63× · 2618 views · ep 104 · TEEN SLEEP NEEDS | Ep. 104 Heather Turgeon + Julie Wright
+- 2.61× · 2595 views · ep 154 · RE-FEEDING in ED Treatment | Ep. 154 Erin Treloar
 - 2.6× · 2593 views · ep 258 · how our CHILDHOOD affects our current emotions
-- 2.6× · 2593 views · ep 154 · RE-FEEDING in ED Treatment | Ep. 154 Erin Treloar
 - 2.54× · 2529 views · ep 172 · Red Flags That You Don't Have Enough BOUNDARIES | She Persisted Ep. 172 Terri Cole
 - 2.52× · 2514 views · ep 172 · A Therapist's Advice on BOUNDARIES | She Persisted Ep. 172 Terri Cole
 - 2.46× · 2451 views · ep 120 · ANXIETY 101 | Ep. 120 SOLO EP
-- 2.45× · 2439 views · ep 242 · what my depression looked like when i was hospitalized...
-- 2.42× · 2407 views · ep 134 · Ellie Zeiler’s Advice for Teens | Ep. 134
+- 2.45× · 2441 views · ep 242 · what my depression looked like when i was hospitalized...
+- 2.42× · 2408 views · ep 134 · Ellie Zeiler’s Advice for Teens | Ep. 134
 
 **bottom posts**
 
@@ -210,7 +212,7 @@ Generated 2026-12-29 from index/social/posts.json. lift = views / median views o
 | value | n | median lift | above baseline |
 | --- | ---: | ---: | ---: |
 | false | 132 | 0.71 | 41% |
-| true | 74 | 0.52 | 26% |
+| true | 74 | 0.53 | 26% |
 
 **caps_words**
 
@@ -259,9 +261,9 @@ Generated 2026-12-29 from index/social/posts.json. lift = views / median views o
 
 | value | n | median lift | above baseline |
 | --- | ---: | ---: | ---: |
-| sadie recommends | 3 | 32.85 | 100% |
+| sadie recommends | 3 | 32.88 | 100% |
 | adhd | 5 | 2.59 | 80% |
-| troubled teen industry | 11 | 1.19 | 64% |
+| troubled teen industry | 11 | 1.2 | 64% |
 | trauma | 17 | 1.05 | 53% |
 | career | 12 | 0.99 | 50% |
 | body image | 12 | 0.81 | 42% |
@@ -271,9 +273,9 @@ Generated 2026-12-29 from index/social/posts.json. lift = views / median views o
 | social media | 12 | 0.62 | 33% |
 | relationships | 36 | 0.6 | 33% |
 | anxiety | 29 | 0.54 | 31% |
+| 20s | 15 | 0.53 | 27% |
 | emotions | 25 | 0.53 | 36% |
-| 20s | 15 | 0.51 | 27% |
-| self-improvement | 37 | 0.51 | 24% |
+| self-improvement | 37 | 0.52 | 24% |
 | college | 30 | 0.48 | 30% |
 | sleep | 4 | 0.36 | 25% |
 
@@ -281,7 +283,7 @@ Generated 2026-12-29 from index/social/posts.json. lift = views / median views o
 
 | value | n | median lift | above baseline |
 | --- | ---: | ---: | ---: |
-| wed | 12 | 0.76 | 42% |
+| wed | 12 | 0.77 | 42% |
 | sat | 39 | 0.71 | 44% |
 | mon | 22 | 0.71 | 32% |
 | fri | 37 | 0.65 | 35% |
@@ -291,18 +293,18 @@ Generated 2026-12-29 from index/social/posts.json. lift = views / median views o
 
 **top posts**
 
-- 52.82× · 9032 views · ep 228 · 228. dr. angela duckworth on how to be gritty + set yourself up for SUCCESS!
-- 32.85× · 5618 views · ep 261 · 261. what if part of you doesn’t want to get better? (feat. dr. blaise aguirre)
-- 31.07× · 5313 views · ep 220 · 220. how to succeed as a psychology major (& what we wish we knew sooner)
-- 22.38× · 3827 views · ep 96 · 96. Eileen Kelly on DBT at McLean, Her Treatment Takeaways, + the Day-to-Day of Living in a Mental Hospital
-- 21.84× · 3735 views · ep 198 · 198. Chrysalis School Montana: My Troubled Teen Industry Experience
-- 21.45× · 3668 views · ep 254 · 254. how to help someone who doesn’t want help (without making it worse)
-- 20.14× · 3444 views · ep 197 · 197. Life After The Program feat. Netflix Director & TTI Survivor Katherine Kubler
+- 52.9× · 9046 views · ep 228 · 228. dr. angela duckworth on how to be gritty + set yourself up for SUCCESS!
+- 32.88× · 5622 views · ep 261 · 261. what if part of you doesn’t want to get better? (feat. dr. blaise aguirre)
+- 31.29× · 5351 views · ep 220 · 220. how to succeed as a psychology major (& what we wish we knew sooner)
+- 22.41× · 3832 views · ep 96 · 96. Eileen Kelly on DBT at McLean, Her Treatment Takeaways, + the Day-to-Day of Living in a Mental Hospital
+- 21.91× · 3747 views · ep 198 · 198. Chrysalis School Montana: My Troubled Teen Industry Experience
+- 21.71× · 3712 views · ep 254 · 254. how to help someone who doesn’t want help (without making it worse)
+- 20.17× · 3449 views · ep 197 · 197. Life After The Program feat. Netflix Director & TTI Survivor Katherine Kubler
 - 7.41× · 1267 views · ep 77 · 77. Dr. Kojo Sarfo on ADHD in Women: Presentations, Diagnosis, and Treatment
 - 7.23× · 1236 views · ep 211 · 211. grit (I took angela duckworth's class at upenn)
 - 6.54× · 1119 views · ep 86 · 86. The Teenage Girl's Guide to Increasing Confidence, Self-Esteem, and Self-Love feat. The Teen Life Coach, Sami Halvorsen
-- 5.66× · 968 views · ep 60 · 60. Vulnerability, Relatability, and Empowerment feat. Zachery Dereniowski
-- 5.2× · 890 views · ep 221 · 221. two psych majors tell ALL: GPAs, grad school, & so much more!
+- 5.67× · 969 views · ep 60 · 60. Vulnerability, Relatability, and Empowerment feat. Zachery Dereniowski
+- 5.23× · 894 views · ep 221 · 221. two psych majors tell ALL: GPAs, grad school, & so much more!
 
 **bottom posts**
 
@@ -312,7 +314,7 @@ Generated 2026-12-29 from index/social/posts.json. lift = views / median views o
 - 0.11× · 18 views · ep 83 · 83. Freeing Yourself from Stress + Struggle by Understanding the Human Experience feat. Beth Segaloff
 - 0.13× · 23 views · ep 140 · 140. Q+A: Trusting Yourself, Willfulness, Advocating for Your Needs, & Building Healthy Relationships
 - 0.15× · 25 views · ep 130 · 130. Making Goals and Getting Motivated: Easy Ways to Increase Productivity & Achieve Your Ambitions feat. Kate Stone
-- 0.16× · 27 views · ep 129 · 129. New Years Resolutions For Your Mental Health: SMART Goals, My 2023 Intentions, + More
+- 0.16× · 28 views · ep 129 · 129. New Years Resolutions For Your Mental Health: SMART Goals, My 2023 Intentions, + More
 - 0.18× · 30 views · ep 126 · 126. YOUR MENTAL HEALTH TOOLKIT for the Holiday Season (Navigating Finals Stress, Family Relationships, Seasonal Depression, + Body Image)
 
 ## youtube:mini (28 posts with a lift; baseline 39 views)
@@ -404,7 +406,7 @@ Generated 2026-12-29 from index/social/posts.json. lift = views / median views o
 
 **top posts**
 
-- 40.33× · 1573 views · ep 132 · MINI: Learn 5 DBT Skills in 5 Mins!
+- 40.36× · 1574 views · ep 132 · MINI: Learn 5 DBT Skills in 5 Mins!
 - 15.95× · 622 views · ep 202 · MINI: 5 Ways to Form a SECURE ATTACHMENT in 5 Mins!
 - 12× · 468 views · ep 172 · MINI: How do I set boundaries?
 - 4.49× · 175 views · ep 146 · MINI: a dbt crash course– everything you need to know about this therapy in 5 mins!
