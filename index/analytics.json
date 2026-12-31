@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-30T13:28:57.321Z",
+ "generatedAt": "2026-12-31T13:43:43.954Z",
  "rule": "youtube.views counts only videos in the podcast playlist; clips (shorts) are reported separately and are never plays or downloads",
  "playlist": "PLGLC3-iJIHRQBUXr2D4FfHv7tCyn6wqyu",
- "snapshots": 55,
+ "snapshots": 56,
  "first": "2026-10-25",
- "latest": "2026-12-30",
+ "latest": "2026-12-31",
  "episodes": [
   {
    "number": 268,
@@ -19,8 +19,8 @@
    },
    "clips": {
     "note": "shorts: not plays or downloads",
-    "count": 7,
-    "views": 16580
+    "count": 8,
+    "views": 18573
    },
    "minis": {
     "count": 0,
@@ -41,7 +41,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 11,
-    "views": 7655
+    "views": 7664
    },
    "minis": {
     "count": 0,
@@ -62,7 +62,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 9,
-    "views": 1193
+    "views": 1194
    },
    "minis": {
     "count": 0,
@@ -353,7 +353,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 6,
-    "views": 7289
+    "views": 7290
    },
    "minis": {
     "count": 0,
@@ -885,7 +885,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 4,
-    "views": 4836
+    "views": 4837
    },
    "minis": {
     "count": 0,
@@ -923,7 +923,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 19,
-    "views": 21462
+    "views": 21467
    },
    "minis": {
     "count": 0,
@@ -1455,11 +1455,11 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 3,
-    "views": 3518
+    "views": 3520
    },
    "minis": {
     "count": 1,
-    "views": 86
+    "views": 87
    },
    "spotify": {
     "note": "Spotify-only plays since publish; overlaps RSS downloads and Flightcast, never summed",
@@ -3777,7 +3777,7 @@
    },
    "minis": {
     "count": 1,
-    "views": 17
+    "views": 18
    },
    "spotify": {
     "note": "Spotify-only plays since publish; overlaps RSS downloads and Flightcast, never summed",
@@ -3811,7 +3811,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 2,
-    "views": 1026
+    "views": 1027
    },
    "minis": {
     "count": 1,
@@ -4267,7 +4267,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 4,
-    "views": 2894
+    "views": 2895
    },
    "minis": {
     "count": 0,
@@ -4837,7 +4837,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 12,
-    "views": 6130
+    "views": 6131
    },
    "minis": {
     "count": 0,
@@ -4875,7 +4875,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 9,
-    "views": 2810
+    "views": 2811
    },
    "minis": {
     "count": 1,
@@ -4951,7 +4951,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 8,
-    "views": 2684
+    "views": 2689
    },
    "minis": {
     "count": 1,
@@ -5027,7 +5027,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 10,
-    "views": 13948
+    "views": 13951
    },
    "minis": {
     "count": 0,
@@ -5521,7 +5521,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 13,
-    "views": 10555
+    "views": 10557
    },
    "minis": {
     "count": 0,
@@ -5673,7 +5673,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 7,
-    "views": 642
+    "views": 644
    },
    "minis": {
     "count": 0,
@@ -6091,7 +6091,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 2,
-    "views": 1908
+    "views": 1910
    },
    "minis": {
     "count": 0,
@@ -6470,7 +6470,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 3,
-    "views": 3186
+    "views": 3187
    },
    "minis": {
     "count": 1,
@@ -7648,7 +7648,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 7,
-    "views": 4252
+    "views": 4254
    },
    "minis": {
     "count": 0,

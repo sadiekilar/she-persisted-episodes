@@ -7509,3 +7509,117 @@ why: a short, usable lesson in radical acceptance. you can wish things were diff
 - [youtube] you can wish it were different and ACCEPT it #dbt #mentalhealth
 - [instagram] radical acceptance: it happened, you can't change it, and you can still wish it hadn't.
 - [tiktok] accept it AND wish it differed
+
+## ep 15 · 15. How do you support a friend struggling with depression and anxiety while maintaining your own mental health?
+
+### moment 1 · 15:09
+why: a concrete, honest warning from the friend's side: absorbing someone else's struggle fed her own depression, and a support person of her own (her mom) is what kept her steady.
+- [youtube] this is what taking on too much DOES #depression #friendship
+- [instagram] i took on my friends' struggles and their depression just fed mine
+- [tiktok] when a friend's pain becomes yours
+
+### moment 2 · 16:44
+why: a surprising reframe. if you start seeing a friend's illness as a burden, you'll pull away, so the thing to protect is the friendship.
+- [youtube] this is why it's not your BURDEN #depression #supportingafriend
+- [instagram] if you start to see it as a burden, you'll stop wanting to show up
+- [tiktok] supporting a friend is not a burden
+
+### moment 3 · 18:21
+why: a vulnerable personal line about being too scared to say "depression" or "suicidal ideation," and how that made everything foggier. it's useful for anyone who's afraid of the words.
+- [youtube] what i wish i'd SAID to my friend #depression #mentalhealth
+- [instagram] i was too scared to say the word depression, and it made everything foggier
+- [tiktok] i was scared to say the word
+
+### moment 4 · 2:33
+why: it names something every listener has heard. casual "i want to kill myself" talk sounds the same as the real thing, and the friend who is really struggling can feel unseen.
+- [youtube] this is what casual WORDS do to people who are struggling #mentalhealth #genz
+- [instagram] there's a difference between saying it because everyone does and meaning it
+- [tiktok] "i'm so depressed" isn't a joke
+
+### moment 5 · 6:16
+why: it puts words to a trap that's hard to explain. everyone already knows and help is already happening, but it still isn't enough, and the friend feels stuck.
+- [youtube] this is when everyone KNOWS and it's still not enough #depression #friendship
+- [instagram] what do you do when every adult already knows and it still isn't working?
+- [tiktok] when everyone knows and nothing changes
+
+### moment 6 · 17:31
+why: a clear, usable tip with an honest cost. reach out to an adult even if your friend might be mad, because you can't do it alone.
+- [youtube] this is why you tell an ADULT even if they're mad #mentalhealth #supportingafriend
+- [instagram] she might be mad at me now, but i knew i couldn't do it on my own
+- [tiktok] tell an adult, even if they're mad
+
+## ep 14 · 14. The effect of depression and anxiety on a family… feat. my younger sister
+
+### moment 1 · 8:19
+why: sadie names the hidden weight on a kid sibling: going to school every day and smiling while everything at home is falling apart. it's specific and it lands without any context.
+- [youtube] this is what siblings carry quietly #family #depression
+- [instagram] a third grader still had to go to school and act like everything was normal
+- [tiktok] the sibling who had to act NORMAL
+
+### moment 2 · 9:19
+why: a reframe on guilt. you can't blame someone for depression, but it still touches everyone around them. it speaks to anyone who feels guilty about how their illness affected their family.
+- [youtube] this is why you can't blame yourself for DEPRESSION #guilt #family
+- [instagram] you can't put blame on someone for experiencing depression, but it still affects everyone
+- [tiktok] depression isn't your fault, but it spreads
+
+### moment 3 · 9:46
+why: a counterintuitive line: most people would rather be in pain themselves than watch someone they love be in pain. it explains why families struggle so much, and it works as a standalone insight.
+- [youtube] this is why watching someone you love hurt is HARDER #depression #family
+- [instagram] most of us would rather be in pain than watch someone we love in pain
+- [tiktok] it's easier to hurt than to WATCH
+
+### moment 4 · 12:36
+why: ruby describes the other side: it was not a relief when sadie was gone. it was fear, plus nobody to talk to because she was protecting her sister's privacy. a rare honest view of what siblings go through.
+- [youtube] what my sister's treatment looked like from the OUTSIDE #depression #siblings
+- [instagram] it wasn't a relief that you were gone. i kept asking, what if she doesn't come home?
+- [tiktok] when your sister is in treatment
+
+### moment 5 · 15:53
+why: a hopeful reframe of recovery. ruby describes feeling closer to sadie now, and a year later the family trusts that things changed. it gives hope to families still in the hard part.
+- [youtube] what recovery looked like to my little sister #recovery #family
+- [instagram] it didn't get worse again when i came home. here's what changed for our family
+- [tiktok] the moment my sister saw me getting BETTER
+
+### moment 6 · 19:31
+why: a concrete tip for anyone with a struggling family member. tell yourself they're getting the help they need, find one person to talk to, and don't bottle it up. it's usable on its own.
+- [youtube] a younger sister's advice on a family member in TREATMENT #mentalhealth #family
+- [instagram] if someone you love is struggling, here's what helped me most: don't keep it all bottled up
+- [tiktok] if your sibling is struggling, try this
+
+## ep 11 · 11. Emily Thelen (MA+LCPC+CTRS) on adjusting to change, societal norms, therapeutic boarding school, wilderness, and recovering from depression and anxiety.
+
+### moment 1 · 3:35
+why: emily names what was underneath the "entitled" first impression: a girl who wanted to be seen and loved, and was controlling everything around her to feel okay inside.
+- [youtube] this is controlling the OUTSIDE to calm the inside #healing #anxiety
+- [instagram] i was controlling everything around me because i felt out of control inside
+- [tiktok] control was how i felt SAFE
+
+### moment 2 · 6:25
+why: a personal line about the frustration of not seeing progress, and a reminder that change is real even when you can't measure it.
+- [youtube] this is why you can't see your own CHANGE #healing #depression
+- [instagram] week after week i thought nothing was changing. looking back, everything was.
+- [tiktok] you ARE changing, even if it's invisible
+
+### moment 3 · 11:01
+why: a concrete tool. mapping what happens inside you when you hear "no" makes a pattern visible and easier to explain to the people close to you.
+- [youtube] this is what happens inside when you hear NO #anxiety #therapy
+- [instagram] what happens in your brain when you get a no? emily drew it on a whiteboard.
+- [tiktok] map your reaction to "no"
+
+### moment 4 · 12:36
+why: the "who's driving the bus" metaphor is a clear, shareable way to understand anxiety, depression, and the other parts of you.
+- [youtube] this is who's driving your BUS #anxiety #healing
+- [instagram] if the anxious part of you is driving the bus, it's going to be a wild ride.
+- [tiktok] who's driving YOUR bus?
+
+### moment 5 · 13:53
+why: a surprising reframe. struggling with hard emotions isn't a personal failing, because our culture never taught us how to tolerate them.
+- [youtube] this is why negative emotions feel so WRONG #depression #mentalhealth
+- [instagram] it's not a flaw that hard feelings are hard. nobody taught us how to sit with them.
+- [tiktok] nobody taught us to feel SAD
+
+### moment 6 · 18:33
+why: the closing stretch has the most personal advice. the first step of asking for help is the hardest, and everything after it is smaller.
+- [youtube] this is the hardest step in getting HELP #depression #therapy
+- [instagram] the hardest part of getting help was the first step. everything after was smaller.
+- [tiktok] asking for help is the HARDEST part

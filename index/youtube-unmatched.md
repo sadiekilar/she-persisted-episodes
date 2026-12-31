@@ -4,15 +4,17 @@ Long-form videos match by the episode number at the start of the title (or "ep. 
 
 ## long-form (6)
 
-- [Psychology of Gen Z Who See That a Valid Emotion Doesn't Always Need Action](https://www.youtube.com/watch?v=GWmcpVVtfLI) (2026-12-23, 30 min) — closest title: 192 (8%)
+- [A Gen Z Guide to Actually Regulating Your Emotions (when the skills aren't working)](https://www.youtube.com/watch?v=GWmcpVVtfLI) (2026-12-23, 30 min) — closest title: 204 (9%)
 - [stop saying this to someone with depression (what actually helps)](https://www.youtube.com/watch?v=PGR7VERJCJI) (2026-11-02, 4 min) — closest title: 259 (24%)
 - [Sadie Sutton & Dr. Emily Weinstein: How to Decode Teen Slange & Emojis | NBC NEWS](https://www.youtube.com/watch?v=aGYLO2W-UCM) (2025-05-15, 5 min) — closest title: 218 (16%)
 - [Sadie Sutton & Dr. Emily Weinstein: Talking to Kids About Their Online Lives | NBC NEWS](https://www.youtube.com/watch?v=iilJBgylQP0) (2025-05-14, 5 min) — closest title: 218 (15%)
 - [abc7 News Bay Area Interview with Kristen Sze | May 5th, 2021](https://www.youtube.com/watch?v=dlO7uBQGjm4) (2021-05-05, 10 min)
 - [EASY STEP-BY-STEP- PODCAST EDITING TUTORIAL FOR BEGINNERS (Adobe Audition, Descript, and Anchor)](https://www.youtube.com/watch?v=OJb64JJEnMM) (2021-01-18, 9 min)
 
-## shorts (693)
+## shorts (695)
 
+- [DBT already plans for the days your coping skills don't work](https://www.youtube.com/shorts/aIm1nydvkYU) (2026-12-30)
+- [Why Going out and to be around people is important](https://www.youtube.com/shorts/HBlKdytIx80) (2026-12-30)
 - [Why you can't trust your feelings](https://www.youtube.com/shorts/RGIH1B6_dzA) (2026-12-23)
 - [why i got hospitalized for my depression #mentalhealthsupport #depressionawareness](https://www.youtube.com/shorts/0giCTNtRba0) (2026-12-10)
 - [why you procrastinate (even when you really care)](https://www.youtube.com/shorts/oOSBWrXUeLQ) (2026-11-24)
