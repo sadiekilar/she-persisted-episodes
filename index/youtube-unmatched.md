@@ -11,8 +11,9 @@ Long-form videos match by the episode number at the start of the title (or "ep. 
 - [abc7 News Bay Area Interview with Kristen Sze | May 5th, 2021](https://www.youtube.com/watch?v=dlO7uBQGjm4) (2021-05-05, 10 min)
 - [EASY STEP-BY-STEP- PODCAST EDITING TUTORIAL FOR BEGINNERS (Adobe Audition, Descript, and Anchor)](https://www.youtube.com/watch?v=OJb64JJEnMM) (2021-01-18, 9 min)
 
-## shorts (695)
+## shorts (696)
 
+- [Sometimes you have to distract before you can sit with your feelings](https://www.youtube.com/shorts/h_wKrzugODc) (2026-12-31)
 - [DBT already plans for the days your coping skills don't work](https://www.youtube.com/shorts/aIm1nydvkYU) (2026-12-30)
 - [Why Going out and to be around people is important](https://www.youtube.com/shorts/HBlKdytIx80) (2026-12-30)
 - [Why you can't trust your feelings](https://www.youtube.com/shorts/RGIH1B6_dzA) (2026-12-23)

@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-31T13:43:43.954Z",
+ "generatedAt": "2027-01-01T14:16:39.591Z",
  "rule": "youtube.views counts only videos in the podcast playlist; clips (shorts) are reported separately and are never plays or downloads",
  "playlist": "PLGLC3-iJIHRQBUXr2D4FfHv7tCyn6wqyu",
- "snapshots": 56,
+ "snapshots": 57,
  "first": "2026-10-25",
- "latest": "2026-12-31",
+ "latest": "2027-01-01",
  "episodes": [
   {
    "number": 268,
@@ -19,8 +19,8 @@
    },
    "clips": {
     "note": "shorts: not plays or downloads",
-    "count": 8,
-    "views": 18573
+    "count": 9,
+    "views": 20356
    },
    "minis": {
     "count": 0,
@@ -41,7 +41,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 11,
-    "views": 7664
+    "views": 7670
    },
    "minis": {
     "count": 0,
@@ -104,7 +104,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 10,
-    "views": 10776
+    "views": 10778
    },
    "minis": {
     "count": 0,
@@ -201,7 +201,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 8,
-    "views": 8431
+    "views": 8433
    },
    "minis": {
     "count": 0,
@@ -923,7 +923,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 19,
-    "views": 21467
+    "views": 21474
    },
    "minis": {
     "count": 0,
@@ -999,7 +999,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 14,
-    "views": 13557
+    "views": 13558
    },
    "minis": {
     "count": 0,
@@ -1455,7 +1455,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 3,
-    "views": 3520
+    "views": 3524
    },
    "minis": {
     "count": 1,
@@ -3507,7 +3507,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 6,
-    "views": 700
+    "views": 701
    },
    "minis": {
     "count": 0,
@@ -3811,7 +3811,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 2,
-    "views": 1027
+    "views": 1029
    },
    "minis": {
     "count": 1,
@@ -4267,7 +4267,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 4,
-    "views": 2895
+    "views": 2896
    },
    "minis": {
     "count": 0,
@@ -4647,7 +4647,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 5,
-    "views": 4046
+    "views": 4049
    },
    "minis": {
     "count": 0,
@@ -4723,7 +4723,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 8,
-    "views": 7050
+    "views": 7061
    },
    "minis": {
     "count": 1,
@@ -4951,7 +4951,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 8,
-    "views": 2689
+    "views": 2690
    },
    "minis": {
     "count": 1,
@@ -5027,7 +5027,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 10,
-    "views": 13951
+    "views": 13956
    },
    "minis": {
     "count": 0,
@@ -6394,7 +6394,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 5,
-    "views": 2862
+    "views": 2866
    },
    "minis": {
     "count": 0,
@@ -6432,7 +6432,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 3,
-    "views": 342
+    "views": 343
    },
    "minis": {
     "count": 0,
@@ -6470,7 +6470,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 3,
-    "views": 3187
+    "views": 3189
    },
    "minis": {
     "count": 1,
@@ -7648,7 +7648,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 7,
-    "views": 4254
+    "views": 4257
    },
    "minis": {
     "count": 0,
@@ -7949,7 +7949,7 @@
    "clips": {
     "note": "shorts: not plays or downloads",
     "count": 7,
-    "views": 2633
+    "views": 2634
    },
    "minis": {
     "count": 0,

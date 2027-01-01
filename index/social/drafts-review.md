@@ -7623,3 +7623,117 @@ why: the closing stretch has the most personal advice. the first step of asking 
 - [youtube] this is the hardest step in getting HELP #depression #therapy
 - [instagram] the hardest part of getting help was the first step. everything after was smaller.
 - [tiktok] asking for help is the HARDEST part
+
+## ep 10 · 10. Jacob Sparks (LMFT) on therapeutic boarding schools, healthy relationships, coping skills, self-love, and recovering from depression and anxiety.
+
+### moment 1 · 10:43
+why: a clear, relatable image of ambivalence ("you say you want the driver's seat and park the car"), and anyone who's ever wanted control and feared it will recognize themselves.
+- [youtube] you want to drive, but won't get in the car. Ep. 10 #mentalhealth #therapy
+- [instagram] You say you want the driver's seat, then park the car. Sound familiar? | Ep. 10 Jacob Sparks
+- [tiktok] want control? or just the FEAR of it?
+
+### moment 2 · 12:13
+why: it reframes "wanting privileges without consequences" as a fear of power that comes from a negative self-image, which is a surprising and kind way to see it.
+- [youtube] why power feels so THREATENING. Ep. 10 #selfworth #therapy
+- [instagram] If you have a negative self-image, any power you're given can feel threatening | Ep. 10
+- [tiktok] why having control feels so scary
+
+### moment 3 · 17:00
+why: a concrete, counterintuitive claim that most of us get into trouble by hiding, not by being too emotionally risky, and it includes a tip about telling one person.
+- [youtube] what shame does to our RELATIONSHIPS. Ep. 10 #shame #relationships
+- [instagram] Most of us don't get hurt by taking emotional risks. We get hurt by hiding. | Ep. 10 Jacob Sparks
+- [tiktok] the risk that's actually worth taking
+
+### moment 4 · 17:42
+why: it flips the "open book" stereotype by saying oversharing can be the same defense mechanism as clamming up, and it ends with a doable step: name what you feel and tell one person.
+- [youtube] oversharing can be a DEFENSE too. Ep. 10 #vulnerability #therapy
+- [instagram] Oversharing so you never have to set boundaries is still a defense mechanism | Ep. 10 Jacob Sparks
+- [tiktok] oversharing is hiding too
+
+### moment 5 · 24:49
+why: a blunt line any therapy-goer needs to hear, and it answers the "why isn't therapy working?" question in sadie's own voice.
+- [youtube] you just get better at staying the SAME. Ep. 10 #therapy #change
+- [instagram] If you don't want to change, you just get better at talking about staying the same | Ep. 10
+- [tiktok] why therapy might not be working
+
+### moment 6 · 27:28
+why: it closes on a tender reframe that the loneliness and misery you've lived through can be what lets you help someone else feel less alone.
+- [youtube] what my pain might be FOR. Ep. 10 Jacob Sparks #healing #empathy
+- [instagram] Maybe the pain you felt is what lets you help someone feel not alone | Ep. 10 Jacob Sparks
+- [tiktok] what if your pain has a purpose?
+
+## ep 8 · 8. A parent’s guide to adolescent treatment for depression and anxiety: family therapy, what it’s like sending your child away, and how it helped our family… feat. my Dad
+
+### moment 1 · 13:11
+why: a clear, simple claim from a dad: the first step is validation, and you don't have to understand someone's pain to acknowledge it. useful for parents and for anyone who wants to support a friend.
+- [youtube] what validation actually sounds like #parenting #mentalhealth
+- [instagram] "i can see that you're suffering" is where good things start
+- [tiktok] you don't have to understand it
+
+### moment 2 · 14:20
+why: a surprising reframe that nobody says out loud: we cheer for marathon training, but mental fitness is still hushed. it's easy to grasp and easy to share.
+- [youtube] why we hide MENTAL fitness but celebrate the gym #mentalhealth #stigma
+- [instagram] no one jokes about skipping therapy the way they joke about skipping the gym
+- [tiktok] why is the gym okay to talk about
+
+### moment 3 · 15:35
+why: a personal, visual moment from a parent's point of view: a wall of proud mclean patients in an airport, and the first time he saw mental health celebrated in public.
+- [youtube] the airport wall that made my dad smile #mentalhealth #stigma
+- [instagram] my dad walked past a wall of proud mental health patients and smiled
+- [tiktok] the wall in the airport
+
+### moment 4 · 6:35
+why: a raw, honest look at the parent side of treatment that rarely gets talked about: being told not to contact your child for three months. it holds up without the episode.
+- [youtube] what it's like when they say "don't contact your child" #parenting #treatment
+- [instagram] they told my parents not to see or hear from me for three months
+- [tiktok] "see you in three months"
+
+### moment 5 · 9:06
+why: a reframe of distance as a gift. it explains why pulling back can help a teen build a foundation that doesn't depend on mom and dad, and it speaks to both sides.
+- [youtube] why less time with your parents can help you HEAL #therapy #teens
+- [instagram] sometimes space is what lets you build a foundation of your own
+- [tiktok] space built my foundation
+
+### moment 6 · 16:51
+why: a concrete tip. mental health is hard to measure, so a bullet journal on a consistent scale gives you something to look back on. it's practical and easy to try.
+- [youtube] how a bullet journal tracked my mental health #depression #journaling
+- [instagram] there's no wearable for sadness, so we used a bullet journal
+- [tiktok] a way to track your mood
+
+## ep 6 · 6. Building and maintaining fulfilling, healthy, loving relationships with family members, friends, and peers
+
+### moment 1 · 0:28
+why: a plain, honest claim about "performative" friendships that many listeners will recognize in their own friend groups, and it works without any context.
+- [youtube] my friendships were PERFORMATIVE #relationships #friendship
+- [instagram] my relationships used to be performative, and i didn't even see it
+- [tiktok] performative friendships
+
+### moment 2 · 2:45
+why: a vulnerable personal line about avoiding relationships because closeness means feeling emotions, followed by the reframe that connection takes intentional effort.
+- [youtube] why i avoided relationships #relationships #depression
+- [instagram] i didn't want relationships because they meant i had to feel things
+- [tiktok] relationships take INTENTION
+
+### moment 3 · 11:03
+why: names a pattern many people never notice, treating relationships as transactions, and ends on a gentle shift toward caring because you care.
+- [youtube] when love feels TRANSACTIONAL #relationships #family
+- [instagram] i used to see every relationship as something i could get from someone
+- [tiktok] is your love transactional?
+
+### moment 4 · 12:31
+why: two friends describe opposite ways of tying self-worth to relationships, and listeners can place themselves on either side. The core belief of "not deserving to be loved" is the hook.
+- [youtube] when self-worth lives in your RELATIONSHIPS #selfworth #friendship
+- [instagram] for me, relationships and self-worth were completely intertwined
+- [tiktok] self-worth tied to people
+
+### moment 5 · 19:52
+why: a concrete, relatable conflict example. One friend lets a fight go, the other needs to repair it, and it shows two valid styles of handling conflict.
+- [youtube] why i can't just let a fight GO #conflict #friendship
+- [instagram] i can't just move on after a fight. i have to talk it out
+- [tiktok] the fight you can't let go
+
+### moment 6 · 25:53
+why: a concrete tip, to ask what's happening in the relationship when your mood dips, plus the closing line that everything comes back to your relationships and that kindness changes your self-worth.
+- [youtube] be KIND to change your self-worth #relationships #selfworth
+- [instagram] when you feel off, ask what's happening in your relationships
+- [tiktok] just be kind
