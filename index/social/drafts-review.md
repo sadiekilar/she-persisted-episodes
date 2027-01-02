@@ -7737,3 +7737,117 @@ why: a concrete tip, to ask what's happening in the relationship when your mood 
 - [youtube] be KIND to change your self-worth #relationships #selfworth
 - [instagram] when you feel off, ask what's happening in your relationships
 - [tiktok] just be kind
+
+## ep 5 · 5. Teen anxiety: how to cope, using skills, and surviving school
+
+### moment 1 · 29:23
+why: a concrete, surprising dbt tip (the TIP skill and the cold water and vagus nerve explanation) that someone can use tonight with no context.
+- [youtube] TIP skill for panic: cold water on your FACE #dbt #anxiety
+- [instagram] the DBT skill that slows your heart rate when you're panicking
+- [tiktok] the cold water trick for PANIC
+
+### moment 2 · 35:23
+why: a clear claim that avoidance feeds anxiety, with the shark example and the reason to come back after you calm down.
+- [youtube] why avoiding anxious things makes it WORSE #anxiety #avoidance
+- [instagram] anxiety wants you to avoid. the more you do, the bigger it gets.
+- [tiktok] avoiding it makes it worse
+
+### moment 3 · 20:22
+why: a personal reframe from kayla that OCD and her compulsions were a way to avoid feeling emotions, which many listeners will recognize in themselves.
+- [youtube] what OCD was actually protecting me from #ocd #anxiety
+- [instagram] i organized my whole life around not feeling my emotions. it didn't work.
+- [tiktok] OCD was about control, not clean
+
+### moment 4 · 11:15
+why: names the difference between being nervous and having anxiety, which gives listeners words for something they may have been dismissing.
+- [youtube] the problem with saying "i'm so ANXIOUS" for everything #anxiety #mentalhealth
+- [instagram] being nervous about a test and having anxiety are not the same thing.
+- [tiktok] nervous vs. ANXIOUS
+
+### moment 5 · 17:49
+why: a vivid story about a shoe meltdown that wasn't really about shoes, which shows how childhood anxiety can look like overreacting.
+- [youtube] what my anxiety looked like at 8 years old #anxiety #childhood
+- [instagram] i screamed for 45 minutes about a pair of shoes. it was never about the shoes.
+- [tiktok] it was never about the SHOES
+
+### moment 6 · 13:21
+why: describes anxious freeze, being awake but unable to move, which is a relatable experience that rarely gets described, plus the small movement that breaks it.
+- [youtube] when anxiety makes you unable to MOVE #anxiety #panicattack
+- [instagram] you can see the wheels turning and you still can't move. it's anxiety.
+- [tiktok] when anxiety FREEZES you
+
+## ep 3 · 3. A sister’s perspective: what do depression and anxiety look like? How do you support a sibling struggling? How did therapy help our family?
+
+### moment 1 · 3:53
+why: a 14-year-old names the "older sibling role" she took on without being asked, which is a rarely heard sibling perspective and works with no context.
+- [youtube] i became the OLDER sister | Ep. 3 #siblings #mentalhealth
+- [instagram] my little sister took over the older sibling role when i got sick
+- [tiktok] she became the big sister at 11
+
+### moment 2 · 2:11
+why: a kid's first understanding of mental illness ("cancer... no, mentally"), plus her swim meet line, is a personal story that lands instantly.
+- [youtube] "no, mentally." how my sister found out | Ep. 3 #siblings #depression
+- [instagram] "i thought she meant cancer. mom said, no, mentally."
+- [tiktok] "cancer? no, mentally."
+
+### moment 3 · 2:40
+why: a concrete picture of what depression looks like from the outside: a sister who felt like a stranger, in a shared bathroom, with only arguments over the alexa.
+- [youtube] what my depression looked like to my SISTER | Ep. 3 #depression #siblings
+- [instagram] what my depression looked like from the outside, told by my sister
+- [tiktok] my sister felt like a neighbor
+
+### moment 4 · 5:42
+why: a reframe that the absence started long before treatment. she was already gone emotionally, and leaving made it real.
+- [youtube] you can be ABSENT without leaving | Ep. 3 #depression #family
+- [instagram] she was gone emotionally long before i was sent away
+- [tiktok] gone before i ever left
+
+### moment 5 · 18:58
+why: a clear, usable tip for supporting a sibling, with honest regret attached: give the benefit of the doubt and loosen the reins.
+- [youtube] how to help a sibling who's STRUGGLING | Ep. 3 #siblings #depression
+- [instagram] how to help a sibling who's struggling: give them the benefit of the doubt
+- [tiktok] give them the BENEFIT of the doubt
+
+### moment 6 · 17:47
+why: a teen's advice on support without pressure: skip the "i'm here for you" speech and offer easy, fun time together. it works as a standalone tip.
+- [youtube] how to support someone (without making it WORSE) | Ep. 3 #mentalhealth #support
+- [instagram] how to help someone who's struggling (without making it worse)
+- [tiktok] just be a FRIEND to them
+
+## ep 2 · 2. A Dad’s perspective on how to support a teen suffering from depression and anxiety
+
+### moment 1 · 3:38
+why: a dad owning his mistake in plain words: he tried to fix instead of validate, and parents and teens both recognize it.
+- [youtube] why trying to FIX your teen's depression backfires | #depression #parenting
+- [instagram] my dad tried to cajole me out of bed. here's what he wishes he'd done instead
+- [tiktok] what my dad got WRONG
+
+### moment 2 · 4:12
+why: a concrete, usable script for validating someone who is suffering, told by a parent who learned it the hard way.
+- [youtube] how to help someone who's SUFFERING (without fixing) | #depression #validation
+- [instagram] how to help someone who's suffering without making it worse: a dad's script
+- [tiktok] the sentence he wishes he'd said
+
+### moment 3 · 2:06
+why: a teen's withdrawal that reads as rude to a parent who didn't know better, so it works as a reframe for families and for teens who feel misunderstood.
+- [youtube] what my depression looked like to my DAD | #depression #teens
+- [instagram] what my depression looked like from the outside: a guest who never left my room
+- [tiktok] he thought i was being RUDE
+
+### moment 4 · 17:46
+why: it explains why parents miss the signs (society tells them teen distance is normal), and it is a reframe that lets both sides off the hook.
+- [youtube] the problem with "teenagers are just like that" | #teenmentalhealth #depression
+- [instagram] parents are trained to expect distance. that's why the signs get missed
+- [tiktok] "it's just a TEEN phase"
+
+### moment 5 · 16:54
+why: a personal line from Sadie about assuming her parents could see her pain, with the lesson that no one knows what's in your head unless you say it.
+- [youtube] what i wish i knew: people can't see INSIDE your head | #mentalhealth #communication
+- [instagram] i thought they must know i was suffering. they didn't. here's what i learned
+- [tiktok] they can't read your MIND
+
+### moment 6 · 22:55
+why: the origin of the show's name, a warm personal story with an emotional close that works as an intro to the podcast.
+- [youtube] why my dad cried over a pencil case | #nevertheless #sheperisted
+- [instagram] the story behind "nevertheless, she persisted" and why my dad still signs off with it
+- [tiktok] why we say PERSISTED
